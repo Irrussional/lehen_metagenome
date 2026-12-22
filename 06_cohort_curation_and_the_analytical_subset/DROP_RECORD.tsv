@@ -1,0 +1,3 @@
+dropped_bin	comp_dropped	redundant_with_keeper	comp_keeper	pairwise_ani	small_as_query_af	reason
+0031A__megahit_maxbin2__bin.015	19.35	0012A__megahit_concoct__3	96.95	99.8860	95.9732	comp<50% AND mostly contained in larger keeper (small_as_qry_AF >= 70.0%)
+0039A__spades_metabat2__bin.42	14.37	0039A__megahit_metabat2__bin.37	99.98	99.4481	75.6637	comp<50% AND mostly contained in larger keeper (small_as_qry_AF >= 70.0%)

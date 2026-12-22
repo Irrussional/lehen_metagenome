@@ -1,0 +1,285 @@
+mag	action	contig	length_bp	rule	note
+0012A__spades_metabat2__bin.13	remove	NODE_5985_length_2861_cov_26.905415_added	2861	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.13	remove	NODE_7352_length_2338_cov_20.786827_added	2338	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.19	remove	NODE_1569_length_11161_cov_22.384011_added	11161	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.19	remove	NODE_5865_length_2921_cov_28.139576_added	2921	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_766_length_20566_cov_18.471746_added	20566	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_1726_length_10226_cov_19.727874_added	10226	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_3669_length_4697_cov_25.004125_added	4697	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_5351_length_3215_cov_15.048335_added	3215	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_5686_length_3011_cov_14.112329_added	3011	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_6174_length_2768_cov_23.658199_added	2768	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_6254_length_2731_cov_16.936364_added	2731	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_6500_length_2633_cov_36.136113_added	2633	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_7545_length_2278_cov_29.364883_added	2278	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_7835_length_2194_cov_24.069425_added	2194	0	earlier addition; replaced by the contig assignment
+0012A__spades_metabat2__bin.25	remove	NODE_8010_length_2144_cov_25.365319_added	2144	0	earlier addition; replaced by the contig assignment
+0039A__spades_concoct__65	remove	NODE_877_length_26621_cov_3101.460212_added	26621	0	earlier addition; replaced by the contig assignment
+0039A__spades_concoct__65	remove	NODE_4788_length_3730_cov_3802.129796_added	3730	0	earlier addition; replaced by the contig assignment
+0039A__spades_concoct__65	remove	NODE_5889_length_2797_cov_1814.265135_added	2797	0	earlier addition; replaced by the contig assignment
+0039A__spades_concoct__65	remove	NODE_6704_length_2388_cov_1678.786541_added	2388	0	earlier addition; replaced by the contig assignment
+0039A__spades_concoct__65	remove	NODE_7683_length_2041_cov_2252.623867_added	2041	0	earlier addition; replaced by the contig assignment
+0039A__spades_concoct__65	remove	NODE_7105_length_2231_cov_3331.659007_added	2231	0	earlier addition; replaced by the contig assignment
+0012A__megahit_concoct__3	add	0012A_NODE_2284_length_7541_cov_2.823490_assigned	7541	1	unbinned contig assigned (same assembly)
+0012A__megahit_concoct__3	add	0012A_NODE_7338_length_2343_cov_2.752220_assigned	2343	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_580_length_24786_cov_4.592428_assigned	24786	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_1042_length_15936_cov_4.961944_assigned	15936	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_1139_length_14905_cov_4.827866_assigned	14905	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_2977_length_5838_cov_4.944145_assigned	5838	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_5760_length_2972_cov_3.405762_assigned	2972	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_5979_length_2862_cov_3.092025_assigned	2862	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_6787_length_2527_cov_2.014778_assigned	2527	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_7312_length_2349_cov_3.952170_assigned	2349	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.10	add	0012A_NODE_8019_length_2140_cov_2.696925_assigned	2140	1	unbinned contig assigned (same assembly)
+0012A__megahit_metabat2__bin.16	add	0012A_NODE_2909_length_5959_cov_10.851057_assigned	5959	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.13	add	0012A_NODE_5985_length_2861_cov_26.905415_assigned	2861	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.13	add	0012A_NODE_7352_length_2338_cov_20.786827_assigned	2338	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.19	add	0012A_NODE_1569_length_11161_cov_22.384011_assigned	11161	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.19	add	0012A_NODE_5865_length_2921_cov_28.139576_assigned	2921	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_766_length_20566_cov_18.471746_assigned	20566	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_3669_length_4697_cov_25.004125_assigned	4697	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_5351_length_3215_cov_15.048335_assigned	3215	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_5686_length_3011_cov_14.112329_assigned	3011	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_6174_length_2768_cov_23.658199_assigned	2768	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_6254_length_2731_cov_16.936364_assigned	2731	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_6500_length_2633_cov_36.136113_assigned	2633	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_7545_length_2278_cov_29.364883_assigned	2278	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_7835_length_2194_cov_24.069425_assigned	2194	1	unbinned contig assigned (same assembly)
+0012A__spades_metabat2__bin.25	add	0012A_NODE_8010_length_2144_cov_25.365319_assigned	2144	1	unbinned contig assigned (same assembly)
+0031A__megahit_metabat2__bin.1	add	0031A_NODE_5216_length_2179_cov_1.142720_assigned	2179	1	unbinned contig assigned (same assembly)
+0031A__megahit_metabat2__bin.1	add	0031A_NODE_5336_length_2121_cov_1.573892_assigned	2121	1	unbinned contig assigned (same assembly)
+0031A__megahit_metabat2__bin.1	add	0031A_NODE_5642_length_2008_cov_1.110589_assigned	2008	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_2305_length_10114_cov_253.460682_assigned	10114	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_2607_length_8596_cov_362.888303_assigned	8596	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_2857_length_7637_cov_340.078739_assigned	7637	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_2918_length_7422_cov_355.703814_assigned	7422	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_3356_length_6135_cov_234.435033_assigned	6135	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_3410_length_5973_cov_223.303819_assigned	5973	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_3417_length_5961_cov_378.785980_assigned	5961	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_3431_length_5925_cov_168.925554_assigned	5925	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_3991_length_4782_cov_201.855088_assigned	4782	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_4004_length_4762_cov_367.565966_assigned	4762	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_4392_length_4181_cov_331.137421_assigned	4181	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_4458_length_4103_cov_208.921443_assigned	4103	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_4708_length_3819_cov_224.963603_assigned	3819	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_4966_length_3536_cov_342.766734_assigned	3536	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_5074_length_3432_cov_344.967131_assigned	3432	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_5275_length_3246_cov_336.896898_assigned	3246	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_5618_length_2976_cov_181.973297_assigned	2976	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_5741_length_2887_cov_361.887006_assigned	2887	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_5865_length_2812_cov_252.874501_assigned	2812	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6106_length_2687_cov_245.405395_assigned	2687	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6189_length_2642_cov_218.336297_assigned	2642	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6195_length_2640_cov_226.313346_assigned	2640	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6388_length_2544_cov_271.692648_assigned	2544	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6547_length_2465_cov_230.397095_assigned	2465	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6572_length_2450_cov_367.365344_assigned	2450	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6721_length_2380_cov_162.792258_assigned	2380	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6900_length_2303_cov_236.510676_assigned	2303	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_6964_length_2273_cov_244.378269_assigned	2273	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_7089_length_2236_cov_211.130674_assigned	2236	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_7137_length_2218_cov_257.812298_assigned	2218	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_7282_length_2166_cov_242.093321_assigned	2166	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_7469_length_2098_cov_224.484092_assigned	2098	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_7737_length_2027_cov_194.917850_assigned	2027	1	unbinned contig assigned (same assembly)
+0039A__megahit_maxbin2__bin.009	add	0039A_NODE_7781_length_2016_cov_357.273330_assigned	2016	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.18	add	0039A_NODE_439_length_45098_cov_19.952246_assigned	45098	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.18	add	0039A_NODE_1151_length_20887_cov_20.446333_assigned	20887	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.18	add	0039A_NODE_1830_length_13316_cov_20.285197_assigned	13316	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.18	add	0039A_NODE_2291_length_10224_cov_22.067558_assigned	10224	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.18	add	0039A_NODE_3218_length_6514_cov_21.113330_assigned	6514	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.18	add	0039A_NODE_7212_length_2190_cov_21.158782_assigned	2190	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.29	add	0039A_NODE_444_length_44840_cov_61.228179_assigned	44840	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.29	add	0039A_NODE_2528_length_9016_cov_60.053900_assigned	9016	1	unbinned contig assigned (same assembly)
+0039A__megahit_metabat2__bin.29	add	0039A_NODE_2920_length_7420_cov_57.329260_assigned	7420	1	unbinned contig assigned (same assembly)
+0039A__spades_concoct__65	add	0039A_NODE_877_length_26621_cov_3101.460212_assigned	26621	1	unbinned contig assigned (same assembly)
+0039A__spades_concoct__65	add	0039A_NODE_4788_length_3730_cov_3802.129796_assigned	3730	1	unbinned contig assigned (same assembly)
+0039A__spades_concoct__65	add	0039A_NODE_5889_length_2797_cov_1814.265135_assigned	2797	1	unbinned contig assigned (same assembly)
+0039A__spades_concoct__65	add	0039A_NODE_6704_length_2388_cov_1678.786541_assigned	2388	1	unbinned contig assigned (same assembly)
+0039A__spades_concoct__65	add	0039A_NODE_7105_length_2231_cov_3331.659007_assigned	2231	1	unbinned contig assigned (same assembly)
+0039A__spades_concoct__65	add	0039A_NODE_7683_length_2041_cov_2252.623867_assigned	2041	1	unbinned contig assigned (same assembly)
+0031A__megahit_metabat2__bin.1	add	k141_15370	2936	c	CODH/ACS contig
+0031A__megahit_metabat2__bin.1	add	k141_3434	2542	c	CODH/ACS contig
+0031A__megahit_metabat2__bin.1	add	k141_18680	1718	c	CODH/ACS contig
+0031A__megahit_concoct__34	remove	k141_18680	1718	c	moved to Thermacetogenium
+0012A__megahit_concoct__3	remove	k141_26288	3986	a	read-depth discordance; ratios T1-T4 0.000,0.499,0.000,0.000
+0012A__megahit_maxbin2__bin.029	remove	k141_12142	1032	a	read-depth discordance; ratios T1-T4 na,0.478,0.000,0.410
+0012A__megahit_maxbin2__bin.029	remove	k141_21975	8994	a	read-depth discordance; ratios T1-T4 na,0.709,0.007,0.000
+0012A__megahit_maxbin2__bin.029	remove	k141_14088	16341	a	read-depth discordance; ratios T1-T4 na,0.661,0.002,0.000
+0012A__megahit_maxbin2__bin.029	remove	k141_26070	16857	a	read-depth discordance; ratios T1-T4 na,0.654,0.007,0.000
+0012A__megahit_maxbin2__bin.029	remove	k141_6382	1297	a	read-depth discordance; ratios T1-T4 na,1.276,0.000,0.000
+0012A__megahit_maxbin2__bin.029	remove	k141_26386	2516	a	read-depth discordance; ratios T1-T4 na,0.695,0.003,0.000
+0012A__megahit_maxbin2__bin.029	remove	k141_6664	22308	a	read-depth discordance; ratios T1-T4 na,0.645,0.036,0.010
+0012A__megahit_maxbin2__bin.029	remove	k141_15115	11808	a	read-depth discordance; ratios T1-T4 na,0.660,0.009,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_28917	4208	a	read-depth discordance; ratios T1-T4 na,0.920,0.007,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_4911	12580	a	read-depth discordance; ratios T1-T4 na,1.153,0.021,0.004
+0012A__megahit_metabat2__bin.3	remove	k141_1197	6852	a	read-depth discordance; ratios T1-T4 na,0.879,0.037,0.007
+0012A__megahit_metabat2__bin.3	remove	k141_1488	4646	a	read-depth discordance; ratios T1-T4 na,1.322,0.048,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_21975	8994	a	read-depth discordance; ratios T1-T4 na,0.545,0.003,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_14088	16341	a	read-depth discordance; ratios T1-T4 na,0.567,0.013,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_26070	16857	a	read-depth discordance; ratios T1-T4 na,0.573,0.000,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_26386	2516	a	read-depth discordance; ratios T1-T4 na,0.588,0.009,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_14990	3254	a	read-depth discordance; ratios T1-T4 na,1.234,0.000,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_6664	22308	a	read-depth discordance; ratios T1-T4 na,0.578,0.048,0.026
+0012A__megahit_metabat2__bin.3	remove	k141_10859	7292	a	read-depth discordance; ratios T1-T4 na,1.001,0.000,0.025
+0012A__megahit_metabat2__bin.3	remove	k141_15115	11808	a	read-depth discordance; ratios T1-T4 na,0.558,0.007,0.000
+0012A__megahit_metabat2__bin.3	remove	k141_10917	13803	a	read-depth discordance; ratios T1-T4 na,0.978,0.004,0.014
+0012A__spades_concoct__0	remove	NODE_4781_length_3595_cov_2.486587	3595	a	read-depth discordance; ratios T1-T4 0.000,1.317,na,na
+0012A__spades_metabat2__bin.19	remove	NODE_712_length_21657_cov_35.632245	21657	a	read-depth discordance; ratios T1-T4 3226.109,0.825,0.030,0.019
+0012A__spades_metabat2__bin.25	remove	NODE_1538_length_11391_cov_19.522212	11391	a	read-depth discordance; ratios T1-T4 0.700,0.665,0.029,0.025
+0012A__spades_metabat2__bin.25	remove	NODE_3487_length_4939_cov_18.121700	4939	a	read-depth discordance; ratios T1-T4 0.794,0.678,0.001,0.002
+0012A__spades_metabat2__bin.25	remove	NODE_4139_length_4139_cov_11.602520	4139	a	read-depth discordance; ratios T1-T4 0.472,0.422,0.002,0.004
+0012A__spades_metabat2__bin.27	remove	NODE_4830_length_3561_cov_6.447550	3561	a	read-depth discordance; ratios T1-T4 0.044,0.882,na,1.575
+0026A__megahit_maxbin2__bin.006	remove	k141_8844	2526	a	read-depth discordance; ratios T1-T4 0.000,0.323,1.220,0.647
+0026A__megahit_maxbin2__bin.006	remove	k141_3849	1019	a	read-depth discordance; ratios T1-T4 0.000,0.472,1.215,0.507
+0026A__megahit_maxbin2__bin.006	remove	k141_21278	1569	a	read-depth discordance; ratios T1-T4 0.018,11.554,1.576,1.051
+0026A__megahit_maxbin2__bin.006	remove	k141_21680	18812	a	read-depth discordance; ratios T1-T4 0.019,0.778,0.810,0.372
+0026A__megahit_maxbin2__bin.006	remove	k141_20033	12553	a	read-depth discordance; ratios T1-T4 0.041,0.794,0.946,0.974
+0026A__megahit_maxbin2__bin.006	remove	k141_23041	6328	a	read-depth discordance; ratios T1-T4 0.000,0.324,1.480,1.368
+0031A__megahit_concoct__34	remove	k141_16354	1626	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.337
+0031A__megahit_concoct__34	remove	k141_8360	1036	a	read-depth discordance; ratios T1-T4 na,0.000,0.007,1.477
+0031A__megahit_concoct__34	remove	k141_20585	1328	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.837
+0031A__megahit_concoct__34	remove	k141_262	1028	a	read-depth discordance; ratios T1-T4 na,0.000,0.015,1.658
+0031A__megahit_concoct__34	remove	k141_282	1601	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.623
+0031A__megahit_concoct__34	remove	k141_25076	1516	a	read-depth discordance; ratios T1-T4 na,0.922,0.009,0.628
+0031A__megahit_concoct__34	remove	k141_25099	1662	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.757
+0031A__megahit_concoct__34	remove	k141_4581	1715	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.510
+0031A__megahit_concoct__34	remove	k141_16921	2357	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.289
+0031A__megahit_concoct__34	remove	k141_457	1037	a	read-depth discordance; ratios T1-T4 na,0.000,0.004,1.243
+0031A__megahit_concoct__34	remove	k141_4692	1934	a	read-depth discordance; ratios T1-T4 na,0.000,0.003,1.571
+0031A__megahit_concoct__34	remove	k141_29278	1040	a	read-depth discordance; ratios T1-T4 na,0.042,0.000,0.648
+0031A__megahit_concoct__34	remove	k141_4888	2004	a	read-depth discordance; ratios T1-T4 na,0.399,0.000,1.030
+0031A__megahit_concoct__34	remove	k141_25446	1534	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.306
+0031A__megahit_concoct__34	remove	k141_20961	1005	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,0.835
+0031A__megahit_concoct__34	remove	k141_711	1590	a	read-depth discordance; ratios T1-T4 na,0.000,0.001,1.427
+0031A__megahit_concoct__34	remove	k141_13016	1590	a	read-depth discordance; ratios T1-T4 na,0.000,0.021,1.063
+0031A__megahit_concoct__34	remove	k141_25517	1005	a	read-depth discordance; ratios T1-T4 na,17.996,0.016,0.545
+0031A__megahit_concoct__34	remove	k141_29458	1402	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.118
+0031A__megahit_concoct__34	remove	k141_13168	1250	a	read-depth discordance; ratios T1-T4 na,5.162,0.046,1.429
+0031A__megahit_concoct__34	remove	k141_29562	1110	a	read-depth discordance; ratios T1-T4 na,85.864,0.012,1.117
+0031A__megahit_concoct__34	remove	k141_25673	1361	a	read-depth discordance; ratios T1-T4 na,0.000,0.009,1.349
+0031A__megahit_concoct__34	remove	k141_29596	2955	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,20.266
+0031A__megahit_concoct__34	remove	k141_1058	1125	a	read-depth discordance; ratios T1-T4 na,5.603,0.029,6.559
+0031A__megahit_concoct__34	remove	k141_21421	1790	a	read-depth discordance; ratios T1-T4 na,0.000,0.019,1.339
+0031A__megahit_concoct__34	remove	k141_9495	1055	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,0.503
+0031A__megahit_concoct__34	remove	k141_17537	1035	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,0.579
+0031A__megahit_concoct__34	remove	k141_9554	1817	a	read-depth discordance; ratios T1-T4 na,0.000,0.034,1.694
+0031A__megahit_concoct__34	remove	k141_1151	1030	a	read-depth discordance; ratios T1-T4 na,0.513,0.000,0.648
+0031A__megahit_concoct__34	remove	k141_17764	2577	a	read-depth discordance; ratios T1-T4 na,0.000,0.007,1.273
+0031A__megahit_concoct__34	remove	k141_13789	1060	a	read-depth discordance; ratios T1-T4 na,0.025,0.041,0.539
+0031A__megahit_concoct__34	remove	k141_1375	1001	a	read-depth discordance; ratios T1-T4 na,0.819,0.000,0.557
+0031A__megahit_concoct__34	remove	k141_13859	1907	a	read-depth discordance; ratios T1-T4 na,0.000,0.047,1.199
+0031A__megahit_concoct__34	remove	k141_13905	1116	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.283
+0031A__megahit_concoct__34	remove	k141_30361	1040	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.824
+0031A__megahit_concoct__34	remove	k141_10059	2066	a	read-depth discordance; ratios T1-T4 na,3.740,0.046,1.592
+0031A__megahit_concoct__34	remove	k141_30425	1020	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,0.942
+0031A__megahit_concoct__34	remove	k141_10115	2627	a	read-depth discordance; ratios T1-T4 na,0.000,0.002,1.213
+0031A__megahit_concoct__34	remove	k141_21892	1698	a	read-depth discordance; ratios T1-T4 na,0.000,0.050,3.728
+0031A__megahit_concoct__34	remove	k141_26521	2702	a	read-depth discordance; ratios T1-T4 na,0.000,0.012,1.464
+0031A__megahit_concoct__34	remove	k141_30581	1426	a	read-depth discordance; ratios T1-T4 na,4.163,0.043,1.295
+0031A__megahit_concoct__34	remove	k141_18076	1098	a	read-depth discordance; ratios T1-T4 na,0.320,0.000,0.969
+0031A__megahit_concoct__34	remove	k141_26657	1748	a	read-depth discordance; ratios T1-T4 na,0.145,0.019,0.613
+0031A__megahit_concoct__34	remove	k141_6564	1048	a	read-depth discordance; ratios T1-T4 na,27.683,0.000,0.648
+0031A__megahit_concoct__34	remove	k141_6648	1335	a	read-depth discordance; ratios T1-T4 na,0.338,0.000,0.569
+0031A__megahit_concoct__34	remove	k141_2030	1264	a	read-depth discordance; ratios T1-T4 na,1.512,0.000,0.551
+0031A__megahit_concoct__34	remove	k141_14472	1070	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,3.459
+0031A__megahit_concoct__34	remove	k141_10860	3452	a	read-depth discordance; ratios T1-T4 na,6.263,0.032,3.137
+0031A__megahit_concoct__34	remove	k141_30892	1064	a	read-depth discordance; ratios T1-T4 na,0.582,0.000,0.965
+0031A__megahit_concoct__34	remove	k141_10897	1533	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.502
+0031A__megahit_concoct__34	remove	k141_6948	1006	a	read-depth discordance; ratios T1-T4 na,5.623,0.033,0.924
+0031A__megahit_concoct__34	remove	k141_27096	1037	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.527
+0031A__megahit_concoct__34	remove	k141_31049	1040	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,0.872
+0031A__megahit_concoct__34	remove	k141_14806	1064	a	read-depth discordance; ratios T1-T4 na,4.636,0.015,4.969
+0031A__megahit_concoct__34	remove	k141_2453	1734	a	read-depth discordance; ratios T1-T4 na,0.000,0.012,1.286
+0031A__megahit_concoct__34	remove	k141_7150	1872	a	read-depth discordance; ratios T1-T4 na,0.000,0.040,1.100
+0031A__megahit_concoct__34	remove	k141_18947	1222	a	read-depth discordance; ratios T1-T4 na,5.371,0.014,1.618
+0031A__megahit_concoct__34	remove	k141_23143	2322	a	read-depth discordance; ratios T1-T4 na,0.000,0.006,1.297
+0031A__megahit_concoct__34	remove	k141_2776	1237	a	read-depth discordance; ratios T1-T4 na,3.808,0.000,1.508
+0031A__megahit_concoct__34	remove	k141_27458	1199	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.344
+0031A__megahit_concoct__34	remove	k141_11428	1379	a	read-depth discordance; ratios T1-T4 na,0.081,0.000,1.381
+0031A__megahit_concoct__34	remove	k141_19058	1079	a	read-depth discordance; ratios T1-T4 na,1.902,0.000,0.618
+0031A__megahit_concoct__34	remove	k141_11508	1490	a	read-depth discordance; ratios T1-T4 na,0.000,0.001,1.642
+0031A__megahit_concoct__34	remove	k141_19162	1138	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.337
+0031A__megahit_concoct__34	remove	k141_2912	1045	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.172
+0031A__megahit_concoct__34	remove	k141_15293	1030	a	read-depth discordance; ratios T1-T4 na,0.023,0.000,0.820
+0031A__megahit_concoct__34	remove	k141_11659	11633	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,8.975
+0031A__megahit_concoct__34	remove	k141_27652	2061	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.881
+0031A__megahit_concoct__34	remove	k141_15353	1368	a	read-depth discordance; ratios T1-T4 na,0.000,0.009,1.548
+0031A__megahit_concoct__34	remove	k141_23458	2126	a	read-depth discordance; ratios T1-T4 na,0.926,0.007,1.298
+0031A__megahit_concoct__34	remove	k141_31577	1999	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,3.297
+0031A__megahit_concoct__34	remove	k141_15415	1109	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.017
+0031A__megahit_concoct__34	remove	k141_23615	1086	a	read-depth discordance; ratios T1-T4 na,0.503,0.043,0.788
+0031A__megahit_concoct__34	remove	k141_3149	1040	a	read-depth discordance; ratios T1-T4 na,0.531,0.004,1.028
+0031A__megahit_concoct__34	remove	k141_8028	1060	a	read-depth discordance; ratios T1-T4 na,2.127,0.050,1.160
+0031A__megahit_concoct__34	remove	k141_8055	1062	a	read-depth discordance; ratios T1-T4 na,0.600,0.000,0.392
+0031A__megahit_concoct__34	remove	k141_23698	2149	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.761
+0031A__megahit_concoct__34	remove	k141_3376	1311	a	read-depth discordance; ratios T1-T4 na,0.304,0.000,0.929
+0031A__megahit_concoct__34	remove	k141_12227	2349	a	read-depth discordance; ratios T1-T4 na,0.000,0.002,1.595
+0031A__megahit_concoct__34	remove	k141_32132	1081	a	read-depth discordance; ratios T1-T4 na,0.000,0.010,3.211
+0031A__megahit_concoct__34	remove	k141_32284	1545	a	read-depth discordance; ratios T1-T4 na,0.139,0.000,0.645
+0031A__megahit_concoct__34	remove	k141_32290	1697	a	read-depth discordance; ratios T1-T4 na,0.000,0.028,1.178
+0031A__megahit_concoct__34	remove	k141_16224	1308	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,1.326
+0031A__megahit_concoct__34	remove	k141_20266	5271	a	read-depth discordance; ratios T1-T4 na,0.000,0.000,2.140
+0031A__megahit_concoct__34	remove	k141_32619	1070	a	read-depth discordance; ratios T1-T4 na,0.080,0.000,0.651
+0031A__megahit_metabat2__bin.1	remove	k141_10254	8915	a	read-depth discordance; ratios T1-T4 na,0.015,0.036,0.964
+0031A__megahit_metabat2__bin.1	remove	k141_18208	3168	a	read-depth discordance; ratios T1-T4 na,0.000,0.134,0.891
+0039A__megahit_concoct__13	remove	k141_41148	22988	a	read-depth discordance; ratios T1-T4 0.350,0.002,na,na
+0039A__megahit_maxbin2__bin.009	remove	k141_39047	15946	a	read-depth discordance; ratios T1-T4 0.564,0.006,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_31212	14914	a	read-depth discordance; ratios T1-T4 0.682,0.007,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_447	1008	a	read-depth discordance; ratios T1-T4 1.262,0.001,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_8308	1831	a	read-depth discordance; ratios T1-T4 0.939,0.017,0.000,0.001
+0039A__megahit_maxbin2__bin.009	remove	k141_31506	3471	a	read-depth discordance; ratios T1-T4 0.695,0.001,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_31587	5417	a	read-depth discordance; ratios T1-T4 1.204,0.001,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_31806	1674	a	read-depth discordance; ratios T1-T4 0.568,0.001,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_32037	5288	a	read-depth discordance; ratios T1-T4 1.094,0.026,0.001,0.002
+0039A__megahit_maxbin2__bin.009	remove	k141_32095	1055	a	read-depth discordance; ratios T1-T4 0.733,0.011,0.000,0.001
+0039A__megahit_maxbin2__bin.009	remove	k141_47535	1424	a	read-depth discordance; ratios T1-T4 1.042,0.002,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_55758	1934	a	read-depth discordance; ratios T1-T4 0.968,0.000,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_47972	3392	a	read-depth discordance; ratios T1-T4 0.990,0.001,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_25366	2556	a	read-depth discordance; ratios T1-T4 1.094,0.000,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_49238	12612	a	read-depth discordance; ratios T1-T4 1.216,0.001,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_57842	1946	a	read-depth discordance; ratios T1-T4 1.038,0.031,0.000,0.001
+0039A__megahit_maxbin2__bin.009	remove	k141_58671	7380	a	read-depth discordance; ratios T1-T4 0.626,0.008,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_50927	3379	a	read-depth discordance; ratios T1-T4 0.949,0.007,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_12682	1100	a	read-depth discordance; ratios T1-T4 1.017,0.703,0.013,0.020
+0039A__megahit_maxbin2__bin.009	remove	k141_19778	1483	a	read-depth discordance; ratios T1-T4 0.926,0.000,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_51270	2243	a	read-depth discordance; ratios T1-T4 1.071,0.001,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_60716	1663	a	read-depth discordance; ratios T1-T4 1.385,0.002,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_37809	1295	a	read-depth discordance; ratios T1-T4 1.147,0.008,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_37967	4963	a	read-depth discordance; ratios T1-T4 1.274,0.000,0.000,0.000
+0039A__megahit_maxbin2__bin.009	remove	k141_6825	1848	a	read-depth discordance; ratios T1-T4 1.056,0.014,0.000,0.001
+0039A__megahit_maxbin2__bin.009	remove	k141_7306	1222	a	read-depth discordance; ratios T1-T4 1.491,0.002,0.000,0.001
+0039A__megahit_metabat2__bin.18	remove	k141_15888	12852	a	read-depth discordance; ratios T1-T4 0.901,0.522,0.000,0.002
+0039A__megahit_metabat2__bin.18	remove	k141_8660	6013	a	read-depth discordance; ratios T1-T4 0.973,0.165,0.000,0.000
+0039A__megahit_metabat2__bin.18	remove	k141_24512	4392	a	read-depth discordance; ratios T1-T4 0.973,0.440,0.000,0.006
+0039A__megahit_metabat2__bin.18	remove	k141_9072	3932	a	read-depth discordance; ratios T1-T4 0.886,0.000,0.000,0.000
+0039A__megahit_metabat2__bin.18	remove	k141_57049	12891	a	read-depth discordance; ratios T1-T4 0.407,0.970,0.000,0.000
+0039A__megahit_metabat2__bin.18	remove	k141_10448	2820	a	read-depth discordance; ratios T1-T4 1.019,0.512,0.000,0.024
+0039A__megahit_metabat2__bin.18	remove	k141_49711	3292	a	read-depth discordance; ratios T1-T4 0.698,0.037,0.000,0.000
+0039A__megahit_metabat2__bin.18	remove	k141_42113	3118	a	read-depth discordance; ratios T1-T4 1.058,0.449,0.000,0.003
+0039A__megahit_metabat2__bin.18	remove	k141_11704	2722	a	read-depth discordance; ratios T1-T4 0.720,0.031,0.000,0.000
+0039A__megahit_metabat2__bin.18	remove	k141_50207	33195	a	read-depth discordance; ratios T1-T4 0.909,0.004,0.000,0.000
+0039A__megahit_metabat2__bin.18	remove	k141_20076	4591	a	read-depth discordance; ratios T1-T4 0.883,0.011,0.000,0.000
+0039A__megahit_metabat2__bin.18	remove	k141_14005	18846	a	read-depth discordance; ratios T1-T4 0.963,0.679,0.002,0.007
+0039A__megahit_metabat2__bin.18	remove	k141_60516	7729	a	read-depth discordance; ratios T1-T4 0.793,0.000,0.000,0.000
+0039A__megahit_metabat2__bin.18	remove	k141_45154	24202	a	read-depth discordance; ratios T1-T4 1.016,0.645,0.000,0.001
+0026A__megahit_maxbin2__bin.006	remove	k141_19130	7262	b	rRNA contig; 16S order Peptostreptococcales-Tissierellales, GTDB order Bacteroidales; GC outside rRNA 0.3614
+0031A__megahit_concoct__34	remove	k141_29719	12370	b	rRNA contig; 16S order Petrotogales, GTDB order Thermacetogeniales; GC outside rRNA 0.3156
+0039A__megahit_maxbin2__bin.009	skip-remove	k141_32037	0	b	already removed by an earlier rule
+0039A__megahit_maxbin2__bin.009	remove	k141_47229	1123	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.028	remove	k141_47833	1215	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.009	remove	k141_49077	2376	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.028	remove	k141_57377	2824	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.009	remove	k141_18137	4433	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.028	remove	k141_12633	1852	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.009	remove	k141_43192	3150	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.028	remove	k141_28359	1283	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.028	remove	k141_29096	1878	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.009	remove	k141_36565	1190	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.028	remove	k141_13924	1208	d	NCBI foreign contamination screen: primates
+0039A__megahit_concoct__44	remove	k141_44106	1381	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.028	remove	k141_52816	3338	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.028	remove	k141_61702	1775	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.009	remove	k141_15315	3342	d	NCBI foreign contamination screen: primates
+0039A__megahit_maxbin2__bin.009	remove	k141_7592	4655	d	NCBI foreign contamination screen: primates
+0012A__spades_metabat2__bin.25	add	NODE_1726_length_10226_cov_19.727874	10226	1	condition ii: related only to bins outside the 49 (0012A__spades_maxbin2__bin.013)

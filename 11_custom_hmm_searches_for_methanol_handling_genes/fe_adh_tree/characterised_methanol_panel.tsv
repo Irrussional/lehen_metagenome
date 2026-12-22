@@ -1,0 +1,11 @@
+label	accession	class	length	evidence
+Bmet_MGA3_Mdh	P31005	NAD-dependent	381	Krog 2013; Hektor 2002; Swiss-Prot PE=1
+Bmet_MGA3_Mdh2	I3E2P9	NAD-dependent	385	Krog 2013 (recombinant, kinetics)
+Bmet_MGA3_Mdh3	I3E949	NAD-dependent	385	Krog 2013 (recombinant, kinetics); PE=1
+Bmet_PB1_Mdh	I3DTP7	NAD-dependent	383	Krog 2013 (recombinant, kinetics)
+Bmet_PB1_Mdh1	I3DX19	NAD-dependent	383	Krog 2013 (recombinant, kinetics)
+Bmet_PB1_Mdh2	I3DVX6	NAD-dependent	385	Krog 2013 (recombinant, kinetics)
+Amet_MNO	Q9RCG0	nicotinoprotein	429	Swiss-Prot PE=1; Bystrykh 1993
+Mgastri_MNO	C5MRT8	nicotinoprotein	423	Swiss-Prot PE=1
+Rery_MNO	Q53062	nicotinoprotein	423	Swiss-Prot PE=1
+Dfundulus_TPOSR_Adh1	NHM28481.1	anaerobic NAD-dependent	387	Friedeheim 2024/2025 (proteomic + kinetics)

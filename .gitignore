@@ -1,0 +1,38 @@
+# R and Python by-products
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Office lock files and OS clutter
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Large sequence and alignment data belong in the archives (ENA/SRA, Zenodo), not here
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.fna
+*.fna.gz
+*.fa.gz
+*.fasta.gz
+*.sylsp
+*.syldb
+
+# Outputs and working folders of the scripts
+figures/out/
+10_metabolic_guild_assignment/out/
+14_hydrogenase_analysis/work/
+17_thermodynamic_calculations/phase_grid.tsv
+17_thermodynamic_calculations/measured_points.tsv
+17_thermodynamic_calculations/term_audit.txt
+*.bak_*

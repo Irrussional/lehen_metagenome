@@ -1,0 +1,406 @@
+genus	T1 Jan 2020	T2 Jul 2020	Apr 2021	Jun 2021	Sep 2021	Mar 2022	Oct 2022	T3 Oct 2023	T4 Mar 2024	Apr 2025
+date	2020-01-14	2020-07-23	2021-04-08	2021-06-30	2021-09-23	2022-03-30	2022-10-05	2023-10-10	2024-03-26	2025-04-29
+libraries	6	4	2	2	2	2	2	2	1	1
+Acetomicrobium	6.271	24.49	28.817	46.452	43.436	39.799	61.976	43.163	23.941	30.135
+Methanosarcina	0.027	11.248	33.566	37.459	33.554	19.74	31.973	38.266	33.418	10.179
+Methanobacterium	86.079	32.534	14.344	4.232	2.053	6.297	0.19	5.34	12.628	22.518
+Thermovirga	0.073	21.796	2.129	3.043	14.217	2.761	0.973	4.932	4.233	5.931
+Oceanotoga	0.648	1.061	4.188	1.683	0.671	0.36	0.127	0.253	3.221	10.762
+Pseudomonas	0.239	0.002	0.055	0.093	0	11.257	0.002	0	4.354	3.309
+Proteiniphilum	0.149	0.173	1.068	1.162	0.797	0.533	0.41	3.512	6.963	3.554
+Aminivibrio	1.138	3.45	3.137	1.388	3.224	0.849	0.391	0.251	0.779	0.183
+EBM-39	1.283	0.441	0.304	0.533	0.075	0.33	0.068	0.05	0.724	3.9
+Moorella	0.002	0.058	0.642	0.534	0.07	5.65	0.392	0.109	0.144	0.107
+JGI-0000079-D21	0	0.545	1.214	0.485	0.231	0.091	0.109	0.585	0.728	2.866
+Syntrophaceticus	0.058	0.045	0	0.03	0	4.939	0.571	0.405	0.427	0.247
+Caminicellaceae (Family)	0.168	0.066	0.274	0.064	0.146	0.898	0.483	2.046	1.747	0.75
+Tepidanaerobacter	0.065	0.167	2.433	0.083	0.005	0.047	0.018	0.295	1.023	0.73
+Soehngenia	0.289	0.057	2.421	0.096	0.03	0.11	0.02	0.006	0.027	0.254
+Humidesulfovibrio	0	0.012	0.057	0.211	0.109	1.849	0.366	0.106	0.164	0.042
+Candidatus Riegeria	0.004	0.011	0.025	0.475	0.441	0.741	0.606	0.083	0.109	0.057
+Syner-01	0.737	1.007	0.378	0.071	0.147	0.059	0.027	0	0.028	0.008
+Thermacetogeniaceae (Family)	0.002	0.095	0.07	0.07	0.018	0.694	0.089	0.073	1.158	0.049
+Lachnospiraceae (Family)	0	0.098	0.067	0.753	0.09	0.896	0.263	0.03	0.021	0
+Petrotoga	0.019	0.976	0.306	0.076	0.018	0.502	0.036	0	0.23	0.036
+Oceanidesulfovibrio	0	0.011	0.101	0.343	0.385	0.05	0.196	0.191	0.545	0.347
+Thermodesulfomicrobium	0.062	0.493	1.287	0.06	0.107	0.019	0.012	0.02	0.036	0.003
+Salimesophilobacter	0	0.343	0.337	0.107	0.092	0.221	0.429	0.102	0.244	0.133
+Acetoanaerobium	0.251	0.065	0.542	0.025	0.005	0.008	0.001	0	0.003	1.085
+Clostridium	0	0.148	0.723	0.092	0.018	0.53	0.047	0.003	0.025	0.116
+Methanomassiliicoccus	0.225	0.009	0.003	0.15	0.038	0.189	0.042	0.063	0.565	0.328
+Syntrophothermus	0	0	0	0	0	0.109	0.009	0	1.24	0.051
+Clostridium aceticum group	0.389	0.007	0.021	0.017	0	0	0.024	0	0.026	0.77
+Methanobacteriaceae (Family)	0.023	0.016	0.862	0.106	0	0.044	0	0	0	0
+Bacillota (Phylum)	0.017	0	0	0	0	0.021	0	0.06	0.697	0.11
+Cupidesulfovibrio	0.009	0.002	0.009	0	0	0	0	0	0	0.739
+Caldicoprobacter	0.535	0.042	0.018	0.014	0.005	0.002	0.018	0	0.022	0.014
+Methanocalculus	0.15	0.209	0.205	0.015	0	0	0	0	0	0
+Gelria	0.176	0	0	0.037	0.005	0.165	0.037	0.023	0.038	0.002
+Thermodesulfovibrio	0	0	0	0	0	0	0	0	0	0.434
+DTU014 (Order)	0.035	0.042	0.048	0	0	0.013	0	0	0.188	0.043
+Peptococcaceae (Family)	0	0.005	0.097	0.005	0.004	0.007	0.007	0	0.006	0.058
+D8A-2 (Class)	0	0	0	0	0	0.007	0	0	0.155	0.006
+Desulfoscipio	0.133	0	0.031	0	0	0	0	0	0	0
+Escherichia-Shigella	0	0	0	0.003	0.004	0.124	0.014	0	0.008	0
+Peterkaempfera	0.147	0	0	0	0	0	0	0	0	0
+Citrobacter	0.099	0	0	0	0	0	0	0.003	0.02	0.012
+Ralstonia	0.005	0.001	0.066	0.01	0	0.003	0.012	0.003	0.008	0
+Wolinella	0.101	0.002	0	0	0	0	0	0	0	0
+Methanothermobacter	0.036	0.028	0.009	0	0	0	0.007	0	0	0
+Garciella	0	0.006	0	0	0	0.01	0.014	0.005	0.026	0.009
+Proteiniclasticum	0.061	0.001	0	0	0	0	0	0	0.005	0
+Candidatus Caldatribacterium	0	0.047	0	0	0	0.003	0	0	0.013	0
+Acetobacterium	0.018	0.009	0.024	0	0	0	0	0	0	0.007
+Desulfitibacter	0	0.003	0.016	0	0	0.026	0.005	0.008	0	0
+Halomonas	0.025	0.002	0.021	0.007	0.003	0	0	0	0	0
+Desulfovibrio	0.053	0	0	0	0	0	0	0	0	0
+NRB23 (Order)	0	0	0	0	0	0.041	0.002	0	0.005	0
+Methanolobus	0.025	0.021	0	0	0	0	0	0	0	0
+Achromobacter	0.001	0	0.042	0	0	0	0	0	0	0
+Marinilactibacillus	0.023	0.01	0	0	0	0	0	0	0.005	0
+Methanoculleus	0.02	0.015	0	0	0	0	0	0	0	0
+Tessaracoccus	0	0	0.02	0.01	0	0.005	0	0	0	0
+Aminiphilus	0	0	0	0	0	0	0.001	0	0.026	0.003
+Rhodoferax	0.003	0	0	0	0	0	0	0	0	0.026
+Candidatus Gortzia	0	0	0	0	0	0	0	0	0	0.028
+JS1 (Class)	0.006	0.018	0	0	0	0	0	0	0	0
+Tindalliaceae (Family)	0.009	0	0	0	0	0	0	0	0	0.015
+Burkholderia-Caballeronia-Paraburkholderia	0.001	0	0	0	0	0	0.002	0.01	0.01	0
+Pseudoxanthomonas	0.006	0.011	0	0	0	0	0	0	0	0
+OPB41 (Order)	0.001	0.004	0.012	0	0	0	0	0	0	0
+Methanomethylophilaceae (Family)	0.003	0.014	0	0	0	0	0	0	0	0
+Enterobacteriaceae (Family)	0	0.008	0.009	0	0	0	0	0	0	0
+Stenotrophomonas	0.006	0	0	0	0	0	0	0	0.01	0
+Brevundimonas	0.008	0.007	0	0	0	0	0	0	0	0
+Chloroplast (Order)	0	0	0	0	0	0	0	0	0	0.015
+Pluralibacter	0	0	0	0	0	0	0	0	0	0.015
+Variovorax	0	0	0	0	0	0	0.014	0	0	0
+Bacillaceae (Family)	0	0.001	0	0	0	0	0.005	0	0.004	0.002
+Monoglobus	0.011	0	0	0	0	0	0	0	0	0
+Endobacterium	0.007	0.002	0	0	0	0	0.001	0	0	0
+Sphingobium	0.01	0	0	0	0	0	0	0	0	0
+Ercella	0.01	0	0	0	0	0	0	0	0	0
+C1-B045	0.003	0.005	0	0	0	0	0	0	0	0
+Immundisolibacter	0.003	0.005	0	0	0	0	0	0	0	0
+Subgroup 7 (Order)	0.003	0.005	0	0	0	0	0	0	0	0
+Sphingomonas	0	0	0	0	0	0	0	0	0	0.008
+Rugosibacter	0.002	0.005	0	0	0	0	0	0	0	0
+Mycobacterium	0.001	0.005	0	0	0	0	0	0	0	0
+Thermomonas	0.001	0.005	0	0	0	0	0	0	0	0
+Mesotoga	0.001	0.005	0	0	0	0	0	0	0	0
+Methanothrix	0.002	0.001	0	0	0	0	0.003	0	0	0
+Desulfallas	0	0	0.005	0	0	0	0	0	0	0
+Nitrososphaeraceae (Family)	0	0	0	0.005	0	0	0	0	0	0
+Tychonema CCAP 1459-11B	0	0	0	0	0	0	0	0	0	0.005
+Nitrincola	0	0	0	0	0	0	0	0	0.005	0
+Paracoccus	0.001	0.003	0	0	0	0	0	0	0	0
+Desulfitobacteriales (Order)	0.003	0.001	0	0	0	0	0	0	0	0
+Deferribacteraceae (Family)	0	0.002	0	0	0	0	0	0	0	0.002
+Longilinea	0	0	0	0	0	0	0	0.003	0	0
+Rhodococcus	0	0	0	0	0	0.003	0	0	0	0
+Desulfuromonadaceae (Family)	0.003	0	0	0	0	0	0	0	0	0
+Paludisphaera	0.001	0.002	0	0	0	0	0	0	0	0
+Syntrophomonadaceae (Family)	0.003	0	0	0	0	0	0	0	0	0
+Parvibaculum	0.001	0.002	0	0	0	0	0	0	0	0
+Shewanella	0	0.002	0	0	0	0	0	0	0	0
+Acinetobacter	0	0	0	0	0	0	0.002	0	0	0
+Coprothermobacter	0	0.002	0	0	0	0	0	0	0	0
+Desulfotomaculales Incertae Sedis (Family)	0	0.002	0	0	0	0	0	0	0	0
+Methanolacinia	0.002	0	0	0	0	0	0	0	0	0
+Pelotalea	0.002	0	0	0	0	0	0	0	0	0
+WD2101 soil group (Family)	0.002	0	0	0	0	0	0	0	0	0
+Sediminibacterium	0	0	0	0	0	0	0	0	0	0.002
+unassigned	0	0.002	0	0	0	0	0	0	0	0
+Candidatus Methanoplasma	0	0.002	0	0	0	0	0	0	0	0
+Microbacteriaceae (Family)	0.001	0	0	0	0	0	0	0	0	0
+Woesearchaeales (Order)	0	0.001	0	0	0	0	0	0	0	0
+Paracoccaceae (Family)	0.001	0	0	0	0	0	0	0	0	0
+Bacteria (Kingdom)	0	0.001	0	0	0	0	0	0	0	0
+Cerasicoccus	0	0.001	0	0	0	0	0	0	0	0
+Methermicoccus	0.001	0	0	0	0	0	0	0	0	0
+Lacticaseibacillus	0	0	0	0	0	0	0.001	0	0	0
+Ammonificaceae (Family)	0	0.001	0	0	0	0	0	0	0	0
+RBG-13-54-9 (Order)	0	0	0	0	0	0	0.001	0	0	0
+Synergistaceae (Family)	0.001	0	0	0	0	0	0	0	0	0
+Oscillospiraceae (Family)	0	0.001	0	0	0	0	0	0	0	0
+Methanomethylovorans	0	0.001	0	0	0	0	0	0	0	0
+67-14 (Family)	0.001	0	0	0	0	0	0	0	0	0
+Parachlamydiaceae (Family)	0.001	0	0	0	0	0	0	0	0	0
+Thermincola	0.001	0	0	0	0	0	0	0	0	0
+Kosmotoga	0.001	0	0	0	0	0	0	0	0	0
+Actinomycetaceae (Family)	0.001	0	0	0	0	0	0	0	0	0
+Desulfatirhabdium	0.001	0	0	0	0	0	0	0	0	0
+ADurb.Bin120	0	0.001	0	0	0	0	0	0	0	0
+GBS-1	0	0.001	0	0	0	0	0	0	0	0
+Thermobacillus	0	0.001	0	0	0	0	0	0	0	0
+Acidaminococcaceae (Family)	0.001	0	0	0	0	0	0	0	0	0
+Yersinia	0.001	0	0	0	0	0	0	0	0	0
+Bacteroidales (Order)	0	0.001	0	0	0	0	0	0	0	0
+Thermosyntropha	0	0.001	0	0	0	0	0	0	0	0
+Rhizobiaceae (Family)	0.001	0	0	0	0	0	0	0	0	0
+Candidimonas	0	0	0	0	0	0	0	0	0	0
+Pirellula	0	0	0	0	0	0	0	0	0	0
+MSB-5E12 (Order)	0	0	0	0	0	0	0	0	0	0
+28-YEA-48	0	0	0	0	0	0	0	0	0	0
+Acidibacter	0	0	0	0	0	0	0	0	0	0
+Acidiferrimicrobium	0	0	0	0	0	0	0	0	0	0
+Acidocella	0	0	0	0	0	0	0	0	0	0
+Acidovorax	0	0	0	0	0	0	0	0	0	0
+Actinomycetospora	0	0	0	0	0	0	0	0	0	0
+Actinotalea	0	0	0	0	0	0	0	0	0	0
+ADurb.Bin180 (Order)	0	0	0	0	0	0	0	0	0	0
+Aerosphaera	0	0	0	0	0	0	0	0	0	0
+Aggregatilinea	0	0	0	0	0	0	0	0	0	0
+Agrobacterium	0	0	0	0	0	0	0	0	0	0
+AKIW781 (Family)	0	0	0	0	0	0	0	0	0	0
+Aliidiomarina	0	0	0	0	0	0	0	0	0	0
+Alishewanella	0	0	0	0	0	0	0	0	0	0
+Aliterella	0	0	0	0	0	0	0	0	0	0
+Alkalibacter	0	0	0	0	0	0	0	0	0	0
+Alkalibacterium	0	0	0	0	0	0	0	0	0	0
+Alkalicella	0	0	0	0	0	0	0	0	0	0
+Alkaliphilus	0	0	0	0	0	0	0	0	0	0
+Allomeiothermus	0	0	0	0	0	0	0	0	0	0
+Alphaproteobacteria (Class)	0	0	0	0	0	0	0	0	0	0
+Alsobacter	0	0	0	0	0	0	0	0	0	0
+Aminipila	0	0	0	0	0	0	0	0	0	0
+Aminobacter	0	0	0	0	0	0	0	0	0	0
+Anaerobranca	0	0	0	0	0	0	0	0	0	0
+Anaerolineaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Anaerosporomusa	0	0	0	0	0	0	0	0	0	0
+Anaerovirgula	0	0	0	0	0	0	0	0	0	0
+Anaerovorax	0	0	0	0	0	0	0	0	0	0
+Ancylobacter	0	0	0	0	0	0	0	0	0	0
+Angustibacter	0	0	0	0	0	0	0	0	0	0
+Anoxybacillus	0	0	0	0	0	0	0	0	0	0
+Anoxybacter	0	0	0	0	0	0	0	0	0	0
+Aquabacterium	0	0	0	0	0	0	0	0	0	0
+Armatimonadaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Azorhizobium	0	0	0	0	0	0	0	0	0	0
+Azospirillum	0	0	0	0	0	0	0	0	0	0
+B55-F-B-G02 (Order)	0	0	0	0	0	0	0	0	0	0
+Bacillales (Order)	0	0	0	0	0	0	0	0	0	0
+Bacillus	0	0	0	0	0	0	0	0	0	0
+Bathyarchaeia (Class)	0	0	0	0	0	0	0	0	0	0
+BD7-11 (Class)	0	0	0	0	0	0	0	0	0	0
+Beggiatoaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Bellilinea	0	0	0	0	0	0	0	0	0	0
+Blastocatella	0	0	0	0	0	0	0	0	0	0
+Blastococcus	0	0	0	0	0	0	0	0	0	0
+Bosea	0	0	0	0	0	0	0	0	0	0
+Brachybacterium	0	0	0	0	0	0	0	0	0	0
+Bradyrhizobium	0	0	0	0	0	0	0	0	0	0
+BRH-c20a (Class)	0	0	0	0	0	0	0	0	0	0
+Brucella	0	0	0	0	0	0	0	0	0	0
+Burkholderiales (Order)	0	0	0	0	0	0	0	0	0	0
+CAG-352	0	0	0	0	0	0	0	0	0	0
+Caldanaerobacter	0	0	0	0	0	0	0	0	0	0
+Caminicella	0	0	0	0	0	0	0	0	0	0
+Candidatus Bacilloplasma	0	0	0	0	0	0	0	0	0	0
+Candidatus Bipolaricaulis	0	0	0	0	0	0	0	0	0	0
+Candidatus Caldiarchaeum	0	0	0	0	0	0	0	0	0	0
+Candidatus Contubernalis	0	0	0	0	0	0	0	0	0	0
+Candidatus Desulforudis	0	0	0	0	0	0	0	0	0	0
+Candidatus Dichloromethanomonas	0	0	0	0	0	0	0	0	0	0
+Candidatus Limnoluna	0	0	0	0	0	0	0	0	0	0
+Candidatus Methanomethylicus	0	0	0	0	0	0	0	0	0	0
+Candidatus Methylopumilus	0	0	0	0	0	0	0	0	0	0
+Candidatus Planktophila	0	0	0	0	0	0	0	0	0	0
+Caulobacter	0	0	0	0	0	0	0	0	0	0
+Chloroflexota (Phylum)	0	0	0	0	0	0	0	0	0	0
+Christensenellaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Christensenellaceae R-7 group	0	0	0	0	0	0	0	0	0	0
+Chroococcidiopsaceae (Family)	0	0	0	0	0	0	0	0	0	0
+CL500-29 marine group	0	0	0	0	0	0	0	0	0	0
+Clade III (Family)	0	0	0	0	0	0	0	0	0	0
+Clostridia (Class)	0	0	0	0	0	0	0	0	0	0
+Clostridia UCG-014 (Order)	0	0	0	0	0	0	0	0	0	0
+Clostridiales (Order)	0	0	0	0	0	0	0	0	0	0
+Comamonadaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Corynebacterium	0	0	0	0	0	0	0	0	0	0
+CPR2 (Class)	0	0	0	0	0	0	0	0	0	0
+Craurococcus	0	0	0	0	0	0	0	0	0	0
+Cryptanaerobacter	0	0	0	0	0	0	0	0	0	0
+Cyanobacteriia (Class)	0	0	0	0	0	0	0	0	0	0
+Cyanobium PCC-6307	0	0	0	0	0	0	0	0	0	0
+Deferrimonas	0	0	0	0	0	0	0	0	0	0
+Defluviicoccus	0	0	0	0	0	0	0	0	0	0
+Defluviitoga	0	0	0	0	0	0	0	0	0	0
+Dehalobacter	0	0	0	0	0	0	0	0	0	0
+Deinococcus	0	0	0	0	0	0	0	0	0	0
+Delftia	0	0	0	0	0	0	0	0	0	0
+Desulfitispora	0	0	0	0	0	0	0	0	0	0
+Desulfobotulus	0	0	0	0	0	0	0	0	0	0
+Desulfobulbus	0	0	0	0	0	0	0	0	0	0
+Desulfocucumis	0	0	0	0	0	0	0	0	0	0
+Desulfofalx	0	0	0	0	0	0	0	0	0	0
+Desulfofundulus	0	0	0	0	0	0	0	0	0	0
+Desulfohalovibrio	0	0	0	0	0	0	0	0	0	0
+Desulfomicrobium	0	0	0	0	0	0	0	0	0	0
+Desulfonatronum	0	0	0	0	0	0	0	0	0	0
+Desulfosporosinus	0	0	0	0	0	0	0	0	0	0
+Desulfotomaculum	0	0	0	0	0	0	0	0	0	0
+Desulfovibrionales (Order)	0	0	0	0	0	0	0	0	0	0
+Desulfuromonadia (Class)	0	0	0	0	0	0	0	0	0	0
+Dethiobacter	0	0	0	0	0	0	0	0	0	0
+Dethiobacteraceae (Family)	0	0	0	0	0	0	0	0	0	0
+Dethiosulfatibacter	0	0	0	0	0	0	0	0	0	0
+Dietzia	0	0	0	0	0	0	0	0	0	0
+Dyella	0	0	0	0	0	0	0	0	0	0
+Ellin6055	0	0	0	0	0	0	0	0	0	0
+Enhydrobacter	0	0	0	0	0	0	0	0	0	0
+Enterococcus	0	0	0	0	0	0	0	0	0	0
+Erysipelothrix	0	0	0	0	0	0	0	0	0	0
+Eubacteriaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Family XI (Family)	0	0	0	0	0	0	0	0	0	0
+Fastidiosipila	0	0	0	0	0	0	0	0	0	0
+Fictibacillus	0	0	0	0	0	0	0	0	0	0
+Flaviflexus	0	0	0	0	0	0	0	0	0	0
+Flavobacterium	0	0	0	0	0	0	0	0	0	0
+Frankiales (Order)	0	0	0	0	0	0	0	0	0	0
+FukuN57	0	0	0	0	0	0	0	0	0	0
+Fusibacter	0	0	0	0	0	0	0	0	0	0
+Gaiellales (Order)	0	0	0	0	0	0	0	0	0	0
+Gammaproteobacteria (Class)	0	0	0	0	0	0	0	0	0	0
+Geothermobacterium	0	0	0	0	0	0	0	0	0	0
+Geovibrio	0	0	0	0	0	0	0	0	0	0
+hgcI clade	0	0	0	0	0	0	0	0	0	0
+Holophagaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Hydrothermae (Phylum)	0	0	0	0	0	0	0	0	0	0
+Hymenobacter	0	0	0	0	0	0	0	0	0	0
+Irregularibacter	0	0	0	0	0	0	0	0	0	0
+Isosphaeraceae (Family)	0	0	0	0	0	0	0	0	0	0
+Janthinobacterium	0	0	0	0	0	0	0	0	0	0
+Jatrophihabitans	0	0	0	0	0	0	0	0	0	0
+JG30-KF-CM45 (Family)	0	0	0	0	0	0	0	0	0	0
+JGI 0001001-H03	0	0	0	0	0	0	0	0	0	0
+KD4-96 (Class)	0	0	0	0	0	0	0	0	0	0
+Klenkia	0	0	0	0	0	0	0	0	0	0
+Lachnospirales (Order)	0	0	0	0	0	0	0	0	0	0
+Lactococcus	0	0	0	0	0	0	0	0	0	0
+Lawsonella	0	0	0	0	0	0	0	0	0	0
+Legionella	0	0	0	0	0	0	0	0	0	0
+Leucobacter	0	0	0	0	0	0	0	0	0	0
+Limnochordia (Class)	0	0	0	0	0	0	0	0	0	0
+Limosilactobacillus	0	0	0	0	0	0	0	0	0	0
+Lineage IV (Order)	0	0	0	0	0	0	0	0	0	0
+Longimicrobiaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Luteimonas	0	0	0	0	0	0	0	0	0	0
+LWQ8 (Family)	0	0	0	0	0	0	0	0	0	0
+Lysinibacillus	0	0	0	0	0	0	0	0	0	0
+Macellibacteroides	0	0	0	0	0	0	0	0	0	0
+Marmoricola	0	0	0	0	0	0	0	0	0	0
+Massilia	0	0	0	0	0	0	0	0	0	0
+MBA03 (Order)	0	0	0	0	0	0	0	0	0	0
+Megasphaera	0	0	0	0	0	0	0	0	0	0
+Mesorhizobium	0	0	0	0	0	0	0	0	0	0
+Metabacillus	0	0	0	0	0	0	0	0	0	0
+Methanobacteriales (Order)	0	0	0	0	0	0	0	0	0	0
+Microbacterium	0	0	0	0	0	0	0	0	0	0
+Micrococcus	0	0	0	0	0	0	0	0	0	0
+Microlunatus	0	0	0	0	0	0	0	0	0	0
+Microtrichales (Order)	0	0	0	0	0	0	0	0	0	0
+Microvirga	0	0	0	0	0	0	0	0	0	0
+Mitochondria (Family)	0	0	0	0	0	0	0	0	0	0
+Motilibacter	0	0	0	0	0	0	0	0	0	0
+Natronincola	0	0	0	0	0	0	0	0	0	0
+Natronincolaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Neisseria	0	0	0	0	0	0	0	0	0	0
+Neorhizobium	0	0	0	0	0	0	0	0	0	0
+Nesterenkonia	0	0	0	0	0	0	0	0	0	0
+NK4A214 group	0	0	0	0	0	0	0	0	0	0
+Nocardiaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Nocardioides	0	0	0	0	0	0	0	0	0	0
+Obscuribacteraceae (Family)	0	0	0	0	0	0	0	0	0	0
+Oleidesulfovibrio	0	0	0	0	0	0	0	0	0	0
+Oleiharenicola	0	0	0	0	0	0	0	0	0	0
+Oxalobacter	0	0	0	0	0	0	0	0	0	0
+Oxobacter	0	0	0	0	0	0	0	0	0	0
+P3OB-42	0	0	0	0	0	0	0	0	0	0
+Paenibacillus	0	0	0	0	0	0	0	0	0	0
+Paraconexibacter	0	0	0	0	0	0	0	0	0	0
+Parapusillimonas	0	0	0	0	0	0	0	0	0	0
+Patulibacter	0	0	0	0	0	0	0	0	0	0
+Paucibacter	0	0	0	0	0	0	0	0	0	0
+Pedobacter	0	0	0	0	0	0	0	0	0	0
+Pedomicrobium	0	0	0	0	0	0	0	0	0	0
+Pelistega	0	0	0	0	0	0	0	0	0	0
+Pelolinea	0	0	0	0	0	0	0	0	0	0
+Pelospora	0	0	0	0	0	0	0	0	0	0
+Pelotomaculum	0	0	0	0	0	0	0	0	0	0
+Peptostreptococcales-Tissierellales (Order)	0	0	0	0	0	0	0	0	0	0
+Pirellulaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Planctomycetales (Order)	0	0	0	0	0	0	0	0	0	0
+Planococcaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Pleomorphomonas	0	0	0	0	0	0	0	0	0	0
+Polyangiaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Prolixibacteraceae (Family)	0	0	0	0	0	0	0	0	0	0
+Proteinivoracaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Pseudoclostridium	0	0	0	0	0	0	0	0	0	0
+Pseudolabrys	0	0	0	0	0	0	0	0	0	0
+Pseudomonadaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Pseudomonadales (Order)	0	0	0	0	0	0	0	0	0	0
+Pseudonocardia	0	0	0	0	0	0	0	0	0	0
+Pseudorhodoplanes	0	0	0	0	0	0	0	0	0	0
+Pseudothermotoga	0	0	0	0	0	0	0	0	0	0
+Psychrobacter	0	0	0	0	0	0	0	0	0	0
+Quadrisphaera	0	0	0	0	0	0	0	0	0	0
+RBG-16-55-12 (Class)	0	0	0	0	0	0	0	0	0	0
+Reyranella	0	0	0	0	0	0	0	0	0	0
+Rheinheimera	0	0	0	0	0	0	0	0	0	0
+Rhizorhabdus	0	0	0	0	0	0	0	0	0	0
+Rhodocyclaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Rhodospirillales (Order)	0	0	0	0	0	0	0	0	0	0
+Rhodovarius	0	0	0	0	0	0	0	0	0	0
+Rikenellaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Roseomonas	0	0	0	0	0	0	0	0	0	0
+Rubellimicrobium	0	0	0	0	0	0	0	0	0	0
+Rubritepida	0	0	0	0	0	0	0	0	0	0
+Ruminococcaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Sandaracinobacter	0	0	0	0	0	0	0	0	0	0
+Saprospiraceae (Family)	0	0	0	0	0	0	0	0	0	0
+SCADC1-2-3	0	0	0	0	0	0	0	0	0	0
+Sedimentibacter	0	0	0	0	0	0	0	0	0	0
+Sericytochromatia (Class)	0	0	0	0	0	0	0	0	0	0
+SH3-11	0	0	0	0	0	0	0	0	0	0
+Sphaerochaeta	0	0	0	0	0	0	0	0	0	0
+Sphingorhabdus	0	0	0	0	0	0	0	0	0	0
+Sporichthyaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Sporolactobacillaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Sporomusa	0	0	0	0	0	0	0	0	0	0
+SRB2 (Family)	0	0	0	0	0	0	0	0	0	0
+Staphylococcus	0	0	0	0	0	0	0	0	0	0
+Streptomycetaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Subgroup 2 (Order)	0	0	0	0	0	0	0	0	0	0
+Sulfurospirillum	0	0	0	0	0	0	0	0	0	0
+Syntrophobotulaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Syntrophomonas	0	0	0	0	0	0	0	0	0	0
+Syntrophotalea	0	0	0	0	0	0	0	0	0	0
+TA06 (Phylum)	0	0	0	0	0	0	0	0	0	0
+Tepidimonas	0	0	0	0	0	0	0	0	0	0
+Tepidiphilus	0	0	0	0	0	0	0	0	0	0
+Terrimicrobium	0	0	0	0	0	0	0	0	0	0
+Thalassobaculales (Order)	0	0	0	0	0	0	0	0	0	0
+Thermacetogenium	0	0	0	0	0	0	0	0	0	0
+Thermanaeromonas	0	0	0	0	0	0	0	0	0	0
+Thermoanaerobacter	0	0	0	0	0	0	0	0	0	0
+Thermococcus	0	0	0	0	0	0	0	0	0	0
+Thermodesulfobacteriaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Thermodesulfobacterium	0	0	0	0	0	0	0	0	0	0
+Thermogutta	0	0	0	0	0	0	0	0	0	0
+Thermosipho	0	0	0	0	0	0	0	0	0	0
+Thermothrix	0	0	0	0	0	0	0	0	0	0
+Thermotoga	0	0	0	0	0	0	0	0	0	0
+Thermotogae (Class)	0	0	0	0	0	0	0	0	0	0
+Thermus	0	0	0	0	0	0	0	0	0	0
+TM7a	0	0	0	0	0	0	0	0	0	0
+Trichloromonas	0	0	0	0	0	0	0	0	0	0
+Trichococcus	0	0	0	0	0	0	0	0	0	0
+TTA-B61 (Class)	0	0	0	0	0	0	0	0	0	0
+Vallicoccus	0	0	0	0	0	0	0	0	0	0
+Vermiphilaceae (Family)	0	0	0	0	0	0	0	0	0	0
+Verrucomicrobiia (Class)	0	0	0	0	0	0	0	0	0	0
+W27 (Family)	0	0	0	0	0	0	0	0	0	0
+Williamsia	0	0	0	0	0	0	0	0	0	0
+Xanthobacter	0	0	0	0	0	0	0	0	0	0
+Xanthobacteraceae (Family)	0	0	0	0	0	0	0	0	0	0

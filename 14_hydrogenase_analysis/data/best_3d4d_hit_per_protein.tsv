@@ -1,0 +1,439 @@
+name	orf	aa	group_tested	best_ref	pident	aln_frac_of_query	evalue	bits	overall_top_group	overall_top_bits	overall_top_pident	synergistota
+Thermovirga lienii	k141_14061_13	475	3d	WP_014163745.1|Thermovirga_lienii|[NiFe]_Group_3d	100.000	1.00	0.0	982	[NiFe]_Group_3d	982.0	100.0	True
+Acetomicrobium sp002385485	k141_8194_28	475	3d	WP_009200281.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_3d	98.737	1.00	0.0	969	[NiFe]_Group_3d	969.0	98.737	True
+UBA1876 sp003446665	NODE_559_length_25722_cov_44.031993_9	475	3d	WP_014163745.1|Thermovirga_lienii|[NiFe]_Group_3d	81.156	0.98	0.0	815	[NiFe]_Group_3d	815.0	81.156	True
+Aminivibrio sp016756745	NODE_242_length_41289_cov_19.426477_36	477	3d	WP_024821667.1|Aminobacterium_mobile|[NiFe]_Group_3d	78.571	1.00	0.0	795	[NiFe]_Group_3d	795.0	78.571	True
+Aminivibrio sp009929115	NODE_189_length_46846_cov_7.278687_3	477	3d	WP_024821667.1|Aminobacterium_mobile|[NiFe]_Group_3d	77.311	1.00	0.0	793	[NiFe]_Group_3d	793.0	77.311	True
+Aminithiophilus sp016756725	k141_48447_17	481	3d	WP_029165455.1|Aminiphilus_circumscriptus|[NiFe]_Group_3d	78.298	0.98	0.0	784	[NiFe]_Group_3d	784.0	78.298	True
+Thermosynergistes sp001508935	k141_4320_84	473	3d	WP_009200281.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_3d	75.267	0.99	0.0	763	[NiFe]_Group_3d	763.0	75.267	True
+Thermosynergistes sp001508935	k141_4320_63	473	3d	WP_012582502.1|Dictyoglomus_turgidum|[NiFe]_Group_3d	67.019	1.00	0.0	686	[NiFe]_Group_3d	686.0	67.019	True
+Methanobacterium formicicum	NODE_330_length_53329_cov_3902.543361_20	482	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	47.182	0.99	6.71e-157	448	[NiFe]_Group_3c	956.0	95.851	False
+Methanobacterium sp000499765	NODE_34_length_76165_cov_19.286603_42	482	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	46.555	0.99	3.89e-155	444	[NiFe]_Group_3c	989.0	100.0	False
+Petrotoga	NODE_460_length_28588_cov_6.040074_10	482	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	46.138	0.99	1.40e-154	442	[NiFe]_Group_3c	838.0	82.365	False
+UBA117	k141_13860_8	488	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	46.347	0.98	1.43e-154	442	[NiFe]_Group_3c	835.0	82.158	False
+Methanobacterium_D sp030017655	NODE_1521_length_11461_cov_1.933245_10	482	3d	WP_014163745.1|Thermovirga_lienii|[NiFe]_Group_3d	45.738	1.00	4.50e-154	441	[NiFe]_Group_3c	858.0	84.025	False
+UBA117	k141_8320_27	472	3d	WP_029165455.1|Aminiphilus_circumscriptus|[NiFe]_Group_3d	44.068	1.00	1.38e-138	401	[NiFe]_Group_3c	904.0	90.042	False
+Methanobacterium sp000499765	NODE_5_length_125207_cov_20.019502_96	472	3d	WP_009200281.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_3d	43.220	1.00	3.52e-134	390	[NiFe]_Group_3c	958.0	97.246	False
+Methanobacterium formicicum	NODE_42_length_130283_cov_4076.265527_26	472	3d	WP_009200281.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_3d	43.220	1.00	1.09e-133	389	[NiFe]_Group_3c	963.0	97.669	False
+Methanobacterium_D sp030017655	NODE_726_length_21400_cov_2.236754_6	472	3d	WP_009200281.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_3d	42.616	1.00	3.71e-133	387	[NiFe]_Group_3c	836.0	83.051	False
+DTU008	NODE_1_length_1210245_cov_65.648089_764	503	3d	WP_013559391.1|Anaerolinea_thermophila|[NiFe]_Group_3d	40.900	0.97	5.86e-128	375	[NiFe]_Group_3c	835.0	75.848	False
+Desulfoscipio geothermicus	k141_41651_56	415	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	41.162	1.00	1.41e-111	330	[NiFe]_Group_3c	755.0	87.379	False
+Methanomassiliicoccus	k141_11950_1	381	3d	WP_013559391.1|Anaerolinea_thermophila|[NiFe]_Group_3d	38.583	1.00	3.42e-81	250	[NiFe]_Group_3c	677.0	83.465	False
+Thermacetogenium	k141_17768_2	437	3d	WP_018992236.1|Azoarcus_toluclasticus|[NiFe]_Group_3d	30.482	1.04	8.66e-52	175	[NiFe]_Group_3b	838.0	89.703	False
+UBA117	k141_22628_40	420	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	30.044	1.09	4.20e-51	172	[NiFe]_Group_3a	751.0	88.02	False
+Methanobacterium_D sp030017655	NODE_233_length_42127_cov_2.420425_49	407	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	30.369	1.13	1.66e-48	165	[NiFe]_Group_3a	701.0	82.801	False
+Methanobacterium sp000499765	NODE_6_length_125055_cov_20.920569_127	405	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	29.386	1.13	3.84e-48	164	[NiFe]_Group_3a	833.0	100.0	False
+Methanobacterium formicicum	NODE_39_length_134184_cov_4222.669229_127	405	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	29.451	1.12	1.84e-47	162	[NiFe]_Group_3a	806.0	95.309	False
+Methanobacterium_D sp030017655	NODE_862_length_18761_cov_1.822978_10	499	3d	WP_015789840.1|Halorhabdus_utahensis|[NiFe]_Group_3d	27.668	1.01	1.62e-46	162	[NiFe]_Group_3c	164.0	27.6	False
+Methanosarcina mazei	NODE_246_length_40924_cov_25.849729_31	455	3d	WP_004513769.1|Geobacter_metallireducens|[NiFe]_Group_3d	27.542	1.04	1.70e-43	153	[NiFe]_Group_3a	947.0	99.78	False
+Syntrophaceticus	k141_17817_2	354	3d	WP_018992236.1|Azoarcus_toluclasticus|[NiFe]_Group_3d	31.903	1.05	6.30e-43	149	[NiFe]_Group_3b	625.0	82.486	False
+JAAYAC01	k141_9768_6	480	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	24.850	1.04	2.84e-41	147	[NiFe]_Group_1a	853.0	83.958	False
+Nitratidesulfovibrio vulgaris	k141_32280_7	488	3d	WP_021287226.1|Sulfurimonas_sp._AST-10|[NiFe]_Group_3d	28.542	1.00	1.18e-40	146	[NiFe]_Group_1a	1008.0	100.0	False
+Anaerovirgula formicacetica	NODE_1436_length_17173_cov_69.872415_6	469	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	25.761	1.05	4.26e-40	144	[NiFe]_Group_1a	578.0	58.298	False
+Thermacetogenium	k141_29551_7	472	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	26.598	1.03	1.89e-39	142	[NiFe]_Group_1a	904.0	93.008	False
+Cupidesulfovibrio	NODE_7159_length_2209_cov_7.194522_2	489	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	25.941	0.98	1.14e-38	140	[NiFe]_Group_1a	798.0	77.71	False
+JANQEZ01	k141_41689_9	485	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	26.273	1.01	2.05e-38	139	[NiFe]_Group_1a	578.0	59.524	False
+Thermodesulfomicrobium sp003530935	NODE_15_length_142402_cov_31.531210_3	494	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	24.701	1.02	5.02e-37	135	[NiFe]_Group_1a	882.0	84.818	False
+Syntrophaceticus	k141_14276_2	358	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	28.010	1.14	2.49e-34	125	[NiFe]_Group_3a	712.0	94.693	False
+Citrobacter freundii	NODE_560_length_37807_cov_13.174666_12	567	3d	WP_015789840.1|Halorhabdus_utahensis|[NiFe]_Group_3d	25.919	1.01	2.43e-31	120	[NiFe]_Group_1c	1171.0	98.942	False
+Lacrimispora amygdalina	k141_28312_17	458	3d	WP_013966114.1|Nitrosomonas_sp._Is79A3|[NiFe]_Group_3d	25.577	1.04	4.10e-31	119	[NiFe]_Group_1a	751.0	74.891	False
+Cupidesulfovibrio	NODE_2598_length_8652_cov_9.392346_5	567	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	23.836	0.95	2.45e-30	117	[NiFe]_Group_1b	1014.0	85.362	False
+Citrobacter freundii	NODE_1385_length_17673_cov_13.389034_5	597	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	22.547	0.97	1.65e-29	115	[NiFe]_Group_1d	1221.0	97.822	False
+Desulfoscipio geothermicus	k141_59896_41	467	3d	WP_015789840.1|Halorhabdus_utahensis|[NiFe]_Group_3d	28.049	1.05	5.00e-30	115	[NiFe]_Group_1a	744.0	75.108	False
+Aminidesulfovibrio aminophilus	k141_25792_1	567	3d	WP_008526412.1|Halorhabdus_tiamatea|[NiFe]_Group_3d	23.732	0.97	4.37e-29	114	[NiFe]_Group_1b	1151.0	97.354	False
+Wolinella succinogenes	k141_44988_13	576	3d	WP_015789840.1|Halorhabdus_utahensis|[NiFe]_Group_3d	22.203	0.99	1.15e-27	109	[NiFe]_Group_1b	1183.0	98.264	False
+Nitratidesulfovibrio vulgaris	k141_32280_10	566	3d	WP_006512117.1|Xenococcus_sp._PCC_7305|[NiFe]_Group_3d	24.421	0.99	2.41e-27	108	[NiFe]_Group_1b	1179.0	99.823	False
+Thermodesulfomicrobium sp003530935	NODE_30_length_104800_cov_30.764194_92	558	3d	WP_013559391.1|Anaerolinea_thermophila|[NiFe]_Group_3d	23.211	1.03	1.23e-25	103	[NiFe]_Group_1b	1032.0	87.207	False
+Methanosarcina mazei	NODE_1135_length_14960_cov_27.607237_8	596	3d	WP_027388897.1|Chrysiogenes_arsenatis|[NiFe]_Group_3d	39.231	0.22	2.29e-25	103	[NiFe]_Group_1k	1234.0	100.0	False
+Nitratidesulfovibrio vulgaris	k141_1772_59	549	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	23.315	1.00	1.55e-24	100	[NiFe]_Group_1b	1145.0	100.0	False
+Proteiniphilum sp011620695	k141_9773_2	591	3d	WP_012582502.1|Dictyoglomus_turgidum|[NiFe]_Group_3d	28.934	0.33	1.78e-24	100	[NiFe]_Group_1k	1221.0	99.831	False
+Desulfoscipio geothermicus	k141_41651_55	64	3d	WP_011321324.1|Anabaena_variabilis|[NiFe]_Group_3d	62.500	1.00	5.06e-27	94.7	[NiFe]_Group_3c	130.0	90.625	False
+JACCQO01 sp015709205	k141_6940_4	550	3d	WP_015138057.1|Nostoc_sp._PCC_7524|[NiFe]_Group_3d	24.771	0.99	2.08e-21	90.9	[NiFe]_Group_1b	819.0	71.985	False
+DTU030	k141_57107_9	431	3d	WP_012470833.1|Geobacter_lovleyi|[NiFe]_Group_3d	29.483	0.76	1.25e-21	90.5	[NiFe]_Group_1a	550.0	60.88	False
+UBA117	k141_19770_22	380	3d	WP_014777645.1|Thiocystis_violascens|[NiFe]_Group_3d	23.341	1.15	1.88e-18	80.1	[NiFe]_Group_4i	670.0	83.333	False
+Methanobacterium sp000499765	NODE_6_length_125055_cov_20.920569_34	375	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	30.556	0.48	5.88e-17	75.5	[NiFe]_Group_4i	770.0	100.0	False
+Methanobacterium_D sp030017655	NODE_149_length_52230_cov_2.263737_27	384	3d	ADK12981.1|Thiocapsa_roseopersicina|[NiFe]_Group_3d	23.963	1.13	2.70e-16	73.6	[NiFe]_Group_4i	640.0	79.467	False
+Moorella sp003116935	k141_19340_9	575	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	23.246	0.79	4.32e-15	71.2	[NiFe]_Group_4a	1012.0	83.101	False
+UBA117	k141_8054_38	377	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	30.539	0.44	3.24e-15	70.1	[NiFe]_Group_4h	659.0	80.851	False
+Methanobacterium_D sp030017655	NODE_830_length_19357_cov_1.825755_6	381	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	33.566	0.38	3.76e-15	70.1	[NiFe]_Group_4h	617.0	77.128	False
+Methanobacterium formicicum	NODE_39_length_134184_cov_4222.669229_5	375	3d	WP_019509061.1|Pleurocapsa_sp._PCC_7319|[NiFe]_Group_3d	23.733	1.16	2.96e-15	70.1	[NiFe]_Group_4i	747.0	94.933	False
+DTU008	NODE_37_length_136601_cov_69.594378_127	358	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	21.889	1.21	1.10e-14	68.2	[NiFe]_Group_4e	429.0	56.546	False
+Thermotaleaceae	NODE_2331_length_7382_cov_4.129200_5	369	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	28.421	0.51	1.70e-14	67.8	[NiFe]_Group_4g	189.0	32.873	False
+Methanobacterium sp000499765	NODE_3_length_182341_cov_17.948883_128	378	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	28.402	0.45	2.41e-14	67.4	[NiFe]_Group_4h	783.0	100.0	False
+Methanobacterium formicicum	NODE_833_length_27555_cov_3408.784291_22	378	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	28.994	0.45	2.98e-14	67.4	[NiFe]_Group_4h	750.0	95.238	False
+Nitratidesulfovibrio vulgaris	k141_43619_38	358	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	31.333	0.42	4.57e-14	66.2	[NiFe]_Group_4e	738.0	100.0	False
+Aminidesulfovibrio aminophilus	k141_8307_6	79	3d	WP_014163745.1|Thermovirga_lienii|[NiFe]_Group_3d	44.776	0.85	4.13e-16	64.7	[NiFe]_Group_3b	124.0	76.389	False
+Methanosarcina mazei	NODE_516_length_26907_cov_25.694436_9	358	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	30.872	0.42	4.57e-13	63.2	[NiFe]_Group_4e	704.0	94.693	False
+Thermacetogenium	k141_28271_2	579	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	30.481	0.32	4.16e-12	61.6	[NiFe]_Group_4a	1092.0	91.71	False
+Thermacetogenium	k141_12005_7	360	3d	WP_006512117.1|Xenococcus_sp._PCC_7305|[NiFe]_Group_3d	29.508	0.51	2.18e-12	61.2	[NiFe]_Group_4e	718.0	95.278	False
+Cupidesulfovibrio	NODE_586_length_36528_cov_13.195295_25	358	3d	WP_011380994.1|Nitrosospira_multiformis|[NiFe]_Group_3d	19.853	1.14	3.66e-12	60.5	[NiFe]_Group_4e	716.0	95.251	False
+Aminithiophilus sp016756725	k141_24015_12	548	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	26.190	0.38	1.90e-11	59.7	[NiFe]_Group_4d	288.0	38.624	True
+Thermosynergistes sp001508935	k141_25014_6	412	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	23.144	1.11	1.46e-11	59.3	[NiFe]_Group_4d	692.0	79.854	True
+Aminivibrio sp009929115	NODE_407_length_30825_cov_6.402323_6	411	3d	WP_015113185.1|Nostoc_sp._PCC_7107|[NiFe]_Group_3d	22.222	1.03	1.31e-11	59.3	[NiFe]_Group_4d	662.0	77.037	True
+Cupidesulfovibrio	NODE_302_length_56525_cov_12.636143_21	382	3d	WP_010959484.1|Methylococcus_capsulatus|[NiFe]_Group_3d	21.934	1.11	1.01e-11	59.3	[NiFe]_Group_4c	723.0	93.085	False
+Citrobacter freundii	NODE_258_length_61635_cov_13.435791_30	569	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	37.895	0.17	3.60e-11	58.5	[NiFe]_Group_4a	1179.0	99.297	False
+Lacrimispora amygdalina	k141_30240_18	359	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	26.829	0.57	1.73e-11	58.5	[NiFe]_Group_4e	646.0	84.401	False
+Aminivibrio sp016756745	NODE_1217_length_13877_cov_19.375381_6	411	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	31.852	0.33	4.09e-11	57.8	[NiFe]_Group_4d	670.0	77.037	True
+Acetomicrobium sp002385485	k141_10464_2	411	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	23.605	1.13	4.46e-11	57.8	[NiFe]_Group_4d	842.0	98.783	True
+Nitratidesulfovibrio vulgaris	k141_41645_36	366	3d	WP_011765148.1|Azoarcus_sp._BH72|[NiFe]_Group_3d	27.419	0.51	2.78e-11	57.8	[NiFe]_Group_4c	752.0	100.0	False
+Thermodesulfomicrobium sp003530935	NODE_31_length_104272_cov_29.955443_29	358	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	20.482	1.16	8.50e-11	56.2	[NiFe]_Group_4e	647.0	84.637	False
+Wolinella succinogenes	k141_27805_6	579	3d	WP_012582502.1|Dictyoglomus_turgidum|[NiFe]_Group_3d	24.432	0.30	2.79e-10	55.8	[NiFe]_Group_4a	1209.0	100.0	False
+UBA1876 sp003446665	NODE_16_length_138092_cov_43.888957_137	412	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	26.776	0.44	1.43e-10	55.8	[NiFe]_Group_4d	747.0	84.951	True
+Thermovirga lienii	k141_13192_10	412	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	23.620	1.10	1.96e-10	55.5	[NiFe]_Group_4d	844.0	100.0	True
+JACCQO01 sp015709205	k141_22226_1	265	3d	WP_006910395.1|Cyanobium_sp._PCC_7001|[NiFe]_Group_3d	26.009	0.84	7.18e-11	55.5	[NiFe]_Group_4c	395.0	71.321	False
+JACCQO01 sp015709205	k141_20854_3	572	3d	WP_018992236.1|Azoarcus_toluclasticus|[NiFe]_Group_3d	25.051	0.86	4.71e-10	55.1	[NiFe]_Group_1b	295.0	33.333	False
+Aminidesulfovibrio aminophilus	k141_20854_3	572	3d	WP_018992236.1|Azoarcus_toluclasticus|[NiFe]_Group_3d	25.051	0.86	4.71e-10	55.1	[NiFe]_Group_1b	295.0	33.333	False
+DTU008	NODE_37_length_136601_cov_69.594378_135	517	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	26.601	0.39	1.35e-09	53.5	[NiFe]_Group_4f	441.0	45.349	False
+JAAYAC01	k141_25751_2	562	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	21.806	0.81	2.10e-09	53.1	[NiFe]_Group_4b	652.0	57.542	False
+Oleispirillum sp900079695	k141_5580_3	360	3d	WP_014807493.1|Anaerobaculum_mobile|[NiFe]_Group_3d	27.311	0.66	8.89e-10	53.1	[NiFe]_Group_4c	565.0	73.961	False
+Methanosarcina mazei	NODE_1096_length_15385_cov_28.089774_9	374	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	23.280	0.51	8.82e-09	50.1	[NiFe]_Group_4g	266.0	39.011	False
+Wolinella succinogenes	k141_45110_69	408	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	27.136	0.49	1.03e-08	50.1	[NiFe]_Group_4e	205.0	33.763	False
+Syntrophaceticus	k141_30566_2	44	3d	WP_005370476.1|Methylomicrobium_album|[NiFe]_Group_3d	54.545	1.00	1.63e-11	50.1	[NiFe]_Group_3c	96.3	97.727	False
+DTU008	NODE_30_length_148788_cov_67.869894_86	361	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	23.280	0.52	1.10e-08	49.7	[NiFe]_Group_4g	281.0	38.781	False
+Moorella sp003116935	k141_25176_47	371	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	33.824	0.18	3.53e-08	48.1	[NiFe]_Group_4g	239.0	37.709	False
+Desulfoscipio geothermicus	k141_39341_70	367	3d	WP_012582502.1|Dictyoglomus_turgidum|[NiFe]_Group_3d	22.699	0.44	5.79e-08	47.4	[NiFe]_Group_4g	245.0	38.674	False
+Methanosarcina mazei	NODE_249_length_40722_cov_31.571066_19	541	3d	WP_017305034.1|Spirulina_subsalsa|[NiFe]_Group_3d	24.171	0.39	1.00e-06	44.3	[NiFe]_Group_4f	358.0	37.833	False
+JAAYAC01	k141_29359_13	359	3d	WP_006512117.1|Xenococcus_sp._PCC_7305|[NiFe]_Group_3d	23.889	0.50	7.34e-07	43.9	[NiFe]_Group_4e	620.0	81.616	False
+Syntrophaceticus	k141_18331_1	158	3d	WP_014808238.1|Desulfomonile_tiedjei|[NiFe]_Group_3d	30.769	0.58	8.18e-07	41.2	[NiFe]_Group_4a	260.0	78.205	False
+Citrobacter freundii	NODE_1081_length_22018_cov_13.156900_9	600	3d	WP_013559677.1|Anaerolinea_thermophila|[NiFe]_Group_3d	35.385	0.11	1.48e-05	40.8	[NiFe]_Group_4b	217.0	30.608	False
+Arachnia	NODE_5615_length_2979_cov_6.698358_5	148	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	25.532	0.64	0.001	32.0	[NiFe]_Group_4e	78.6	39.252	False
+Moorella sp003116935	k141_26434_11	632	3d	WP_006931831.1|Labrenzia_aggregata|[NiFe]_Group_3d	31.373	0.08	0.019	31.2	[FeFe]_Group_A3	371.0	84.475	False
+Desulfoscipio geothermicus	k141_41651_28	447	3d	WP_006931831.1|Labrenzia_aggregata|[NiFe]_Group_3d	28.750	0.18	0.014	30.8	[FeFe]_Group_C1	299.0	80.0	False
+Thermacetogenium	k141_388_12	86	3d	WP_013029742.1|Sideroxydans_lithotrophicus|[NiFe]_Group_3d	27.273	0.90	5.33e-04	30.8	[NiFe]_Group_1a	74.7	41.463	False
+Aminidesulfovibrio aminophilus	k141_15461_6	387	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	25.806	0.32	0.024	30.0	[NiFe]_Group_4g	224.0	36.512	False
+JAAYFZ01	NODE_10328_length_1506_cov_3.691247_2	398	3d	WP_027404530.1|Aphanizomenon_flos-aquae|[NiFe]_Group_3d	33.333	0.17	0.030	29.6	[FeFe]_Group_B	257.0	68.539	False
+JACCQO01 sp015709205	k141_18301_1	277	3d	WP_015941206.1|Chloroflexus_aggregans|[NiFe]_Group_3d	30.000	0.22	0.023	29.3	[NiFe]_Group_4f	163.0	38.267	False
+Oceanotoga teriensis	k141_11353_27	495	3d	WP_013559391.1|Anaerolinea_thermophila|[NiFe]_Group_3d	30.263	0.15	0.061	28.9	[FeFe]_Group_B	151.0	46.784	False
+Desulfoscipio geothermicus	k141_41651_15	526	3d	WP_016389591.1|Cycloclasticus_sp._PY97M|[NiFe]_Group_3d	28.440	0.21	0.095	28.5	[FeFe]_Group_A3	418.0	83.406	False
+Thermotaleaceae	NODE_772_length_20470_cov_4.227784_16	593	3d	WP_012971066.1|Allochromatium_vinosum|[NiFe]_Group_3d	27.119	0.20	0.13	28.1	[FeFe]_Group_A3	311.0	67.873	False
+UMGS1388	NODE_1420_length_17338_cov_9.843546_9	674	3d	WP_011769610.1|Psychromonas_ingrahamii|[NiFe]_Group_3d	33.898	0.09	0.16	28.1	[FeFe]_Group_A3	401.0	78.448	False
+Moorella sp003116935	k141_14434_8	745	3d	WP_006276675.1|Cylindrospermopsis_raciborskii|[NiFe]_Group_3d	33.824	0.09	0.21	28.1	[FeFe]_Group_C3	326.0	89.143	False
+Lacrimispora amygdalina	k141_9416_6	580	3d	WP_014238042.1|Azospira_oryzae|[NiFe]_Group_3d	31.481	0.09	0.20	27.7	[FeFe]_Group_A3	353.0	74.545	False
+Thermovirga lienii	k141_15068_1	416	3d	WP_007042613.1|Thiorhodococcus_drewsii|[NiFe]_Group_3d	34.091	0.11	0.11	27.7	[FeFe]_Group_C1	357.0	98.864	True
+DTU030	k141_60358_62	578	3d	WP_020876264.1|Desulfococcus_multivorans|[NiFe]_Group_3d	24.000	0.17	0.26	27.3	[FeFe]_Group_A3	328.0	70.455	False
+JAAYAC01	k141_3758_1	608	3d	WP_011378516.1|Synechococcus_elongatus|[NiFe]_Group_3d	30.769	0.09	0.26	27.3	[FeFe]_Group_A3	395.0	90.0	False
+Clostridium_B	k141_8616_19	448	3d	WP_028582678.1|Desulfobulbus_japonicus|[NiFe]_Group_3d	29.730	0.08	0.19	27.3	[FeFe]_Group_B	297.0	76.111	False
+JANQEZ01	k141_8401_31	883	3d	WP_011466117.1|Rhodoferax_ferrireducens|[NiFe]_Group_3d	32.203	0.07	0.40	27.3	[FeFe]_Group_C3	159.0	46.552	False
+Ch29 sp013540605	k141_44508_5	870	3d	WP_004252763.1|Thauera_sp._63|[NiFe]_Group_3d	27.660	0.11	0.35	27.3	[FeFe]_Group_C3	164.0	44.444	False
+Ch29	k141_15857_101	579	3d	WP_015789840.1|Halorhabdus_utahensis|[NiFe]_Group_3d	33.333	0.07	0.29	26.9	[FeFe]_Group_A3	375.0	77.273	False
+DTU083	k141_15118_14	574	3d	WP_010959484.1|Methylococcus_capsulatus|[NiFe]_Group_3d	27.907	0.15	0.34	26.9	[FeFe]_Group_A3	285.0	61.991	False
+Seramator thermalis	k141_30092_14	590	3d	WP_011493687.1|Burkholderia_xenovorans|[NiFe]_Group_3d	25.000	0.28	0.42	26.6	[FeFe]_Group_A3	394.0	88.636	False
+JANQEZ01	k141_50250_8	483	3d	WP_027404530.1|Aphanizomenon_flos-aquae|[NiFe]_Group_3d	24.123	0.47	0.33	26.6	[FeFe]_Group_B	248.0	65.169	False
+Lacrimispora amygdalina	k141_28479_43	455	3d	WP_021287226.1|Sulfurimonas_sp._AST-10|[NiFe]_Group_3d	30.000	0.11	0.28	26.6	[FeFe]_Group_C1	341.0	93.75	False
+Cupidesulfovibrio	NODE_2419_length_9538_cov_10.981757_6	407	3d	WP_012548375.1|Dictyoglomus_thermophilum|[NiFe]_Group_3d	21.637	0.42	0.24	26.6	[NiFe]_Group_4g	225.0	35.556	False
+DTU083	k141_56960_50	579	3d	WP_020565381.1|Methylosarcina_fibrata|[NiFe]_Group_3d	27.848	0.14	0.53	26.2	[FeFe]_Group_A3	357.0	73.636	False
+Lacrimispora amygdalina	k141_28479_36	581	3d	WP_009205622.1|Sulfuricella_denitrificans|[NiFe]_Group_3d	32.394	0.12	0.51	26.2	[FeFe]_Group_A3	414.0	87.727	False
+Thermotaleaceae	NODE_3388_length_5088_cov_4.295177_1	584	3d	WP_011769610.1|Psychromonas_ingrahamii|[NiFe]_Group_3d	29.508	0.10	0.53	26.2	[FeFe]_Group_A3	380.0	81.818	False
+Acetoanaerobium noterae	k141_12007_15	577	3d	WP_011769610.1|Psychromonas_ingrahamii|[NiFe]_Group_3d	26.471	0.12	0.54	26.2	[FeFe]_Group_A3	358.0	75.0	False
+DTU083	k141_24928_14	602	3d	WP_011769610.1|Psychromonas_ingrahamii|[NiFe]_Group_3d	25.532	0.08	0.61	26.2	[FeFe]_Group_A3	361.0	79.545	False
+JAAYAC01	k141_9768_10	387	3d	WP_026687097.1|Azovibrio_restrictus|[NiFe]_Group_3d	25.510	0.25	0.31	26.2	[FeFe]_Group_A1	409.0	83.628	False
+Anaerovirgula formicacetica	NODE_15_length_182716_cov_68.110757_104	428	3d	WP_011699561.1|Syntrophobacter_fumaroxidans|[NiFe]_Group_3d	22.472	0.21	0.36	26.2	[FeFe]_Group_C1	216.0	55.056	False
+Aminivibrio sp009929115	NODE_407_length_30825_cov_6.402323_7	184	3d	WP_017324543.1|Synechococcus_sp._PCC_7336|[NiFe]_Group_3d	25.620	0.66	0.11	26.2	[NiFe]_Group_4a	67.8	35.417	True
+JANQEZ01	k141_8401_35	575	3d	WP_011516268.1|Cupriavidus_metallidurans|[NiFe]_Group_3d	40.000	0.07	0.78	25.8	[FeFe]_Group_A3	321.0	67.273	False
+Oceanotoga teriensis	k141_15218_13	571	3d	WP_019865758.1|Methylovulum_miyakonense|[NiFe]_Group_3d	28.289	0.27	0.67	25.8	[FeFe]_Group_A3	320.0	75.234	False
+Thermotaleaceae	NODE_279_length_37949_cov_4.118416_7	576	3d	WP_011385756.1|Magnetospirillum_magneticum|[NiFe]_Group_3d	37.931	0.05	0.72	25.8	[FeFe]_Group_A3	320.0	66.364	False
+Desulfoscipio geothermicus	k141_21064_90	674	3d	WP_015724758.1|Desulfobulbus_propionicus|[NiFe]_Group_3d	34.043	0.07	0.88	25.8	[FeFe]_Group_A3	355.0	80.275	False
+Acetoanaerobium noterae	k141_37234_16	568	3d	WP_008273694.1|Cyanothece_sp._CCY0110|[NiFe]_Group_3d	36.585	0.07	0.78	25.8	[FeFe]_Group_C3	182.0	47.727	False
+Ch29	k141_43853_12	874	3d	WP_015765571.1|Accumulibacter_phosphatis|[NiFe]_Group_3d	42.424	0.04	1.2	25.8	[FeFe]_Group_C3	145.0	42.262	False
+Proteiniclasticum sp003514505	k141_14338_2	566	3d	WP_018412521.1|Methyloversatilis_sp._NVD|[NiFe]_Group_3d	25.641	0.14	0.64	25.8	[FeFe]_Group_C3	204.0	55.747	False
+JAAYFZ01	NODE_14747_length_1112_cov_4.553453_1	260	3d	WP_008193041.1|Labrenzia_alexandrii|[NiFe]_Group_3d	29.412	0.26	0.23	25.8	[FeFe]_Group_C1	127.0	50.0	False
+JACCQO01 sp015709205	k141_22226_2	180	3d	WP_028317309.1|Desulfobulbus_elongatus|[NiFe]_Group_3d	34.545	0.31	0.13	25.8	[NiFe]_Group_4g	57.4	35.0	False
+Petrotoga	NODE_2709_length_6407_cov_5.086447_1	569	3d	WP_008203468.1|Microcystis_sp._T1-4|[NiFe]_Group_3d	30.159	0.11	0.81	25.4	[FeFe]_Group_A3	432.0	96.296	False
+Anaerovirgula formicacetica	NODE_14_length_183490_cov_73.244255_109	581	3d	WP_011769610.1|Psychromonas_ingrahamii|[NiFe]_Group_3d	35.897	0.07	1.1	25.4	[FeFe]_Group_A3	414.0	92.273	False
+Clostridium_B	k141_30079_16	466	3d	WP_027856531.1|Marinobacterium_jannaschii|[NiFe]_Group_3d	22.222	0.21	0.74	25.4	[FeFe]_Group_A4	391.0	82.727	False
+Soehngenia	k141_14033_2	580	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	26.562	0.11	0.82	25.4	[FeFe]_Group_A2	330.0	73.684	False
+Ch29	k141_60892_37	592	3d	WP_011769610.1|Psychromonas_ingrahamii|[NiFe]_Group_3d	33.333	0.07	0.98	25.4	[FeFe]_Group_A3	410.0	89.091	False
+DTU030	k141_5592_4	674	3d	WP_012591738.1|Methylocella_silvestris|[NiFe]_Group_3d	31.034	0.09	1.1	25.4	[FeFe]_Group_A3	392.0	77.586	False
+Soehngenia	k141_10503_10	564	3d	WP_012305837.1|Synechococcus_sp._PCC_7002|[NiFe]_Group_3d	24.561	0.30	0.92	25.4	[FeFe]_Group_A3	330.0	68.95	False
+Proteiniclasticum sp003514505	k141_47189_27	505	3d	WP_014551946.1|Geobacter_sulfurreducens|[NiFe]_Group_3d	25.000	0.15	0.73	25.4	[FeFe]_Group_B	245.0	62.36	False
+DTU083	k141_56960_43	449	3d	WP_006931831.1|Labrenzia_aggregata|[NiFe]_Group_3d	35.897	0.09	0.63	25.4	[FeFe]_Group_C1	213.0	56.897	False
+JANQEZ01	k141_53850_34	416	3d	WP_028085013.1|Dolichospermum_circinale|[NiFe]_Group_3d	29.091	0.13	0.66	25.4	[FeFe]_Group_C1	281.0	76.301	False
+Seramator thermalis	k141_30092_8	456	3d	WP_014163745.1|Thermovirga_lienii|[NiFe]_Group_3d	29.268	0.09	0.71	25.4	[FeFe]_Group_C1	284.0	76.571	False
+Moorella sp003116935	k141_14434_20	457	3d	WP_028864775.1|Psychromonas_aquimarina|[NiFe]_Group_3d	32.203	0.13	0.79	25.4	[FeFe]_Group_C1	186.0	55.491	False
+JACCQO01 sp015709205	k141_8050_1	264	3d	WP_011686721.1|Solibacter_usitatus|[NiFe]_Group_3d	25.843	0.34	0.36	25.4	[NiFe]_Group_4f	114.0	41.765	False
+Thermacetogenium	k141_12005_6	125	3d	WP_016874926.1|Chlorogloeopsis_fritschii|[NiFe]_Group_3d	46.154	0.21	0.10	25.4	none	0	0	False
+JANQEZ01	k141_60182_3	590	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	35.849	0.09	1.3	25.0	[FeFe]_Group_A3	330.0	72.947	False
+Thermotaleaceae	NODE_42_length_93715_cov_4.084455_46	619	3d	WP_011781268.1|Mycobacterium_vanbaalenii|[NiFe]_Group_3d	27.586	0.14	1.4	25.0	[FeFe]_Group_A3	374.0	79.638	False
+Gudongella oleilytica	NODE_710_length_30700_cov_87.142079_2	578	3d	WP_028864775.1|Psychromonas_aquimarina|[NiFe]_Group_3d	40.000	0.03	1.3	25.0	[FeFe]_Group_A2	343.0	74.429	False
+Lacrimispora amygdalina	k141_6462_57	415	3d	WP_028457902.1|Chloroflexus_sp._Y-396-1|[NiFe]_Group_3d	32.787	0.15	0.93	25.0	[FeFe]_Group_B	322.0	91.061	False
+Soehngenia	k141_1843_9	500	3d	WP_011686721.1|Solibacter_usitatus|[NiFe]_Group_3d	33.333	0.07	1.1	25.0	[FeFe]_Group_B	254.0	66.854	False
+UMGS1388	NODE_1372_length_17839_cov_8.513158_8	434	3d	WP_011699561.1|Syntrophobacter_fumaroxidans|[NiFe]_Group_3d	32.609	0.11	0.95	25.0	[FeFe]_Group_C1	202.0	55.114	False
+UMGS1388	NODE_1372_length_17839_cov_8.513158_1	374	3d	WP_005661842.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_3d	21.359	0.28	0.75	25.0	[FeFe]_Group_A3	146.0	74.699	False
+UBA1876 sp003446665	NODE_16_length_138092_cov_43.888957_138	182	3d	WP_016514321.1|Microcystis_aeruginosa|[NiFe]_Group_3d	34.043	0.26	0.24	25.0	[NiFe]_Group_4a	64.7	41.667	True
+Proteiniphilum saccharofermentans	k141_30067_11	597	3d	WP_028088931.1|Dolichospermum_circinale|[NiFe]_Group_3d	41.379	0.05	1.5	24.6	[FeFe]_Group_A3	451.0	97.727	False
+Desulfoscipio geothermicus	k141_50776_7	426	3d	WP_008273694.1|Cyanothece_sp._CCY0110|[NiFe]_Group_3d	27.523	0.26	1.1	24.6	[FeFe]_Group_B	302.0	77.654	False
+Aminithiophilus sp016756725	k141_32734_93	624	3d	WP_014208491.1|Mycobacterium_rhodesiae|[NiFe]_Group_3d	32.727	0.09	2.0	24.6	[FeFe]_Group_A3	369.0	82.297	True
+Clostridium_B	k141_25619_8	496	3d	WP_006931831.1|Labrenzia_aggregata|[NiFe]_Group_3d	36.667	0.06	1.4	24.6	[FeFe]_Group_B	283.0	75.281	False
+Desulfoscipio geothermicus	k141_21064_89	578	3d	WP_019509061.1|Pleurocapsa_sp._PCC_7319|[NiFe]_Group_3d	21.250	0.14	1.5	24.6	[FeFe]_Group_C3	261.0	71.098	False
+Anaerovirgula formicacetica	NODE_62_length_115339_cov_69.116825_2	572	3d	WP_013966114.1|Nitrosomonas_sp._Is79A3|[NiFe]_Group_3d	30.952	0.07	1.6	24.6	[FeFe]_Group_C3	135.0	38.857	False
+Moorella sp003116935	k141_25291_12	752	3d	WP_004174406.1|Nitrosospira_sp._APG3|[NiFe]_Group_3d	30.556	0.05	2.5	24.6	[FeFe]_Group_C3	318.0	92.442	False
+JANQEZ01	k141_33014_15	417	3d	WP_011686721.1|Solibacter_usitatus|[NiFe]_Group_3d	28.889	0.22	1.2	24.6	[FeFe]_Group_C1	223.0	59.195	False
+DTU030	k141_60358_69	448	3d	WP_020161995.1|Cycloclasticus_pugetii|[NiFe]_Group_3d	38.462	0.09	1.3	24.6	[FeFe]_Group_C1	189.0	56.069	False
+Aminithiophilus sp016756725	k141_23925_3	436	3d	WP_009756785.1|Fischerella_sp._JSC-11|[NiFe]_Group_3d	26.119	0.31	1.1	24.6	[FeFe]_Group_C1	182.0	51.445	True
+DTU008	NODE_37_length_136601_cov_69.594378_128	116	3d	WP_008526412.1|Halorhabdus_tiamatea|[NiFe]_Group_3d	28.889	0.39	0.16	24.6	none	0	0	False
+Proteiniphilum sp011620695	k141_4255_36	588	3d	WP_011699561.1|Syntrophobacter_fumaroxidans|[NiFe]_Group_3d	29.032	0.11	2.2	24.3	[FeFe]_Group_A3	351.0	70.513	False
+DTU083	k141_46710_12	602	3d	WP_015765571.1|Accumulibacter_phosphatis|[NiFe]_Group_3d	30.000	0.10	2.4	24.3	[FeFe]_Group_A3	344.0	71.364	False
+JAAYFZ01	NODE_9424_length_1648_cov_5.556811_1	292	3d	WP_015182972.1|Microcoleus_sp._PCC_7113|[NiFe]_Group_3d	41.935	0.11	1.0	24.3	[FeFe]_Group_A3	295.0	67.13	False
+Lacrimispora amygdalina	k141_28479_31	577	3d	WP_014163745.1|Thermovirga_lienii|[NiFe]_Group_3d	48.276	0.05	1.9	24.3	[FeFe]_Group_C3	319.0	82.955	False
+JAAYFZ01	NODE_7963_length_1966_cov_4.421245_2	355	3d	WP_011493687.1|Burkholderia_xenovorans|[NiFe]_Group_3d	29.091	0.15	1.4	24.3	[FeFe]_Group_B	201.0	54.494	False
+Aminivibrio sp009929115	NODE_479_length_27841_cov_8.528216_24	572	3d	WP_011765148.1|Azoarcus_sp._BH72|[NiFe]_Group_3d	22.222	0.11	2.3	24.3	[FeFe]_Group_C3	189.0	54.023	True
+Thermotaleaceae	NODE_527_length_26668_cov_4.106558_21	444	3d	WP_028455450.1|Chitinilyticum_litopenaei|[NiFe]_Group_3d	24.242	0.15	1.6	24.3	[FeFe]_Group_C1	236.0	63.584	False
+Aminivibrio sp009929115	NODE_739_length_21074_cov_7.019063_6	438	3d	WP_004174406.1|Nitrosospira_sp._APG3|[NiFe]_Group_3d	30.137	0.17	1.7	24.3	[FeFe]_Group_C1	175.0	50.0	True
+Thermosynergistes sp001508935	k141_4320_74	439	3d	WP_013048933.1|Aminobacterium_colombiense|[NiFe]_Group_3d	27.907	0.10	1.7	24.3	[FeFe]_Group_C1	191.0	56.25	True
+Thermovirga lienii	k141_13192_11	329	3d	WP_011958239.1|Roseiflexus_sp._RS-1|[NiFe]_Group_3d	33.333	0.15	1.2	24.3	none	0	0	True
+Thermovirga lienii	k141_13192_9	183	3d	WP_014551946.1|Geobacter_sulfurreducens|[NiFe]_Group_3d	32.000	0.27	0.45	24.3	[NiFe]_Group_4a	66.2	29.333	True
+Methanomassiliicoccus	k141_11730_5	251	3d	WP_014208491.1|Mycobacterium_rhodesiae|[NiFe]_Group_3d	38.889	0.14	0.69	24.3	none	0	0	False
+Methanobacterium sp000499765	NODE_1_length_387174_cov_19.544178_289	334	3d	WP_027856531.1|Marinobacterium_jannaschii|[NiFe]_Group_3d	26.471	0.10	1.3	24.3	none	0	0	False
+JANQEZ01	k141_59906_13	597	3d	WP_014163745.1|Thermovirga_lienii|[NiFe]_Group_3d	26.882	0.16	2.6	23.9	[FeFe]_Group_A3	389.0	83.784	False
+Proteiniclasticum sp003514505	k141_1518_36	584	3d	WP_028864775.1|Psychromonas_aquimarina|[NiFe]_Group_3d	28.889	0.08	3.2	23.9	[FeFe]_Group_A3	362.0	80.0	False
+Aminidesulfovibrio aminophilus	k141_4922_3	567	3d	WP_006562473.1|Oscillochloris_trichoides|[NiFe]_Group_3d	24.457	0.32	2.5	23.9	[FeFe]_Group_A2	453.0	100.0	False
+DTU083	k141_15118_19	871	3d	WP_015151979.1|Oscillatoria_acuminata|[NiFe]_Group_3d	37.500	0.05	4.1	23.9	[FeFe]_Group_C3	139.0	39.286	False
+Proteiniphilum sp011620695	k141_4255_33	459	3d	WP_014808238.1|Desulfomonile_tiedjei|[NiFe]_Group_3d	35.000	0.09	1.9	23.9	[FeFe]_Group_C1	280.0	75.706	False
+Aminidesulfovibrio aminophilus	k141_912_3	199	3d	WP_007191642.1|Thiocapsa_marina|[NiFe]_Group_3d	52.632	0.10	0.82	23.9	[FeFe]_Group_A1	75.9	100.0	False
+UBA117	k141_4933_115	350	3d	WP_006669190.1|Arthrospira_maxima|[NiFe]_Group_3d	23.913	0.26	1.4	23.9	none	0	0	False
+Methanobacterium formicicum	NODE_746_length_29603_cov_4159.871159_10	334	3d	WP_027856531.1|Marinobacterium_jannaschii|[NiFe]_Group_3d	26.471	0.10	1.3	23.9	none	0	0	False
+Desulfoscipio geothermicus	k141_39341_72	179	3d	WP_016389591.1|Cycloclasticus_sp._PY97M|[NiFe]_Group_3d	40.476	0.23	0.58	23.9	none	0	0	False
+Desulfoscipio geothermicus	k141_41651_22	573	3d	WP_017294725.1|Geminocystis_herdmanii|[NiFe]_Group_3d	28.000	0.09	3.6	23.5	[FeFe]_Group_A3	367.0	85.388	False
+Oceanotoga teriensis	k141_24488_9	578	3d	WP_015789840.1|Halorhabdus_utahensis|[NiFe]_Group_3d	34.615	0.04	3.7	23.5	[FeFe]_Group_A1	309.0	67.421	False
+Nitratidesulfovibrio vulgaris	k141_40418_34	606	3d	WP_029165455.1|Aminiphilus_circumscriptus|[NiFe]_Group_3d	31.373	0.08	4.3	23.5	[FeFe]_Group_A2	449.0	100.0	False
+Acetomicrobium sp002385485	k141_8194_19	439	3d	WP_027388897.1|Chrysiogenes_arsenatis|[NiFe]_Group_3d	30.769	0.09	2.8	23.5	[FeFe]_Group_C1	216.0	58.621	True
+Aminivibrio sp016756745	NODE_1217_length_13877_cov_19.375381_7	184	3d	WP_015765571.1|Accumulibacter_phosphatis|[NiFe]_Group_3d	71.429	0.08	0.90	23.5	[NiFe]_Group_4f	63.2	28.455	True
+Methanobacterium_D sp030017655	NODE_2237_length_7725_cov_2.343856_5	369	3d	WP_004174406.1|Nitrosospira_sp._APG3|[NiFe]_Group_3d	21.970	0.36	2.5	23.5	none	0	0	False
+Methanobacterium_D sp030017655	NODE_535_length_26323_cov_2.229262_16	353	3d	WP_011781268.1|Mycobacterium_vanbaalenii|[NiFe]_Group_3d	28.378	0.21	2.1	23.5	none	0	0	False
+Moorella sp003116935	k141_14434_14	573	3d	WP_013816969.1|Methylomonas_methanica|[NiFe]_Group_3d	22.388	0.12	4.8	23.1	[FeFe]_Group_A3	404.0	93.151	False
+JAAYAC01	k141_25788_8	574	3d	WP_006512920.1|Leptolyngbya_sp._PCC_7375|[NiFe]_Group_3d	29.091	0.10	5.0	23.1	[FeFe]_Group_A1	425.0	95.455	False
+Acetomicrobium sp002385485	k141_39047_13	574	3d	WP_015941206.1|Chloroflexus_aggregans|[NiFe]_Group_3d	27.941	0.12	5.1	23.1	[FeFe]_Group_A3	323.0	74.545	True
+Proteiniphilum sp011620695	k141_4255_27	590	3d	WP_028088931.1|Dolichospermum_circinale|[NiFe]_Group_3d	37.931	0.05	5.2	23.1	[FeFe]_Group_A3	410.0	91.818	False
+Lacrimispora amygdalina	k141_28479_33	484	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	30.435	0.10	3.8	23.1	[FeFe]_Group_B	321.0	85.876	False
+JANQEZ01	k141_50250_10	540	3d	WP_028085013.1|Dolichospermum_circinale|[NiFe]_Group_3d	25.510	0.18	4.6	23.1	[FeFe]_Group_C3	213.0	55.114	False
+Proteiniphilum saccharofermentans	k141_30067_17	454	3d	WP_028994701.1|Azonexus_hydrophilus|[NiFe]_Group_3d	34.694	0.11	4.1	23.1	[FeFe]_Group_C1	365.0	98.315	False
+Nitratidesulfovibrio vulgaris	k141_41645_35	181	3d	WP_010959484.1|Methylococcus_capsulatus|[NiFe]_Group_3d	30.769	0.50	1.1	23.1	[NiFe]_Group_4b	61.2	37.383	False
+Methanobacterium sp000499765	NODE_1_length_387174_cov_19.544178_328	351	3d	WP_018412521.1|Methyloversatilis_sp._NVD|[NiFe]_Group_3d	20.588	0.39	2.6	23.1	none	0	0	False
+Methanobacterium formicicum	NODE_1043_length_22821_cov_4147.998331_1	351	3d	WP_018412521.1|Methyloversatilis_sp._NVD|[NiFe]_Group_3d	20.588	0.39	2.6	23.1	none	0	0	False
+Gudongella oleilytica	NODE_181_length_74543_cov_88.080604_32	578	3d	WP_027856531.1|Marinobacterium_jannaschii|[NiFe]_Group_3d	25.000	0.06	6.4	22.7	[FeFe]_Group_A3	355.0	71.364	False
+Thermodesulfomicrobium sp003530935	NODE_43_length_92853_cov_42.127854_65	421	3d	WP_011189453.1|Desulfotalea_psychrophila|[NiFe]_Group_3d	22.917	0.23	4.3	22.7	[FeFe]_Group_A1	384.0	86.473	False
+Moorella sp003116935	k141_25291_6	460	3d	WP_005505390.1|Grimontia_hollisae|[NiFe]_Group_3d	42.105	0.08	5.0	22.7	[FeFe]_Group_A4	452.0	98.643	False
+UMGS1388	NODE_1966_length_12255_cov_10.639426_9	415	3d	WP_009341606.1|Raphidiopsis_brookii|[NiFe]_Group_3d	27.778	0.13	4.4	22.7	[FeFe]_Group_B	283.0	70.556	False
+DTU030	k141_3211_8	445	3d	WP_015765571.1|Accumulibacter_phosphatis|[NiFe]_Group_3d	38.636	0.10	5.5	22.7	[FeFe]_Group_B	256.0	67.797	False
+Ch29	k141_15857_107	424	3d	WP_015216232.1|Anabaena_cylindrica|[NiFe]_Group_3d	24.615	0.15	4.1	22.7	[FeFe]_Group_C1	205.0	50.847	False
+UBA1876 sp003446665	NODE_559_length_25722_cov_44.031993_18	441	3d	WP_008616907.1|Magnetospirillum_sp._SO-1|[NiFe]_Group_3d	28.571	0.16	4.8	22.7	[FeFe]_Group_C1	240.0	65.896	True
+Methanosarcina mazei	NODE_1096_length_15385_cov_28.089774_10	158	3d	WP_015110900.1|Cyanobium_gracile|[NiFe]_Group_3d	40.741	0.17	1.1	22.7	[NiFe]_Group_4f	66.2	32.558	False
+Thermosynergistes sp001508935	k141_25014_7	182	3d	WP_016389591.1|Cycloclasticus_sp._PY97M|[NiFe]_Group_3d	34.483	0.16	1.6	22.7	[NiFe]_Group_4b	69.3	43.373	True
+Wolinella succinogenes	k141_45110_68	266	3d	WP_015079811.1|Anabaena_sp._90|[NiFe]_Group_3d	36.842	0.07	2.4	22.7	[NiFe]_Group_4b	59.7	38.095	False
+Thermotaleaceae	NODE_2331_length_7382_cov_4.129200_6	613	3d	WP_015175286.1|Oscillatoria_nigro-viridis|[NiFe]_Group_3d	26.389	0.12	6.5	22.7	none	0	0	False
+DTU030	k141_32659_5	658	3d	WP_006910395.1|Cyanobium_sp._PCC_7001|[NiFe]_Group_3d	50.000	0.03	9.5	22.3	[FeFe]_Group_A3	270.0	63.033	False
+JANQEZ01	k141_60337_3	450	3d	WP_004252763.1|Thauera_sp._63|[NiFe]_Group_3d	29.730	0.08	5.7	22.3	[FeFe]_Group_B	290.0	71.823	False
+Thermotaleaceae	NODE_279_length_37949_cov_4.118416_2	355	3d	WP_028317309.1|Desulfobulbus_elongatus|[NiFe]_Group_3d	21.429	0.20	4.6	22.3	[FeFe]_Group_C3	157.0	46.328	False
+Methanosarcina mazei	NODE_1096_length_15385_cov_28.089774_7	136	3d	WP_013029742.1|Sideroxydans_lithotrophicus|[NiFe]_Group_3d	38.462	0.38	1.5	22.3	none	0	0	False
+Nitratidesulfovibrio vulgaris	k141_40418_36	421	3d	WP_002937457.1|Thauera_sp._27|[NiFe]_Group_3d	23.333	0.36	6.9	21.9	[FeFe]_Group_A1	455.0	100.0	False
+DTU030	k141_32659_7	571	3d	WP_007191642.1|Thiocapsa_marina|[NiFe]_Group_3d	27.083	0.08	9.9	21.9	[FeFe]_Group_C3	160.0	50.289	False
+Aminivibrio sp016756745	NODE_365_length_32707_cov_19.073584_27	439	3d	WP_004174406.1|Nitrosospira_sp._APG3|[NiFe]_Group_3d	26.214	0.23	8.1	21.9	[FeFe]_Group_C1	173.0	50.575	True
+Aminivibrio sp016756745	NODE_1217_length_13877_cov_19.375381_5	332	3d	WP_011958239.1|Roseiflexus_sp._RS-1|[NiFe]_Group_3d	35.897	0.12	6.0	21.9	none	0	0	True
+Aminivibrio sp009929115	NODE_407_length_30825_cov_6.402323_5	332	3d	WP_011958239.1|Roseiflexus_sp._RS-1|[NiFe]_Group_3d	42.857	0.08	5.2	21.9	none	0	0	True
+DTU008	NODE_30_length_148788_cov_67.869894_88	250	3d	WP_027388897.1|Chrysiogenes_arsenatis|[NiFe]_Group_3d	25.641	0.16	3.8	21.9	none	0	0	False
+Nitratidesulfovibrio vulgaris	k141_43619_37	130	3d	WP_014434113.1|Caldilinea_aerophila|[NiFe]_Group_3d	26.027	0.56	1.6	21.9	[NiFe]_Group_4b	43.5	31.313	False
+Ch29	k141_42485_16	265	3d	WP_014163745.1|Thermovirga_lienii|[NiFe]_Group_3d	38.462	0.10	5.7	21.6	[FeFe]_Group_B	68.6	73.684	False
+Aminidesulfovibrio aminophilus	k141_15461_7	184	3d	WP_020565381.1|Methylosarcina_fibrata|[NiFe]_Group_3d	19.512	0.22	3.5	21.6	[NiFe]_Group_4b	66.6	35.398	False
+Acetomicrobium sp002385485	k141_10464_3	181	3d	WP_011493687.1|Burkholderia_xenovorans|[NiFe]_Group_3d	38.462	0.14	3.4	21.6	[NiFe]_Group_4b	63.9	37.349	True
+Aminidesulfovibrio aminophilus	k141_12550_5	226	3d	ADK12981.1|Thiocapsa_roseopersicina|[NiFe]_Group_3d	33.333	0.13	6.9	21.2	[FeFe]_Group_A1	401.0	100.0	False
+Proteiniclasticum sp003514505	k141_34608_1	105	3d	WP_011493687.1|Burkholderia_xenovorans|[NiFe]_Group_3d	28.571	0.40	1.9	21.2	[FeFe]_Group_A3	77.0	82.927	False
+Acetomicrobium sp002385485	k141_10464_1	273	3d	WP_011958239.1|Roseiflexus_sp._RS-1|[NiFe]_Group_3d	37.500	0.15	7.6	21.2	none	0	0	True
+Ch29	k141_42485_17	109	3d	WP_010959484.1|Methylococcus_capsulatus|[NiFe]_Group_3d	34.783	0.21	3.0	20.8	[FeFe]_Group_B	79.7	63.636	False
+Ch29 sp013540605	k141_21012_5	100	3d	WP_028585846.1|Desulfobulbus_mediterraneus|[NiFe]_Group_3d	41.176	0.34	2.5	20.8	[FeFe]_Group_B	65.5	61.364	False
+Thermotaleaceae	NODE_2331_length_7382_cov_4.129200_4	184	3d	WP_013293541.1|Gallionella_capsiferriformans|[NiFe]_Group_3d	37.500	0.13	7.3	20.8	[NiFe]_Group_4b	64.3	32.624	False
+Arachnia	NODE_5615_length_2979_cov_6.698358_4	229	3d	WP_013451671.1|Calditerrivibrio_nitroreducens|[NiFe]_Group_3d	38.095	0.09	9.4	20.8	[NiFe]_Group_4b	77.8	33.784	False
+Moorella sp003116935	k141_25176_48	150	3d	WP_029165455.1|Aminiphilus_circumscriptus|[NiFe]_Group_3d	35.714	0.28	4.5	20.8	[NiFe]_Group_4b	72.4	41.509	False
+Oleispirillum sp900079695	k141_5580_4	212	3d	WP_011466117.1|Rhodoferax_ferrireducens|[NiFe]_Group_3d	35.294	0.16	8.7	20.8	[NiFe]_Group_4b	58.5	42.857	False
+Cupidesulfovibrio	NODE_302_length_56525_cov_12.636143_20	221	3d	WP_026596337.1|Methylohalobius_crimeensis|[NiFe]_Group_3d	53.333	0.07	7.3	20.8	[NiFe]_Group_4b	54.3	53.191	False
+Desulfoscipio geothermicus	k141_39341_69	147	3d	WP_011380994.1|Nitrosospira_multiformis|[NiFe]_Group_3d	32.353	0.23	8.0	20.0	[NiFe]_Group_4b	75.9	43.299	False
+DTU030	k141_43500_5	105	3d	WP_023411848.1|Thiohalocapsa_sp._PB-PSB1|[NiFe]_Group_3d	26.389	0.69	5.8	19.6	[FeFe]_Group_A3	82.0	87.805	False
+Thermovirga lienii	k141_13192_10	412	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	100.000	1.00	0.0	844	[NiFe]_Group_4d	844.0	100.0	True
+Acetomicrobium sp002385485	k141_10464_2	411	4d	WP_009200527.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_4d	98.783	1.00	0.0	842	[NiFe]_Group_4d	842.0	98.783	True
+UBA1876 sp003446665	NODE_16_length_138092_cov_43.888957_137	412	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	84.951	1.00	0.0	747	[NiFe]_Group_4d	747.0	84.951	True
+Thermosynergistes sp001508935	k141_25014_6	412	4d	WP_014807277.1|Anaerobaculum_mobile|[NiFe]_Group_4d	79.854	1.00	0.0	692	[NiFe]_Group_4d	692.0	79.854	True
+Aminivibrio sp016756745	NODE_1217_length_13877_cov_19.375381_6	411	4d	WP_013048648.1|Aminobacterium_colombiense|[NiFe]_Group_4d	77.037	0.99	0.0	670	[NiFe]_Group_4d	670.0	77.037	True
+Aminivibrio sp009929115	NODE_407_length_30825_cov_6.402323_6	411	4d	WP_013048648.1|Aminobacterium_colombiense|[NiFe]_Group_4d	77.037	0.99	0.0	662	[NiFe]_Group_4d	662.0	77.037	True
+JAAYAC01	k141_25751_2	562	4d	WP_004066458.1|Thermococcus_litoralis|[NiFe]_Group_4d	45.250	0.71	1.36e-105	318	[NiFe]_Group_4b	652.0	57.542	False
+Methanosarcina mazei	NODE_516_length_26907_cov_25.694436_9	358	4d	WP_014734412.1|Pyrococcus_sp._ST04|[NiFe]_Group_4d	42.318	1.04	5.34e-101	299	[NiFe]_Group_4e	704.0	94.693	False
+Lacrimispora amygdalina	k141_30240_18	359	4d	WP_004038443.1|Methanofollis_liminatans|[NiFe]_Group_4d	41.351	1.03	4.44e-99	293	[NiFe]_Group_4e	646.0	84.401	False
+Moorella sp003116935	k141_19340_9	575	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	42.317	0.69	3.36e-94	288	[NiFe]_Group_4a	1012.0	83.101	False
+Aminithiophilus sp016756725	k141_24015_12	548	4d	WP_014807277.1|Anaerobaculum_mobile|[NiFe]_Group_4d	38.624	0.69	1.86e-94	288	[NiFe]_Group_4d	288.0	38.624	True
+Cupidesulfovibrio	NODE_302_length_56525_cov_12.636143_21	382	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	37.135	0.99	7.18e-95	284	[NiFe]_Group_4c	723.0	93.085	False
+Nitratidesulfovibrio vulgaris	k141_41645_36	366	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	38.947	1.04	4.28e-95	283	[NiFe]_Group_4c	752.0	100.0	False
+Cupidesulfovibrio	NODE_586_length_36528_cov_13.195295_25	358	4d	WP_004038443.1|Methanofollis_liminatans|[NiFe]_Group_4d	42.162	1.03	2.86e-94	281	[NiFe]_Group_4e	716.0	95.251	False
+Thermacetogenium	k141_28271_2	579	4d	WP_004038443.1|Methanofollis_liminatans|[NiFe]_Group_4d	40.759	0.68	7.36e-90	277	[NiFe]_Group_4a	1092.0	91.71	False
+DTU008	NODE_37_length_136601_cov_69.594378_127	358	4d	WP_014734412.1|Pyrococcus_sp._ST04|[NiFe]_Group_4d	41.287	1.04	1.00e-91	275	[NiFe]_Group_4e	429.0	56.546	False
+Nitratidesulfovibrio vulgaris	k141_43619_38	358	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	40.650	1.03	3.64e-91	273	[NiFe]_Group_4e	738.0	100.0	False
+Oleispirillum sp900079695	k141_5580_3	360	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	38.814	1.03	5.75e-91	273	[NiFe]_Group_4c	565.0	73.961	False
+Thermacetogenium	k141_12005_7	360	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	41.019	1.04	7.95e-91	272	[NiFe]_Group_4e	718.0	95.278	False
+Citrobacter freundii	NODE_258_length_61635_cov_13.435791_30	569	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	40.554	0.70	8.73e-88	271	[NiFe]_Group_4a	1179.0	99.297	False
+Thermodesulfomicrobium sp003530935	NODE_31_length_104272_cov_29.955443_29	358	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	38.315	1.03	4.10e-90	271	[NiFe]_Group_4e	647.0	84.637	False
+Wolinella succinogenes	k141_27805_6	579	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	37.275	0.67	6.32e-87	270	[NiFe]_Group_4a	1209.0	100.0	False
+JAAYAC01	k141_29359_13	359	4d	WP_004066458.1|Thermococcus_litoralis|[NiFe]_Group_4d	40.860	1.04	1.15e-86	262	[NiFe]_Group_4e	620.0	81.616	False
+Methanobacterium_D sp030017655	NODE_830_length_19357_cov_1.825755_6	381	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	38.402	1.02	1.23e-81	249	[NiFe]_Group_4h	617.0	77.128	False
+Methanobacterium sp000499765	NODE_3_length_182341_cov_17.948883_128	378	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	36.693	1.02	2.34e-77	238	[NiFe]_Group_4h	783.0	100.0	False
+Methanobacterium formicicum	NODE_833_length_27555_cov_3408.784291_22	378	4d	WP_004066437.1|Thermococcus_litoralis|[NiFe]_Group_4d	36.528	1.02	3.86e-77	238	[NiFe]_Group_4h	750.0	95.238	False
+UBA117	k141_8054_38	377	4d	WP_004066437.1|Thermococcus_litoralis|[NiFe]_Group_4d	34.271	1.04	3.24e-75	233	[NiFe]_Group_4h	659.0	80.851	False
+Methanosarcina mazei	NODE_1096_length_15385_cov_28.089774_9	374	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	34.324	0.99	1.50e-75	233	[NiFe]_Group_4g	266.0	39.011	False
+JACCQO01 sp015709205	k141_22226_1	265	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	40.370	1.02	2.57e-72	221	[NiFe]_Group_4c	395.0	71.321	False
+Methanobacterium sp000499765	NODE_6_length_125055_cov_20.920569_34	375	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	36.729	0.99	4.93e-69	217	[NiFe]_Group_4i	770.0	100.0	False
+DTU008	NODE_30_length_148788_cov_67.869894_86	361	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	34.239	1.02	9.80e-69	216	[NiFe]_Group_4g	281.0	38.781	False
+Methanobacterium formicicum	NODE_39_length_134184_cov_4222.669229_5	375	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	36.193	0.99	6.45e-68	214	[NiFe]_Group_4i	747.0	94.933	False
+Moorella sp003116935	k141_25176_47	371	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	32.514	0.99	3.57e-67	212	[NiFe]_Group_4g	239.0	37.709	False
+Desulfoscipio geothermicus	k141_39341_70	367	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	33.962	1.01	2.12e-66	209	[NiFe]_Group_4g	245.0	38.674	False
+UBA117	k141_19770_22	380	4d	WP_004066437.1|Thermococcus_litoralis|[NiFe]_Group_4d	35.809	0.99	1.20e-65	208	[NiFe]_Group_4i	670.0	83.333	False
+Methanobacterium_D sp030017655	NODE_149_length_52230_cov_2.263737_27	384	4d	WP_014013072.1|Thermococcus_sp._4557|[NiFe]_Group_4d	32.982	0.99	1.77e-65	208	[NiFe]_Group_4i	640.0	79.467	False
+DTU008	NODE_37_length_136601_cov_69.594378_135	517	4d	WP_012751197.1|Thermococcus_gammatolerans|[NiFe]_Group_4d	33.245	0.73	1.25e-60	199	[NiFe]_Group_4f	441.0	45.349	False
+Methanosarcina mazei	NODE_249_length_40722_cov_31.571066_19	541	4d	WP_014807277.1|Anaerobaculum_mobile|[NiFe]_Group_4d	34.239	0.68	3.28e-57	191	[NiFe]_Group_4f	358.0	37.833	False
+Aminidesulfovibrio aminophilus	k141_15461_6	387	4d	WP_014734412.1|Pyrococcus_sp._ST04|[NiFe]_Group_4d	34.474	0.98	2.36e-57	187	[NiFe]_Group_4g	224.0	36.512	False
+Cupidesulfovibrio	NODE_2419_length_9538_cov_10.981757_6	407	4d	WP_014734412.1|Pyrococcus_sp._ST04|[NiFe]_Group_4d	34.865	0.91	1.58e-54	180	[NiFe]_Group_4g	225.0	35.556	False
+Citrobacter freundii	NODE_1081_length_22018_cov_13.156900_9	600	4d	WP_004066437.1|Thermococcus_litoralis|[NiFe]_Group_4d	30.357	0.65	2.10e-50	173	[NiFe]_Group_4b	217.0	30.608	False
+Wolinella succinogenes	k141_45110_69	408	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	27.889	0.98	3.42e-50	168	[NiFe]_Group_4e	205.0	33.763	False
+Thermotaleaceae	NODE_2331_length_7382_cov_4.129200_5	369	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	29.891	1.00	6.04e-49	164	[NiFe]_Group_4g	189.0	32.873	False
+Syntrophaceticus	k141_18331_1	158	4d	WP_011449544.1|Methanospirillum_hungatei|[NiFe]_Group_4d	41.447	0.96	1.64e-32	113	[NiFe]_Group_4a	260.0	78.205	False
+JACCQO01 sp015709205	k141_18301_1	277	4d	WP_014122750.1|Thermococcus_sp._AM4|[NiFe]_Group_4d	28.623	1.00	2.53e-25	97.8	[NiFe]_Group_4f	163.0	38.267	False
+Methanosarcina mazei	NODE_246_length_40924_cov_25.849729_31	455	4d	WP_014807277.1|Anaerobaculum_mobile|[NiFe]_Group_4d	25.180	0.92	9.29e-23	93.6	[NiFe]_Group_3a	947.0	99.78	False
+UBA117	k141_22628_40	420	4d	WP_009200527.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_4d	22.368	0.90	4.39e-20	85.1	[NiFe]_Group_3a	751.0	88.02	False
+Methanobacterium sp000499765	NODE_6_length_125055_cov_20.920569_127	405	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	23.280	0.93	5.22e-20	84.7	[NiFe]_Group_3a	833.0	100.0	False
+Methanobacterium_D sp030017655	NODE_233_length_42127_cov_2.420425_49	407	4d	WP_013905871.1|Pyrococcus_yayanosii|[NiFe]_Group_4d	26.406	1.00	6.18e-20	84.7	[NiFe]_Group_3a	701.0	82.801	False
+Methanobacterium formicicum	NODE_39_length_134184_cov_4222.669229_127	405	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	24.074	1.07	6.91e-20	84.3	[NiFe]_Group_3a	806.0	95.309	False
+Syntrophaceticus	k141_14276_2	358	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	24.112	1.10	4.41e-19	81.3	[NiFe]_Group_3a	712.0	94.693	False
+DTU030	k141_57107_9	431	4d	WP_009164181.1|Pyramidobacter_piscolens|[NiFe]_Group_4d	33.103	0.34	6.07e-18	79.0	[NiFe]_Group_1a	550.0	60.88	False
+Citrobacter freundii	NODE_560_length_37807_cov_13.174666_12	567	4d	WP_005662523.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_4d	40.278	0.13	3.42e-15	71.2	[NiFe]_Group_1c	1171.0	98.942	False
+Desulfoscipio geothermicus	k141_59896_41	467	4d	WP_009164181.1|Pyramidobacter_piscolens|[NiFe]_Group_4d	30.769	0.33	8.05e-15	69.3	[NiFe]_Group_1a	744.0	75.108	False
+JAAYAC01	k141_9768_6	480	4d	WP_009164181.1|Pyramidobacter_piscolens|[NiFe]_Group_4d	28.571	0.41	1.09e-14	68.9	[NiFe]_Group_1a	853.0	83.958	False
+Cupidesulfovibrio	NODE_2598_length_8652_cov_9.392346_5	567	4d	WP_005662523.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_4d	32.184	0.15	2.46e-14	68.6	[NiFe]_Group_1b	1014.0	85.362	False
+Citrobacter freundii	NODE_1385_length_17673_cov_13.389034_5	597	4d	WP_014807277.1|Anaerobaculum_mobile|[NiFe]_Group_4d	35.632	0.15	3.16e-14	68.2	[NiFe]_Group_1d	1221.0	97.822	False
+Acetomicrobium sp002385485	k141_8194_28	475	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	23.666	0.91	5.37e-14	67.0	[NiFe]_Group_3d	969.0	98.737	True
+Nitratidesulfovibrio vulgaris	k141_32280_10	566	4d	WP_005662523.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_4d	31.731	0.18	1.20e-13	66.2	[NiFe]_Group_1b	1179.0	99.823	False
+Lacrimispora amygdalina	k141_28312_17	458	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	39.286	0.18	7.69e-14	66.2	[NiFe]_Group_1a	751.0	74.891	False
+Thermacetogenium	k141_17768_2	437	4d	WP_004038443.1|Methanofollis_liminatans|[NiFe]_Group_4d	25.362	0.95	6.63e-14	66.2	[NiFe]_Group_3b	838.0	89.703	False
+Nitratidesulfovibrio vulgaris	k141_32280_7	488	4d	WP_014807277.1|Anaerobaculum_mobile|[NiFe]_Group_4d	32.432	0.23	2.95e-13	64.7	[NiFe]_Group_1a	1008.0	100.0	False
+Nitratidesulfovibrio vulgaris	k141_1772_59	549	4d	WP_009200527.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_4d	30.000	0.20	3.81e-13	64.7	[NiFe]_Group_1b	1145.0	100.0	False
+Wolinella succinogenes	k141_44988_13	576	4d	WP_024821984.1|Aminobacterium_mobile|[NiFe]_Group_4d	35.294	0.15	1.71e-12	62.8	[NiFe]_Group_1b	1183.0	98.264	False
+Cupidesulfovibrio	NODE_7159_length_2209_cov_7.194522_2	489	4d	WP_009164181.1|Pyramidobacter_piscolens|[NiFe]_Group_4d	36.471	0.17	1.33e-12	62.8	[NiFe]_Group_1a	798.0	77.71	False
+JACCQO01 sp015709205	k141_6940_4	550	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	33.065	0.23	1.40e-12	62.8	[NiFe]_Group_1b	819.0	71.985	False
+Aminidesulfovibrio aminophilus	k141_25792_1	567	4d	WP_005662523.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_4d	28.571	0.19	3.38e-12	61.6	[NiFe]_Group_1b	1151.0	97.354	False
+Thermacetogenium	k141_29551_7	472	4d	WP_024821984.1|Aminobacterium_mobile|[NiFe]_Group_4d	34.483	0.18	3.28e-12	61.2	[NiFe]_Group_1a	904.0	93.008	False
+Aminithiophilus sp016756725	k141_48447_17	481	4d	WP_014013086.1|Thermococcus_sp._4557|[NiFe]_Group_4d	25.180	0.87	4.09e-12	61.2	[NiFe]_Group_3d	784.0	78.298	True
+Thermodesulfomicrobium sp003530935	NODE_15_length_142402_cov_31.531210_3	494	4d	WP_014807277.1|Anaerobaculum_mobile|[NiFe]_Group_4d	31.532	0.22	3.59e-12	61.2	[NiFe]_Group_1a	882.0	84.818	False
+JANQEZ01	k141_41689_9	485	4d	WP_009200527.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_4d	36.170	0.19	4.53e-12	60.8	[NiFe]_Group_1a	578.0	59.524	False
+Arachnia	NODE_5615_length_2979_cov_6.698358_5	148	4d	WP_013467760.1|Thermococcus_barophilus|[NiFe]_Group_4d	30.556	0.73	1.04e-13	60.8	[NiFe]_Group_4e	78.6	39.252	False
+Thermosynergistes sp001508935	k141_4320_84	473	4d	WP_009164181.1|Pyramidobacter_piscolens|[NiFe]_Group_4d	26.901	0.36	5.77e-12	60.5	[NiFe]_Group_3d	763.0	75.267	True
+Anaerovirgula formicacetica	NODE_1436_length_17173_cov_69.872415_6	469	4d	WP_009200527.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_4d	37.209	0.18	7.31e-12	60.1	[NiFe]_Group_1a	578.0	58.298	False
+UBA1876 sp003446665	NODE_559_length_25722_cov_44.031993_9	475	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	31.034	0.31	1.03e-11	59.7	[NiFe]_Group_3d	815.0	81.156	True
+Thermovirga lienii	k141_14061_13	475	4d	WP_004038443.1|Methanofollis_liminatans|[NiFe]_Group_4d	22.565	0.89	2.10e-11	58.9	[NiFe]_Group_3d	982.0	100.0	True
+Thermodesulfomicrobium sp003530935	NODE_30_length_104800_cov_30.764194_92	558	4d	WP_005662523.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_4d	30.189	0.19	4.93e-11	58.2	[NiFe]_Group_1b	1032.0	87.207	False
+Thermosynergistes sp001508935	k141_4320_63	473	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	23.077	0.88	6.44e-11	57.4	[NiFe]_Group_3d	686.0	67.019	True
+Aminivibrio sp016756745	NODE_242_length_41289_cov_19.426477_36	477	4d	WP_010867842.1|Pyrococcus_abyssi|[NiFe]_Group_4d	22.406	0.89	3.42e-10	55.1	[NiFe]_Group_3d	795.0	78.571	True
+Methanobacterium sp000499765	NODE_5_length_125207_cov_20.019502_96	472	4d	WP_012572555.1|Thermococcus_onnurineus|[NiFe]_Group_4d	26.531	0.42	4.99e-10	54.7	[NiFe]_Group_3c	958.0	97.246	False
+Aminivibrio sp009929115	NODE_189_length_46846_cov_7.278687_3	477	4d	WP_014734412.1|Pyrococcus_sp._ST04|[NiFe]_Group_4d	20.631	0.86	6.79e-10	54.3	[NiFe]_Group_3d	793.0	77.311	True
+Syntrophaceticus	k141_17817_2	354	4d	WP_015849571.1|Thermococcus_sibiricus|[NiFe]_Group_4d	25.478	0.44	5.81e-10	53.5	[NiFe]_Group_3b	625.0	82.486	False
+Methanobacterium formicicum	NODE_42_length_130283_cov_4076.265527_26	472	4d	WP_012572555.1|Thermococcus_onnurineus|[NiFe]_Group_4d	25.510	0.42	3.42e-09	52.0	[NiFe]_Group_3c	963.0	97.669	False
+Methanobacterium_D sp030017655	NODE_862_length_18761_cov_1.822978_10	499	4d	WP_012572555.1|Thermococcus_onnurineus|[NiFe]_Group_4d	25.000	0.37	3.68e-09	52.0	[NiFe]_Group_3c	164.0	27.6	False
+JACCQO01 sp015709205	k141_8050_1	264	4d	WP_015849571.1|Thermococcus_sibiricus|[NiFe]_Group_4d	29.885	0.33	8.24e-10	52.0	[NiFe]_Group_4f	114.0	41.765	False
+Proteiniphilum sp011620695	k141_9773_2	591	4d	WP_015849571.1|Thermococcus_sibiricus|[NiFe]_Group_4d	34.211	0.13	8.47e-09	51.2	[NiFe]_Group_1k	1221.0	99.831	False
+Methanobacterium formicicum	NODE_330_length_53329_cov_3902.543361_20	482	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	43.137	0.11	1.66e-08	49.7	[NiFe]_Group_3c	956.0	95.851	False
+UBA117	k141_8320_27	472	4d	WP_004066458.1|Thermococcus_litoralis|[NiFe]_Group_4d	22.902	0.93	1.96e-08	49.7	[NiFe]_Group_3c	904.0	90.042	False
+Methanobacterium sp000499765	NODE_34_length_76165_cov_19.286603_42	482	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	43.137	0.11	2.11e-08	49.3	[NiFe]_Group_3c	989.0	100.0	False
+Petrotoga	NODE_460_length_28588_cov_6.040074_10	482	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	45.098	0.11	3.05e-08	48.9	[NiFe]_Group_3c	838.0	82.365	False
+Methanobacterium_D sp030017655	NODE_1521_length_11461_cov_1.933245_10	482	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	43.137	0.11	3.79e-08	48.5	[NiFe]_Group_3c	858.0	84.025	False
+Methanosarcina mazei	NODE_1135_length_14960_cov_27.607237_8	596	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	26.000	0.25	7.68e-08	48.1	[NiFe]_Group_1k	1234.0	100.0	False
+UBA117	k141_13860_8	488	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	45.098	0.10	7.27e-08	47.8	[NiFe]_Group_3c	835.0	82.158	False
+Methanobacterium_D sp030017655	NODE_726_length_21400_cov_2.236754_6	472	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	22.038	0.89	9.96e-08	47.4	[NiFe]_Group_3c	836.0	83.051	False
+DTU008	NODE_1_length_1210245_cov_65.648089_764	503	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	22.078	0.46	1.73e-07	46.6	[NiFe]_Group_3c	835.0	75.848	False
+JACCQO01 sp015709205	k141_20854_3	572	4d	WP_005662523.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_4d	39.216	0.09	5.36e-05	38.9	[NiFe]_Group_1b	295.0	33.333	False
+Aminidesulfovibrio aminophilus	k141_20854_3	572	4d	WP_005662523.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_4d	39.216	0.09	5.36e-05	38.9	[NiFe]_Group_1b	295.0	33.333	False
+Methanomassiliicoccus	k141_11950_1	381	4d	WP_014013086.1|Thermococcus_sp._4557|[NiFe]_Group_4d	30.000	0.39	6.87e-05	37.7	[NiFe]_Group_3c	677.0	83.465	False
+Desulfoscipio geothermicus	k141_41651_56	415	4d	WP_010885519.1|Pyrococcus_horikoshii|[NiFe]_Group_4d	27.103	0.26	0.003	32.7	[NiFe]_Group_3c	755.0	87.379	False
+Thermacetogenium	k141_388_12	86	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	28.571	0.81	8.72e-04	30.0	[NiFe]_Group_1a	74.7	41.463	False
+JAAYAC01	k141_3758_1	608	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	26.415	0.17	0.051	29.6	[FeFe]_Group_A3	395.0	90.0	False
+JAAYAC01	k141_25788_8	574	4d	WP_011251041.1|Thermococcus_kodakarensis|[NiFe]_Group_4d	24.138	0.15	0.057	29.3	[FeFe]_Group_A1	425.0	95.455	False
+Lacrimispora amygdalina	k141_28479_31	577	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	25.263	0.16	0.070	28.9	[FeFe]_Group_C3	319.0	82.955	False
+Acetomicrobium sp002385485	k141_8194_19	439	4d	WP_004038443.1|Methanofollis_liminatans|[NiFe]_Group_4d	27.083	0.22	0.079	28.5	[FeFe]_Group_C1	216.0	58.621	True
+Aminidesulfovibrio aminophilus	k141_8307_6	79	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	46.154	0.33	0.004	28.1	[NiFe]_Group_3b	124.0	76.389	False
+DTU083	k141_15118_19	871	4d	WP_029166411.1|Aminiphilus_circumscriptus|[NiFe]_Group_4d	31.034	0.07	0.35	27.3	[FeFe]_Group_C3	139.0	39.286	False
+DTU083	k141_56960_43	449	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	40.351	0.13	0.20	26.9	[FeFe]_Group_C1	213.0	56.897	False
+UMGS1388	NODE_1966_length_12255_cov_10.639426_9	415	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	33.333	0.10	0.26	26.6	[FeFe]_Group_B	283.0	70.556	False
+Ch29	k141_43853_12	874	4d	WP_004066458.1|Thermococcus_litoralis|[NiFe]_Group_4d	28.750	0.09	0.65	26.6	[FeFe]_Group_C3	145.0	42.262	False
+UBA1876 sp003446665	NODE_559_length_25722_cov_44.031993_18	441	4d	WP_014122750.1|Thermococcus_sp._AM4|[NiFe]_Group_4d	38.235	0.08	0.29	26.6	[FeFe]_Group_C1	240.0	65.896	True
+Anaerovirgula formicacetica	NODE_14_length_183490_cov_73.244255_109	581	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	29.070	0.15	0.49	26.2	[FeFe]_Group_A3	414.0	92.273	False
+JANQEZ01	k141_8401_31	883	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	35.484	0.04	0.93	26.2	[FeFe]_Group_C3	159.0	46.552	False
+JANQEZ01	k141_33014_15	417	4d	WP_005662523.1|Dethiosulfovibrio_peptidovorans|[NiFe]_Group_4d	22.667	0.36	0.51	25.8	[FeFe]_Group_C1	223.0	59.195	False
+Aminithiophilus sp016756725	k141_32734_93	624	4d	WP_011449544.1|Methanospirillum_hungatei|[NiFe]_Group_4d	35.484	0.05	1.00	25.4	[FeFe]_Group_A3	369.0	82.297	True
+Thermotaleaceae	NODE_527_length_26668_cov_4.106558_21	444	4d	WP_015283654.1|Aciduliprofundum_sp._MAR08-339|[NiFe]_Group_4d	31.000	0.23	0.65	25.4	[FeFe]_Group_C1	236.0	63.584	False
+Methanobacterium sp000499765	NODE_1_length_387174_cov_19.544178_328	351	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	21.739	0.52	0.52	25.4	none	0	0	False
+Methanobacterium formicicum	NODE_1043_length_22821_cov_4147.998331_1	351	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	21.739	0.52	0.52	25.4	none	0	0	False
+Soehngenia	k141_14033_2	580	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	24.468	0.16	1.3	25.0	[FeFe]_Group_A2	330.0	73.684	False
+Methanomassiliicoccus	k141_11730_5	251	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	31.944	0.29	0.41	25.0	none	0	0	False
+UMGS1388	NODE_1372_length_17839_cov_8.513158_8	434	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	23.622	0.29	0.99	24.6	[FeFe]_Group_C1	202.0	55.114	False
+Desulfoscipio geothermicus	k141_41651_28	447	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	42.857	0.08	1.0	24.6	[FeFe]_Group_C1	299.0	80.0	False
+Ch29	k141_15857_107	424	4d	WP_015849571.1|Thermococcus_sibiricus|[NiFe]_Group_4d	23.529	0.20	1.3	24.6	[FeFe]_Group_C1	205.0	50.847	False
+Aminithiophilus sp016756725	k141_23925_3	436	4d	WP_014734412.1|Pyrococcus_sp._ST04|[NiFe]_Group_4d	51.852	0.06	1.2	24.6	[FeFe]_Group_C1	182.0	51.445	True
+Syntrophaceticus	k141_30566_2	44	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	28.571	0.64	0.017	24.6	[NiFe]_Group_3c	96.3	97.727	False
+Ch29	k141_43853_16	584	4d	WP_014013086.1|Thermococcus_sp._4557|[NiFe]_Group_4d	43.478	0.04	2.0	24.3	[FeFe]_Group_A3	324.0	66.667	False
+Thermotaleaceae	NODE_3388_length_5088_cov_4.295177_1	584	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	22.619	0.14	2.1	24.3	[FeFe]_Group_A3	380.0	81.818	False
+UMGS1388	NODE_1420_length_17338_cov_9.843546_9	674	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	33.333	0.05	2.4	24.3	[FeFe]_Group_A3	401.0	78.448	False
+Desulfoscipio geothermicus	k141_21064_89	578	4d	WP_014122750.1|Thermococcus_sp._AM4|[NiFe]_Group_4d	50.000	0.04	2.2	24.3	[FeFe]_Group_C3	261.0	71.098	False
+Moorella sp003116935	k141_14434_8	745	4d	WP_029166411.1|Aminiphilus_circumscriptus|[NiFe]_Group_4d	39.024	0.06	2.9	24.3	[FeFe]_Group_C3	326.0	89.143	False
+Proteiniphilum saccharofermentans	k141_30067_17	454	4d	WP_015283654.1|Aciduliprofundum_sp._MAR08-339|[NiFe]_Group_4d	28.169	0.16	1.8	24.3	[FeFe]_Group_C1	365.0	98.315	False
+Proteiniphilum sp011620695	k141_4255_33	459	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	25.490	0.22	1.5	24.3	[FeFe]_Group_C1	280.0	75.706	False
+Acetoanaerobium noterae	k141_44534_13	456	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	34.211	0.08	2.1	23.9	[FeFe]_Group_A4	331.0	69.545	False
+Clostridium_B	k141_8616_19	448	4d	WP_014013072.1|Thermococcus_sp._4557|[NiFe]_Group_4d	28.571	0.11	1.8	23.9	[FeFe]_Group_B	297.0	76.111	False
+Soehngenia	k141_1843_9	500	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	33.333	0.11	2.5	23.9	[FeFe]_Group_B	254.0	66.854	False
+Ch29 sp013540605	k141_44508_5	870	4d	WP_004066458.1|Thermococcus_litoralis|[NiFe]_Group_4d	25.301	0.10	4.5	23.9	[FeFe]_Group_C3	164.0	44.444	False
+Arachnia	NODE_5615_length_2979_cov_6.698358_4	229	4d	WP_029166411.1|Aminiphilus_circumscriptus|[NiFe]_Group_4d	37.209	0.19	0.98	23.9	[NiFe]_Group_4b	77.8	33.784	False
+Oleispirillum sp900079695	k141_5580_4	212	4d	WP_009164181.1|Pyramidobacter_piscolens|[NiFe]_Group_4d	36.364	0.16	0.71	23.9	[NiFe]_Group_4b	58.5	42.857	False
+UBA117	k141_4933_115	350	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	38.710	0.09	1.6	23.9	none	0	0	False
+Methanobacterium_D sp030017655	NODE_2237_length_7725_cov_2.343856_5	369	4d	WP_014013086.1|Thermococcus_sp._4557|[NiFe]_Group_4d	25.424	0.16	1.5	23.9	none	0	0	False
+Petrotoga	NODE_2709_length_6407_cov_5.086447_1	569	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	31.915	0.08	3.9	23.5	[FeFe]_Group_A3	432.0	96.296	False
+Ch29	k141_15857_101	579	4d	WP_011012581.1|Pyrococcus_furiosus|[NiFe]_Group_4d	26.415	0.09	3.9	23.5	[FeFe]_Group_A3	375.0	77.273	False
+Ch29	k141_60892_37	592	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	22.449	0.17	4.2	23.5	[FeFe]_Group_A3	410.0	89.091	False
+Thermotaleaceae	NODE_279_length_37949_cov_4.118416_2	355	4d	WP_029166411.1|Aminiphilus_circumscriptus|[NiFe]_Group_4d	25.000	0.14	2.1	23.5	[FeFe]_Group_C3	157.0	46.328	False
+Proteiniclasticum sp003514505	k141_14338_2	566	4d	WP_011012581.1|Pyrococcus_furiosus|[NiFe]_Group_4d	39.394	0.06	3.9	23.5	[FeFe]_Group_C3	204.0	55.747	False
+Moorella sp003116935	k141_25291_12	752	4d	WP_010885519.1|Pyrococcus_horikoshii|[NiFe]_Group_4d	26.190	0.06	4.7	23.5	[FeFe]_Group_C3	318.0	92.442	False
+Methanobacterium_D sp030017655	NODE_535_length_26323_cov_2.229262_16	353	4d	WP_011833332.1|Methanocorpusculum_labreanum|[NiFe]_Group_4d	28.846	0.15	2.0	23.5	none	0	0	False
+Thermotaleaceae	NODE_42_length_93715_cov_4.084455_46	619	4d	WP_011012581.1|Pyrococcus_furiosus|[NiFe]_Group_4d	32.203	0.10	5.1	23.1	[FeFe]_Group_A3	374.0	79.638	False
+Proteiniphilum saccharofermentans	k141_30067_11	597	4d	WP_009200527.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_4d	39.130	0.04	5.2	23.1	[FeFe]_Group_A3	451.0	97.727	False
+JAAYAC01	k141_9768_10	387	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	32.558	0.11	2.7	23.1	[FeFe]_Group_A1	409.0	83.628	False
+Seramator thermalis	k141_30092_14	590	4d	WP_013048648.1|Aminobacterium_colombiense|[NiFe]_Group_4d	28.571	0.06	5.0	23.1	[FeFe]_Group_A3	394.0	88.636	False
+Proteiniphilum sp011620695	k141_4255_27	590	4d	WP_009200527.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_4d	39.130	0.04	5.1	23.1	[FeFe]_Group_A3	410.0	91.818	False
+Thermodesulfomicrobium sp003530935	NODE_43_length_92853_cov_42.127854_65	421	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	29.661	0.28	2.9	23.1	[FeFe]_Group_A1	384.0	86.473	False
+JANQEZ01	k141_50250_10	540	4d	WP_009200527.1|Anaerobaculum_hydrogeniformans|[NiFe]_Group_4d	27.119	0.11	4.4	23.1	[FeFe]_Group_C3	213.0	55.114	False
+Lacrimispora amygdalina	k141_28479_36	581	4d	WP_010479563.1|Thermococcus_zilligii|[NiFe]_Group_4d	31.707	0.07	6.9	22.7	[FeFe]_Group_A3	414.0	87.727	False
+Moorella sp003116935	k141_26434_11	632	4d	WP_024821984.1|Aminobacterium_mobile|[NiFe]_Group_4d	33.333	0.06	6.4	22.7	[FeFe]_Group_A3	371.0	84.475	False
+Oceanotoga teriensis	k141_24488_9	578	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	22.222	0.16	6.3	22.7	[FeFe]_Group_A1	309.0	67.421	False
+Proteiniclasticum sp003514505	k141_1518_36	584	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	26.471	0.12	7.0	22.7	[FeFe]_Group_A3	362.0	80.0	False
+Desulfoscipio geothermicus	k141_41651_15	526	4d	WP_024821984.1|Aminobacterium_mobile|[NiFe]_Group_4d	26.882	0.18	5.0	22.7	[FeFe]_Group_A3	418.0	83.406	False
+DTU083	k141_46710_12	602	4d	WP_004077410.1|Methanoplanus_limicola|[NiFe]_Group_4d	23.846	0.22	7.2	22.7	[FeFe]_Group_A3	344.0	71.364	False
+Desulfoscipio geothermicus	k141_21064_90	674	4d	WP_013905871.1|Pyrococcus_yayanosii|[NiFe]_Group_4d	35.897	0.06	7.4	22.7	[FeFe]_Group_A3	355.0	80.275	False
+Aminivibrio sp009929115	NODE_479_length_27841_cov_8.528216_24	572	4d	WP_015283654.1|Aciduliprofundum_sp._MAR08-339|[NiFe]_Group_4d	23.529	0.09	6.0	22.7	[FeFe]_Group_C3	189.0	54.023	True
+Anaerovirgula formicacetica	NODE_62_length_115339_cov_69.116825_2	572	4d	WP_015283654.1|Aciduliprofundum_sp._MAR08-339|[NiFe]_Group_4d	37.500	0.06	5.8	22.7	[FeFe]_Group_C3	135.0	38.857	False
+Lacrimispora amygdalina	k141_28479_43	455	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	28.571	0.08	5.5	22.7	[FeFe]_Group_C1	341.0	93.75	False
+Ch29	k141_42485_17	109	4d	WP_014122750.1|Thermococcus_sp._AM4|[NiFe]_Group_4d	28.571	0.39	0.71	22.7	[FeFe]_Group_B	79.7	63.636	False
+Desulfoscipio geothermicus	k141_41651_55	64	4d	WP_015849571.1|Thermococcus_sibiricus|[NiFe]_Group_4d	42.308	0.41	0.22	22.7	[NiFe]_Group_3c	130.0	90.625	False
+Wolinella succinogenes	k141_45110_68	266	4d	WP_010867842.1|Pyrococcus_abyssi|[NiFe]_Group_4d	24.000	0.19	2.8	22.7	[NiFe]_Group_4b	59.7	38.095	False
+Gudongella oleilytica	NODE_710_length_30700_cov_87.142079_2	578	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	21.277	0.16	7.5	22.3	[FeFe]_Group_A2	343.0	74.429	False
+Proteiniclasticum sp003514505	k141_40849_1	529	4d	WP_004038443.1|Methanofollis_liminatans|[NiFe]_Group_4d	21.495	0.20	7.2	22.3	[FeFe]_Group_A3	336.0	75.481	False
+Lacrimispora amygdalina	k141_6462_57	415	4d	WP_012572555.1|Thermococcus_onnurineus|[NiFe]_Group_4d	22.059	0.16	6.3	22.3	[FeFe]_Group_B	322.0	91.061	False
+Lacrimispora amygdalina	k141_28479_33	484	4d	WP_024821984.1|Aminobacterium_mobile|[NiFe]_Group_4d	43.478	0.05	6.8	22.3	[FeFe]_Group_B	321.0	85.876	False
+Acetoanaerobium noterae	k141_37234_16	568	4d	WP_011012581.1|Pyrococcus_furiosus|[NiFe]_Group_4d	31.250	0.08	8.4	22.3	[FeFe]_Group_C3	182.0	47.727	False
+Thermovirga lienii	k141_15068_1	416	4d	WP_014122750.1|Thermococcus_sp._AM4|[NiFe]_Group_4d	34.375	0.08	6.1	22.3	[FeFe]_Group_C1	357.0	98.864	True
+Acetomicrobium sp002385485	k141_10464_1	273	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	33.333	0.16	3.2	22.3	none	0	0	True
+JACCQO01 sp015709205	k141_22226_2	180	4d	WP_014013072.1|Thermococcus_sp._4557|[NiFe]_Group_4d	24.528	0.29	1.9	22.3	[NiFe]_Group_4g	57.4	35.0	False
+Methanobacterium sp000499765	NODE_1_length_387174_cov_19.544178_289	334	4d	WP_004066437.1|Thermococcus_litoralis|[NiFe]_Group_4d	29.167	0.14	4.2	22.3	none	0	0	False
+Methanobacterium formicicum	NODE_746_length_29603_cov_4159.871159_10	334	4d	WP_014013072.1|Thermococcus_sp._4557|[NiFe]_Group_4d	27.500	0.12	4.2	22.3	none	0	0	False
+Clostridium_B	k141_30079_16	466	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	28.846	0.11	8.2	21.9	[FeFe]_Group_A4	391.0	82.727	False
+Desulfoscipio geothermicus	k141_50776_7	426	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	38.889	0.08	7.3	21.9	[FeFe]_Group_B	302.0	77.654	False
+JAAYFZ01	NODE_10328_length_1506_cov_3.691247_2	398	4d	WP_014163350.1|Thermovirga_lienii|[NiFe]_Group_4d	46.429	0.07	6.7	21.9	[FeFe]_Group_B	257.0	68.539	False
+Aminidesulfovibrio aminophilus	k141_15461_7	184	4d	WP_009164181.1|Pyramidobacter_piscolens|[NiFe]_Group_4d	26.531	0.27	2.8	21.9	[NiFe]_Group_4b	66.6	35.398	False
+Thermosynergistes sp001508935	k141_25014_5	333	4d	WP_013329507.1|Methanoplanus_petrolearius|[NiFe]_Group_4d	34.884	0.13	6.3	21.9	none	0	0	True
+DTU008	NODE_30_length_148788_cov_67.869894_88	250	4d	WP_013467760.1|Thermococcus_barophilus|[NiFe]_Group_4d	43.590	0.16	4.6	21.9	none	0	0	False
+Cupidesulfovibrio	NODE_302_length_56525_cov_12.636143_20	221	4d	WP_029166411.1|Aminiphilus_circumscriptus|[NiFe]_Group_4d	44.000	0.11	3.3	21.9	[NiFe]_Group_4b	54.3	53.191	False
+DTU030	k141_3211_8	445	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	30.000	0.11	9.8	21.6	[FeFe]_Group_B	256.0	67.797	False
+Acetomicrobium sp002385485	k141_10464_3	181	4d	WP_012572555.1|Thermococcus_onnurineus|[NiFe]_Group_4d	47.059	0.09	3.2	21.6	[NiFe]_Group_4b	63.9	37.349	True
+DTU008	NODE_37_length_136601_cov_69.594378_128	116	4d	WP_004066437.1|Thermococcus_litoralis|[NiFe]_Group_4d	45.833	0.21	1.5	21.6	none	0	0	False
+JAAYFZ01	NODE_7963_length_1966_cov_4.421245_2	355	4d	WP_004066437.1|Thermococcus_litoralis|[NiFe]_Group_4d	46.154	0.04	9.7	21.2	[FeFe]_Group_B	201.0	54.494	False
+Aminidesulfovibrio aminophilus	k141_12550_5	226	4d	WP_014013072.1|Thermococcus_sp._4557|[NiFe]_Group_4d	38.095	0.09	8.4	20.8	[FeFe]_Group_A1	401.0	100.0	False
+Nitratidesulfovibrio vulgaris	k141_43619_37	130	4d	WP_008083483.1|Aciduliprofundum_boonei|[NiFe]_Group_4d	24.138	0.22	3.9	20.8	[NiFe]_Group_4b	43.5	31.313	False
+Ch29 sp013540605	k141_21012_5	100	4d	WP_006301161.1|Aminomonas_paucivorans|[NiFe]_Group_4d	33.333	0.36	2.9	20.4	[FeFe]_Group_B	65.5	61.364	False

@@ -1,0 +1,5 @@
+mag_id	display_name	cascade_guild	assigned_guild	confidence	basis
+0031A__megahit_concoct__14	Methanomassiliicoccus	Homoacetogen	Methylotrophic methanogen	low_conf	Order Methanomassiliicoccales, obligately methyl-reducing methanogens; mtaB locus (Figure 4A); mcrA not detected at 35.9 % completeness, so the cascade reads mtaB as a bacterial methanol route
+0039A__megahit_concoct__44	Acetobacterium	Fermenter	Homoacetogen	low_conf	Genus Acetobacterium, whose cultured members are homoacetogens; acsB and fhs not detected at 31.4 % completeness
+0031A__megahit_concoct__34	Syntrophaceticus	Fermenter	No guild assigned	-	Lineage of syntrophic acetate oxidisers; no Wood-Ljungdahl carbonyl branch (acsB, cdhCD) on the curated contigs at 27.4 % completeness
+0012A__megahit_maxbin2__bin.029	JACCQO01 sp015709205	Fermenter	No guild assigned	-	Family Desulfovibrionaceae; dsrAB, aprAB and sat not detected at 48.8 % completeness, and the genus has no cultured member

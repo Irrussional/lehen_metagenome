@@ -1,0 +1,27 @@
+Henry constant of H2 at 313.15 K: 0.716 mM per bar (298.15 K: 0.780)
+Acetate oxidation   CH3COO- + H+ + 2 H2O -> 2 CO2 + 4 H2: dG0 298 K 55.0, dH0 270.7, dG0 313 K 44.2 kJ/mol (pH 0)
+Butyrate oxidation  C3H7COO- + 2 H2O -> 2 CH3COO- + H+ + 2 H2: dG0 298 K 88.2 (pH 7: 48.2), dH0 137.8, dG0 313 K 85.7 kJ/mol (pH 0)
+
+T3 (12-14 Oct 2023): pH 6.90; acetate 35.0 mM (34.8 mM anion), butyrate 20.1 mM (19.9 mM anion); pH2 0.76 to 1.98 bar, pCO2 0.314 to 0.598 bar
+  dissolved H2 at the measured pH2: 0.55 to 1.42 mM
+  Acetate oxidation: dG +85.4 to +98.8 kJ/mol (matches Supplementary Note 2); exergonic below 20.8 Pa H2 (low case, pCO2 0.314 bar) and 15.1 Pa (high case, pCO2 0.598 bar)
+    dissolved H2 at threshold: 149 nM (low case), 108 nM (high case)
+    measured / threshold: 3,654x (low case) to 13,136x (high case)
+  Butyrate oxidation: dG +35.6 to +40.6 kJ/mol; exergonic below 82 Pa H2 (0.82 mbar; no CO2 term)
+    dissolved H2 at threshold: 0.59 uM
+    measured / threshold: 930x to 2,420x
+    total acetate at which dG = 0 at the measured pH2: 14 to 38 uM (measured 35.0 mM)
+    sensitivity, butyrate dGf of Shock 1995 (-354.18 instead of -352.63 kJ/mol): dG +1.62 kJ/mol, threshold 60 Pa
+
+T4 (7 Feb 2024): pH 7.13; acetate 6.7 mM (6.7 mM anion), butyrate 16.0 mM (15.9 mM anion); pH2 1.58 to 2.26 bar, pCO2 0.009 to 0.012 bar
+  dissolved H2 at the measured pH2: 1.13 to 1.62 mM
+  Acetate oxidation: dG +79.9 to +85.2 kJ/mol (matches Supplementary Note 2); exergonic below 73.4 Pa H2 (low case, pCO2 0.009 bar) and 63.1 Pa (high case, pCO2 0.012 bar)
+    dissolved H2 at threshold: 526 nM (low case), 452 nM (high case)
+    measured / threshold: 2,155x (low case) to 3,583x (high case)
+  Butyrate oxidation: dG +30.0 to +31.9 kJ/mol; exergonic below 496 Pa H2 (5 mbar; no CO2 term)
+    dissolved H2 at threshold: 3.55 uM
+    measured / threshold: 319x to 456x
+    total acetate at which dG = 0 at the measured pH2: 15 to 21 uM (measured 6.7 mM)
+    sensitivity, butyrate dGf of Shock 1995 (-354.18 instead of -352.63 kJ/mol): dG +1.62 kJ/mol, threshold 363 Pa
+
+Thresholds are for dG = 0; a cell needs a negative dG, which would lower each threshold further.

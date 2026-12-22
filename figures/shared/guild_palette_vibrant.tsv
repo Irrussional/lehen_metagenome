@@ -1,0 +1,11 @@
+guild	order	hex	hex_dark	hex_light	text_hex
+Hydrogenotrophic methanogen	1	2E6FF2	1E4FC0	8FB2FA	FFFFFF
+Methylotrophic methanogen	2	0FA3B1	0A727C	93D6DC	FFFFFF
+Versatile methanogen	3	7C3AED	5B26B0	B794F0	FFFFFF
+Homoacetogen	4	EF3B2C	B81E12	F79488	FFFFFF
+SVOB	5	E23A8A	A81E63	F08FBC	FFFFFF
+Sulfate/sulfur respirer	6	17A94A	0E7A34	84D69F	FFFFFF
+Fermenter	7	F5C518	B08E0A	FBE68C	000000
+Aerobic contaminant	8	DCDAD2	C9C7BE	ECEBE6	000000
+Unaccounted	9	E9E9ED	D8D8DD	F4F4F6	000000
+Unassigned	8.5	DCDAD2	C9C7BE	ECEBE6	000000

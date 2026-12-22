@@ -1,0 +1,12 @@
+Methanol at T2: 1465.3 mM = 8792 meq/L
+Products at T2 73.9 meq/L; at T4 602.0 meq/L (acetate 53.8, ethanol 206.2, butyrate 320.5, iso-butyrate 21.6)
+Dilution bound D = 1.290
+Soluble share of methanol electrons at T4: 6.0 % (D = 1), 8.0 % (D = 1.29)
+Biomass: at most 10.3 % of methanol carbon, 7.2 % of its electrons
+Residual (left the dissolved pool): at least 86.8 % (D = 1), 84.8 % (D)
+October 2022: products 821 meq/L above T2 = 9.3 % of T2 methanol electrons, 9.8 % of the 8399 meq/L of methanol consumed by then; methanol remaining 393 meq/L
+March to October 2022: products gained 101 meq/L against 385 meq/L released by methanol consumed (26.2 %)
+October 2022 at D = 1.29: products 1080 meq/L above T2 = 13.0 % of the 8285 meq/L of methanol consumed by then (D from the water level)
+Acetate oxidation: dG0 298 K 55.0, 313 K (pH 0) 44.2 kJ/mol
+T3 (12-14 Oct 2023): pH2 0.76-1.98 bar, pCO2 0.314-0.598 bar, acetate 35.0 mM, pH 6.90: dG +85 to +99 kJ/mol; exergonic only below 20.8 Pa H2 at the low CO2
+T4 (7 Feb 2024): pH2 1.58-2.26 bar, pCO2 0.009-0.012 bar, acetate 6.7 mM, pH 7.13: dG +80 to +85 kJ/mol; exergonic only below 73.4 Pa H2 at the low CO2
