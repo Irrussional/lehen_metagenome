@@ -1,8 +1,8 @@
 # lehen_metagenome
 
-Analysis code for *Long-term microbial succession following operational methanol ingress into the well sump of a hydrogen storage and geo-methanation reservoir*.
+Analysis code for *Methanol ingress into an H2 storage and geo-methanation reservoir well: microbial succession and fermenters as potential H2 consumers*.
 
-The analyses rest on 49 metagenome-assembled genomes (MAGs), selected from 76 dereplicated representatives. Folders are numbered by the headings of the Materials and Methods and the Supplementary Methods, and `figures/` holds the renderers of the figures. Raw reads and assemblies are in NCBI BioProject PRJNA1566281. The MAGs, the custom profile HMMs with their seed sequences and seed alignments, and a table of the MAGs are on Figshare (https://doi.org/10.6084/m9.figshare.35239765).
+The analyses rest on 49 metagenome-assembled genomes (MAGs), selected from 76 dereplicated representatives. Folders are numbered by the headings of the Materials and Methods and the Supplementary Methods, and `figures/` holds the renderers of the figures. Raw reads and assemblies are in NCBI BioProject PRJNA1566281. The MAGs, a table of the MAGs, the custom profile HMMs with their seed sequences and seed alignments, and the concentrations of the dissolved metabolites are on Figshare (https://doi.org/10.6084/m9.figshare.35239765.v1).
 
 ## Paths
 
