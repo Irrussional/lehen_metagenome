@@ -1,8 +1,8 @@
-# Figure S5. Maximum-likelihood trees of the [NiFe] group 4d (Mbh) and group 3d large subunits.
-# (A) group 4d: 33 HydDB references and the seven Synergistota MAG subunits, rooted on the group 4e (Ech) large
-# subunits of the cohort; (B) group 3d: the clade holding the eight Synergistota MAG subunits, from a tree of
-# 174 HydDB references rooted on the group 3c subunits of the cohort. Filled circles: UFBoot >= 95 %.
-# Inputs: 14_hydrogenase_analysis/trees/nife4d.contree, nife3d.contree. Run from the repository root.
+# Figure S5. Maximum-likelihood trees of the [NiFe] group 4d (A) and group 3d (B) large subunits.
+# (A) 33 HydDB references and seven Synergistota subunits, rooted on the group 4e subunits of the 49 MAGs.
+# (B) Clade of the eight Synergistota subunits in a tree with 174 HydDB references, rooted on the group 3c subunits of
+# the 49 MAGs. Filled circles: ultrafast bootstrap of at least 95 %.
+# Input: 14_hydrogenase_analysis/trees/nife4d.contree, nife3d.contree. Run from the root of the repository.
 
 suppressPackageStartupMessages({
   library(ape); library(ggtree); library(ggplot2); library(dplyr); library(stringr); library(patchwork)

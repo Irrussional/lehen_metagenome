@@ -1,5 +1,5 @@
-"""For every HydDB-HMM hit in the 49 MAGs, best BLASTP hit among the 207 HydDB group 3d and 4d
-references, beside its overall top HydDB group: how close any non-Synergistota protein comes."""
+"""Best BLASTP hit of every HydDB profile hit among the 207 references of groups 3d and 4d, with its best hit among all
+HydDB references. Run from this folder after 00_search.sh. Output: data/best_3d4d_hit_per_protein.tsv"""
 import csv, re
 grp = lambda h: re.search(r"\[(NiFe|FeFe|Fe)\]_Group_\w+", h).group(0) if re.search(r"\[(NiFe|FeFe|Fe)\]_Group_\w+", h) else h
 idmap = dict(l.rstrip("\n").split("\t") for l in open("work/hyddb_idmap.tsv"))

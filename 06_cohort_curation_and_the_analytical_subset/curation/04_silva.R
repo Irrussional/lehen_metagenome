@@ -1,6 +1,5 @@
-# Rule (b): SILVA 138.2 classification (DADA2 assignTaxonomy, RDP naive Bayes, minBoot 80) of the 16S rRNA genes
-# found by barrnap on rRNA-carrying contigs (03_rrna_scan.py). Run from the curation working folder; SILVA_TRAINSET is
-# silva_nr99_v138.2_toGenus_trainset.fa.gz.
+# Classifies the 16S rRNA genes found by 03_rrna_scan.py against SILVA 138.2, for rule (b) (DADA2 assignTaxonomy,
+# minBoot 80). SILVA_TRAINSET: silva_nr99_v138.2_toGenus_trainset.fa.gz. Run from the curation working folder.
 suppressPackageStartupMessages({library(dada2); library(Biostrings)})
 set.seed(1)
 s <- readDNAStringSet("rrna/16S_genes.fa")

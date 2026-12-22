@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Search the mtaC and bacterial MT-II profiles against the proteins of the 76 representatives (names MAG~contig_orf).
-# The tables are read by 10_metabolic_guild_assignment/metabolic_guild_assignment.py. Run from the root of the repository.
+# Searches the proteins of the 76 representatives (names MAG~contig_orf) with the mtaC and bacterial MT-II profiles,
+# for 10_metabolic_guild_assignment/metabolic_guild_assignment.py. Run from the root of the repository.
 set -euo pipefail
 
 PROTEINS=${PROTEINS:-${LEHEN_ROOT:-.}/3_AZA_Final/03_annotation/v5/v5_proteins.faa}

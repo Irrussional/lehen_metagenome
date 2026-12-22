@@ -20,7 +20,7 @@ pt2mm  <- function(pt) pt / ggplot2::.pt
 PT     <- 1 / 72
 
 tree_prefix <- commandArgs(trailingOnly = TRUE)[1]
-if (is.na(tree_prefix)) tree_prefix <- "adh188_s7_fx"   # the tree of Figure S4
+if (is.na(tree_prefix)) tree_prefix <- "adh188_s7_fx"   # tree of Figure S4
 stopifnot(!is.na(tree_prefix))
 tr <- ape::read.tree(file.path(here, "iqtree_fe_adh", paste0(tree_prefix, ".treefile")))
 orig <- sub('^>', '', sub(' .*', '', grep('^>', readLines(file.path(here, 'iqtree_fe_adh', 'adh188_trim.afa')), value = TRUE)))

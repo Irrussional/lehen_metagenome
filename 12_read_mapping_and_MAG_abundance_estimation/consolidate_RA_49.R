@@ -1,8 +1,9 @@
 suppressPackageStartupMessages(library(tidyverse))
-# Relative abundance of the 49 MAGs from the CoverM tables of run_coverm_49.sh (COVERM_DIR): RA = trimmed mean (10-90)
-# of a MAG as a share of the summed trimmed mean of the 49, times the share of reads recruited; RA_mean the same on the
-# mean depth. Writes per_MAG_RA_49.tsv, recruitment_49.tsv and <library>_RA_tm10-90.tsv to RA_DIR, the inputs of the
-# figure renderers. Run from the root of the repository.
+# Relative abundance (RA) of the 49 MAGs from the CoverM tables of run_coverm_49.sh. RA is the trimmed mean depth
+# (10-90) of a MAG divided by the sum over the 49 MAGs, multiplied by the share of reads recruited. RA_mean is the
+# relative abundance reported by CoverM. Run from the root of the repository.
+#   COVERM_DIR  folder of the CoverM tables
+#   RA_DIR      output folder: per_MAG_RA_49.tsv, recruitment_49.tsv, <library>_RA_tm10-90.tsv
 cdir  <- Sys.getenv("COVERM_DIR", "coverm_49")
 odir  <- Sys.getenv("RA_DIR", "12_read_mapping_and_MAG_abundance_estimation/ra_49")
 guild <- read_tsv("10_metabolic_guild_assignment/guild_calls_49.tsv", show_col_types=FALSE)

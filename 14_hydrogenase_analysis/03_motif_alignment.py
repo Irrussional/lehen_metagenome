@@ -1,8 +1,10 @@
-"""Pairwise-align every Synergistota [NiFe] 3d and 4d large subunit to a characterised reference
-(3d: Ralstonia eutropha HoxH WP_011154013.1; 4d: Pyrococcus furiosus Mbh large subunit WP_011012581.1)
-and read off the residues aligned to the reference's four Ni-Fe ligand cysteines
-(N-terminal L1 motif RxCGxC, C-terminal L2 motif DPCxxC). Biopython PairwiseAligner, BLOSUM62,
-local mode, gap open -10, extend -0.5. Output: data/motif_windows.tsv (one row per protein x motif)."""
+"""Residues of the Synergistota group 3d and 4d large subunits at the four cysteines that bind the Ni-Fe centre.
+
+Each protein is aligned to a characterised reference (3d: HoxH of Ralstonia eutropha, WP_011154013.1; 4d: Mbh large
+subunit of Pyrococcus furiosus, WP_011012581.1), and the residues at the L1 (RxCGxC) and L2 (DPCxxC) motifs are read.
+Biopython PairwiseAligner: BLOSUM62, local, gap open -10, gap extend -0.5.
+Output: data/motif_windows.tsv, one row per protein and motif
+"""
 import csv, os, re
 from Bio import Align
 from Bio.Align import substitution_matrices
@@ -31,7 +33,7 @@ for g, rid in REF.items():
     for c in [c for c in calls if c["hyddb_group"].endswith(g)]:
         q = prot[c["mag_id"] + "|" + c["orf"]]
         a = al.align(r, q)[0]
-        # map reference index -> query index
+        # position in the reference -> position in the protein
         m = {}
         for (rs, re_), (qs, qe) in zip(*a.aligned):
             for k in range(re_ - rs): m[rs + k] = qs + k

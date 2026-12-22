@@ -1,5 +1,5 @@
-"""Gene neighbourhood (+-N genes, same contig) of every Synergistota [NiFe] 3d and 4d large subunit,
-with Prodigal coordinates and the best KofamScan KO per gene (passes = above the KO's adaptive threshold)."""
+"""Genes within 15 positions of every group 3d and 4d hydrogenase large subunit, with Prodigal coordinates and best KO.
+Run from this folder after 01_classify.py and 04_kofam_extract.py. Output: data/loci_3d_4d_synergistota.tsv"""
 import csv
 N = 15
 names = dict(l.rstrip("\n").split("\t") for l in open("data/mags_49.tsv"))

@@ -1,6 +1,6 @@
 #!/bin/bash
-# Per-contig coverage on the union reference (input to rule (a) only): same reads, mapper and identity filter as the
-# abundance mapping, trimmed mean 10-90. Run from the curation working folder.
+# Coverage per contig on the reference of 01_union_reference.py, for rule (a). Reads, mapper and identity filter are
+# those of the abundance mapping (trimmed mean 10-90). Run from the curation working folder.
 set -euo pipefail
 READS=${READS:?set READS to the folder of the read libraries}
 THREADS=${THREADS:-12}

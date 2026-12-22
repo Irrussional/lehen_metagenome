@@ -1,12 +1,11 @@
-# Virus-to-host copy ratios, T1 to T4 (Supplementary Methods 8; copy_ratio columns of Table S6). Run from the root of
-# the repository after 04_element_table.py.
-# Copy ratio = virus depth / host depth. Virus depth = vOTU reads x mean read length / genome length (element_table.tsv).
-# Host depth = mean depth of the host bin in the CoverM genome-mode mapping of the 76 representatives (95 % read
-# identity); for the unclassified bacterial lineage that hosts the T2 and T3 phages, the median gene depth of the
-# cellular contigs of 0031A spades maxbin2 bin.003 in the gene catalogue. A ratio is computed when the host depth is at
-# least 1x and the element carries at least 100 reads.
-#   VIROME_SWEEP  folder of element_table.tsv; the table is written to its figures/ subfolder
-#   RECRUIT_BINS  per-bin mean coverage of the 76 representatives (01_mag_recruitment_bins.tsv)
+# Virus-to-host copy ratios at T1 to T4 (Supplementary Methods 8, Table S6).
+# The ratio is the depth of the virus divided by the depth of its host, where the host depth is at least 1x and the
+# element has at least 100 reads. Virus depth is reads x mean read length / genome length. Host depth is the mean depth
+# of the host bin in the mapping to the 76 representatives (95 % read identity). For the unclassified bacterial lineage
+# that hosts the T2 and T3 phages, it is the median gene depth of the cellular contigs of 0031A spades maxbin2 bin.003.
+# Run from the root of the repository after 04_element_table.py.
+#   VIROME_SWEEP  folder of element_table.tsv; the ratios are written to its subfolder figures/
+#   RECRUIT_BINS  mean depth of the 76 representatives (01_mag_recruitment_bins.tsv)
 #   CATALOGUE     gene catalogue folder (genes.tsv, genes95_cluster.tsv, gene coverage)
 ROOT <- Sys.getenv("LEHEN_ROOT", ".")
 suppressPackageStartupMessages({
@@ -49,7 +48,7 @@ elements <- tribble(
 el <- read_tsv(file.path(SWEEP, "element_table.tsv"), show_col_types = FALSE)
 rb <- read_tsv(Sys.getenv("RECRUIT_BINS", file.path(CAT, "movers_mobile/_verify_unbinned/01_mag_recruitment_bins.tsv")), show_col_types = FALSE)
 
-# lineage depth: cellular contigs of bin.003 in the gene catalogue
+# host depth of the unclassified lineage, from the cellular contigs of bin.003
 hdr <- grep("^>", read_lines(file.path(ROOT, "3_AZA_Final/09_virome/t2_elements_host/blast/bin003.fa")), value = TRUE)
 bin_contigs <- tibble(contig = sub("^>.*___", "", hdr)) |>
   mutate(node = str_extract(contig, "^NODE_\\d+"), len = as.numeric(str_match(contig, "_length_(\\d+)_")[, 2]))

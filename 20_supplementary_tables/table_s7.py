@@ -1,6 +1,8 @@
-"""Table S8: genes assigned to each KEGG orthologue above the KofamScan threshold in the 13 MAGs of the table, from
-annotate_49.sh. 'b' marks a glycine reductase gene found only below the threshold, at E <= 1e-5. Cluster: the contig and gene numbers
-that carry thl, hbd, crt, bcd, etfB, etfA, atoD and atoA within 16 genes. Run from the root of the repository.
+"""Table S8: genes above the KofamScan threshold of each KO in 13 MAGs, from the output of annotate_49.sh.
+
+'b' marks a glycine reductase gene found only below the threshold, at E <= 1e-5. The column Cluster lists the contig
+and the gene numbers where thl, hbd, crt, bcd, etfB, etfA, atoD and atoA are within 16 genes of each other.
+Run from the root of the repository.
   ANNOT    output folder of annotate_49.sh
   GENOMES  folder of the 49 final MAG FASTA files
 Output: 20_supplementary_tables/table_s7.tsv
@@ -41,7 +43,7 @@ for line in open(KOFAM, encoding="utf-8"):
         below[mag].add(ko2t[f[2]])
 
 def cluster(m, need, window=16):
-    """smallest stretch of one contig, within `window` genes, that carries every trait in `need`"""
+    """Shortest stretch of one contig, at most `window` genes long, with every gene in `need`."""
     by = collections.defaultdict(lambda: collections.defaultdict(list))
     for t in need:
         for pid in hits.get((m, t), []):

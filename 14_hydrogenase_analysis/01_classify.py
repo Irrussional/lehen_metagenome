@@ -1,5 +1,5 @@
-"""Join HydDB HMM hits (HMMER 3.4, HydDB_all_MM2022.hmm, cut-offs of 00_search.sh) with
-BLASTP top hit against HydDB_all_hydrogenases.faa; one row per protein, 49 MAGs."""
+"""Hydrogenase group of every HydDB profile hit in the 49 MAGs, from its best BLASTP hit among the HydDB references.
+Run from this folder after 00_search.sh. Output: data/hyddb_calls_49.tsv, one row per protein"""
 import csv, re
 D = "."
 names = dict(l.rstrip("\n").split("\t") for l in open(f"{D}/data/mags_49.tsv"))

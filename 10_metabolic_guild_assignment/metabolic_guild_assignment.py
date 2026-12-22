@@ -18,16 +18,16 @@ KO_LONG = V5_ANN / "kofam_full" / "v5_kofam_long.tsv"
 KO_FULL = V5_ANN / "kofam_full" / "v5_kofam_full.tsv"
 ADDED_KOFAM = Path(__file__).resolve().parent / "added_contigs_kofam.tsv"
 GENOMES = Path(os.environ.get("GENOMES", os.environ.get("LEHEN_ROOT", ".") + "/3_AZA_Final/01_ensemble_binning/_curation_clean49f_2026-12-08/genomes_clean49g"))
-# Wood-Ljungdahl KOs: a hit of at least WLP_NEAR x the KofamScan threshold (E <= WLP_EMAX) counts as present (SI section 5)
+# Wood-Ljungdahl KOs count as present from 0.8 x the KofamScan threshold at E <= 1e-30 (Supplementary Methods 5).
 WLP_KOS = ("K01938", "K01491", "K00297", "K14138", "K00193", "K00194", "K00197", "K00198")
 WLP_NEAR, WLP_EMAX = 0.8, 1e-30
-# MAGs whose mtaB hit is a partial fragment and which are not counted as methanol handlers
+# The mtaB hit of this MAG is a fragment, and the MAG is not counted as a methanol handler.
 DROPPED_METHANOL_HANDLERS = {"0039A__spades_concoct__15"}   # JAAYFZ01
-PEPTIDE_ABC = ("K15580", "K02031", "K02032", "K02033", "K02034", "K02035")   # oppA, Dpp/Nik peptide ABC
+PEPTIDE_ABC = ("K15580", "K02031", "K02032", "K02033", "K02034", "K02035")   # oppA and the dpp/nik peptide transporter
 PANEL_HITS = V5_ANN / "panel_hits_filtered.tsv"
 METHYL_HMM_DIR = Path(__file__).resolve().parent.parent / "11_custom_hmm_searches_for_methanol_handling_genes"   # written by search_mtaC_MT-II.sh
-PANEL_PROFILES = ("mtaB_bac", "mtvB", "mtoB", "methanol_ADH", "ethanol_ADH", "PF00107_ADH_zinc_N", "PF00465_Fe_ADH")   # as in parse_v5_hmm_hits.py
-HMM_EMAX = 1e-10   # retained hits of the custom profiles (Table S3)
+PANEL_PROFILES = ("mtaB_bac", "mtvB", "mtoB", "methanol_ADH", "ethanol_ADH", "PF00107_ADH_zinc_N", "PF00465_Fe_ADH")   # profiles of parse_v5_hmm_hits.py
+HMM_EMAX = 1e-10   # E-value threshold of the custom profiles (Table S3)
 HYDDB = V5_ANN / "hyddb_calls.tsv"
 MEROPS_HITS = V5_ANN / "merops_hits.tsv"
 DBCAN_DIR = V5_ANN / "dbcan_per_mag"
@@ -200,7 +200,7 @@ def load_ko_matrix(path: Path, evidence: dict[str, MagEvidence]) -> None:
                     evidence[mag].kos[ko] = n
 
 def load_curated_contigs(genomes: Path) -> dict[str, set[str]]:
-    """Contigs of each curated MAG. Annotation hits on contigs removed during curation are not counted."""
+    """Contigs of each final MAG. Hits on contigs removed in the curation are not counted."""
     if not genomes.is_dir():
         sys.exit(f"[load_curated_contigs] {genomes} not found")
     keep = {}
@@ -210,12 +210,12 @@ def load_curated_contigs(genomes: Path) -> dict[str, set[str]]:
     return keep
 
 def on_curated_contig(mag: str, orf: str, keep: dict[str, set[str]]) -> bool:
-    """True for a gene on a contig of the curated MAG, and for every gene of a representative outside the 49."""
+    """True for a gene on a contig of a final MAG, and for every gene of the 27 other representatives."""
     return mag not in keep or orf.rsplit("_", 1)[0] in keep[mag]
 
 def load_wlp_near_threshold(paths: list[Path], keep: dict[str, set[str]], evidence: dict[str, MagEvidence]) -> None:
-    """Count a Wood-Ljungdahl KO as present when its best hit on the MAG's curated contigs
-    scores >= WLP_NEAR x the KofamScan threshold at E <= WLP_EMAX. Reads KofamScan detail tables (gene = MAG~contig_orf)."""
+    """Count a Wood-Ljungdahl KO as present when its best hit on the contigs of the final MAG scores at least
+    WLP_NEAR x the KofamScan threshold at E <= WLP_EMAX. Gene names in the KofamScan tables are MAG~contig_orf."""
     added = 0
     for path in paths:
         if not path.exists():
@@ -264,7 +264,7 @@ def load_hyddb(path: Path, keep: dict[str, set[str]], evidence: dict[str, MagEvi
                 evidence[mag].hyddb.append(dict(r))
 
 def load_merops(path: Path, keep: dict[str, set[str]], evidence: dict[str, MagEvidence]) -> None:
-    """Hits per MEROPS family, as counted by run_merops_v5.sh, on the curated contigs."""
+    """Hits per MEROPS family on the contigs of the final MAGs, counted as in run_merops_v5.sh."""
     with path.open(encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter='\t'):
             mag, fam = r["mag_id"], r["family_code"]
@@ -272,7 +272,7 @@ def load_merops(path: Path, keep: dict[str, set[str]], evidence: dict[str, MagEv
                 evidence[mag].merops[fam] = evidence[mag].merops.get(fam, 0) + 1
 
 def load_dbcan(folder: Path, keep: dict[str, set[str]], evidence: dict[str, MagEvidence]) -> None:
-    """Genes per CAZyme family (two dbCAN tools or more), as counted by run_dbcan_v5_parallel.sh, on the curated contigs."""
+    """Genes per CAZyme family (at least two dbCAN tools) on the contigs of the final MAGs, counted as in run_dbcan_v5_parallel.sh."""
     for mag, ev in evidence.items():
         with (folder / mag / "overview.tsv").open(encoding="utf-8") as f:
             for r in csv.DictReader(f, delimiter='\t'):
@@ -331,7 +331,7 @@ def score_methanogenesis_aceticlastic(ev: MagEvidence, fp: dict) -> PathwayCall:
     pc = PathwayCall(pathway="methanogenesis_aceticlastic", confidence=0)
     _attach_module(pc, "M00357", ev)
     mcr = ev.has_ko("K00399")
-    # ACDS: at least three of cdhA (K00192), cdhC (K00193), cdhD (K00194), cdhE (K00197)
+    # acetyl-CoA decarbonylase/synthase: at least three of cdhA (K00192), cdhC (K00193), cdhD (K00194), cdhE (K00197)
     cdh_kos = ["K00192","K00193","K00194","K00197"]
     cdh_hit = sum(1 for k in cdh_kos if ev.has_ko(k))
     pta = ev.has_ko("K00625") or ev.has_ko("K13788")
@@ -483,8 +483,8 @@ def score_alcohol_ethanol(ev: MagEvidence, fp: dict) -> PathwayCall:
 
 def score_butyrate(ev: MagEvidence, fp: dict) -> PathwayCall:
     pc = PathwayCall(pathway="butyrate_metabolism", confidence=0)
-    # Butyrate axis of Table S2 as run: K01692 is echA (enoyl-CoA hydratase), not crt (K01715). The guild rule for
-    # syntrophic butyrate oxidisers in collapse_to_guild uses crt K01715.
+    # K01692 in this score is echA (enoyl-CoA hydratase). The rule for syntrophic butyrate oxidisers in
+    # collapse_to_guild uses crt (K01715).
     chain = sum(1 for k in ["K00626","K00074","K01692","K00248","K00929","K00634"] if ev.has_ko(k))
     if chain >= 5:
         pc.confidence = 3
@@ -585,8 +585,8 @@ def collapse_to_guild(mag_id: str, calls: dict[str, PathwayCall], ev: MagEvidenc
         ct = "confirmed" if srb_conf == 3 else "likely"
         return GuildCall(mag_id, "Sulfate/sulfur respirer", confidence_tier=ct)
 
-    # Syntrophic butyrate oxidiser (Supplementary Methods 5): hbd, crt and bcd with etfAB, without buk, ptb or atoDA,
-    # after the methanogen and sulfate-reducer tests and before the homoacetogen test. crt is K01715.
+    # Syntrophic butyrate oxidisers (Supplementary Methods 5) encode hbd, crt (K01715), bcd and etfAB, and lack buk,
+    # ptb and atoDA. They are tested before the homoacetogens.
     if (all(ev.has_ko(k) for k in ("K00074", "K01715", "K00248", "K03521", "K03522"))
             and not any(ev.has_ko(k) for k in ("K00929", "K00634", "K01034", "K01035"))):
         return GuildCall(mag_id, "Syntrophic butyrate oxidiser", confidence_tier="likely")

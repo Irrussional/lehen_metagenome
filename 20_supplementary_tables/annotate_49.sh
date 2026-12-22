@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Prodigal (single mode, table 11) and a targeted KofamScan on the 49 MAGs, the gene calls behind Table S8.
+# Gene calls (Prodigal, single mode, table 11) and KofamScan with selected KOs on the 49 MAGs, for Table S8.
 #   GENOMES   folder of the 49 final MAG FASTA files
 #   KOFAM_DB  KofamScan database folder (profiles/ and ko_list)
 #   ANNOT     output folder (prodigal/ and kofam/)
@@ -14,7 +14,7 @@ for f in "$GENOMES"/*.fa; do m=$(basename "$f" .fa)
   [ -s prodigal/$m.faa ] || prodigal -q -p single -g 11 -i "$f" -a prodigal/$m.faa -o prodigal/$m.gff -f gff
 done
 for f in prodigal/*.faa; do m=$(basename "$f" .faa); sed "s/^>/>${m}~/" "$f"; done | sed 's/\*$//' > all49.faa
-# exec_annotation takes the KO from each profile file name: one profile per file
+# exec_annotation reads the KO from the name of each profile file
 rm -rf kofam/profiles_target kofam/tmp; mkdir -p kofam/profiles_target
 for k in $KOS; do cp "$KOFAM_DB/profiles/$k.hmm" kofam/profiles_target/; done
 exec_annotation -p kofam/profiles_target -k "$KOFAM_DB/ko_list" --cpu "${THREADS:-6}" --tmp-dir kofam/tmp \

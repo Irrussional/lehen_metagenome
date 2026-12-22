@@ -1,6 +1,7 @@
-"""Rule (b) inputs: rRNA genes (barrnap 0.9, kingdom by MAG domain) on every contig of the union reference
-(01_union_reference.py), GC of each rRNA-carrying contig outside its rRNA genes, and the 16S genes written out for
-SILVA classification (04_silva.R). Run from the curation working folder, with barrnap on the PATH.
+"""rRNA genes on the contigs of the union reference, for rule (b).
+
+Runs barrnap 0.9 with the kingdom set by the domain of the MAG, calculates the GC content of each contig outside its
+rRNA genes, and writes the 16S rRNA genes for 04_silva.R. Run from the curation working folder with barrnap on the PATH.
 """
 import csv, os, subprocess, collections
 

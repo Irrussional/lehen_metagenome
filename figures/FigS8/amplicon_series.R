@@ -1,8 +1,8 @@
-# Figure S8. Genus composition of the LESP-001A sump water by 16S rRNA gene V4 amplicon sequencing, drawn with
-# the entries, guild order and colours of Figure 2 (read from figures/shared/community_style.R at run time).
-# Genera excluded from the MAG cohort as probable contaminants (Pseudomonas, Stenotrophomonas, Sphingobium,
-# Ralstonia, Halomonas) are removed and the remaining shares renormalised to 100 %.
-# Inputs: 18_16S_amplicon_series/genus_series_LESP.tsv, guild_lookup.csv. Run from the repository root.
+# Figure S8. Genus composition of the LESP-001A sump water by 16S rRNA gene V4 amplicon sequencing, with the guild order
+# and colours of Figure 2 (figures/shared/community_style.R).
+# Genera excluded from the MAGs as probable contaminants (Pseudomonas, Stenotrophomonas, Sphingobium, Ralstonia,
+# Halomonas) are removed, and the other shares are rescaled to 100 %.
+# Input: 18_16S_amplicon_series/genus_series_LESP.tsv, guild_lookup.csv. Run from the root of the repository.
 
 SERIES <- "18_16S_amplicon_series"
 

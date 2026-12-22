@@ -38,7 +38,7 @@ mk <- function(a, lab, ox) { p <- peak(a)
 
 BOX_W <- 7.5; BOX_H <- 3.5
 LEG_Y <- 0.963
-# geom_curve() has no linejoin argument: its grob is set to mitred corners for a sharp arrowhead
+# geom_curve() has no linejoin argument. The grob is given mitred corners for a sharp arrowhead.
 GeomCurveMitre <- ggproto("GeomCurveMitre", GeomCurve,
   parameters = function(self, extra = FALSE) GeomCurve$parameters(extra),
   draw_panel = function(self, ...) { g <- ggproto_parent(GeomCurve, self)$draw_panel(...); g$gp$linejoin <- "mitre"; g })

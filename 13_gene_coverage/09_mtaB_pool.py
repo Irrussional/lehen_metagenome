@@ -1,15 +1,11 @@
-# mtaB pool of the community on the four-assembly gene catalogue (the catalogue of the Methods, "Gene coverage"):
-# which carrier each mtaB-bearing representative belongs to, and each carrier's share of the mtaB read coverage at
-# T1 to T4 (T1 reads = 0003A).
-# Screen: every 95 % cluster representative that (a) carries K04480 in its own KofamScan assignment, or (b) is hit by
-# the custom mtaB profile (11_custom_hmm_searches_for_methanol_handling_genes/hmm/mtaB.hmm; MTAB_HMM overrides) at
-# E <= 1e-10, the cut-off of the MAG panel (parse_v5_hmm_hits.py). Inputs and outputs in the catalogue folder (CATALOGUE).
-# Carrier: highest protein identity (global alignment, identities / shorter length) to the mtaB of a MAG in
-# 03_annotation/v5/mtaB_inspection/mtaB_11hit_evidence.tsv; assigned at >= 95 %, otherwise "unassigned".
-# CURATED (contig -> carrier) would assign a representative to a MAG whatever its best identity; it is empty for the
-# paper, so every representative is assigned by identity alone.
-# CoPM: mean depth of the representative / summed mean depth of all representatives x 1e6.
-# Usage: python 09_mtaB_pool.py
+# mtaB coverage of the community at T1 to T4 and the MAG from which each mtaB gene originates.
+# Representatives of the gene catalogue (95 % clusters) are taken as mtaB when KofamScan assigned K04480 to them or the
+# mtaB profile (MTAB_HMM, default 11_custom_hmm_searches_for_methanol_handling_genes/hmm/mtaB.hmm) hits at E <= 1e-10.
+# Each is compared with the mtaB proteins of the MAGs (03_annotation/v5/mtaB_inspection/mtaB_11hit_evidence.tsv) by
+# global alignment, identity over the shorter length. It is assigned to the best MAG at 95 % identity or more, and is
+# otherwise "unassigned".
+# CoPM is the mean depth of a representative per million of the summed mean depth of all representatives.
+# CATALOGUE: gene catalogue folder, also the default output folder. Usage: python 09_mtaB_pool.py
 import collections, os, subprocess
 import pandas as pd
 from Bio import SeqIO
@@ -26,12 +22,12 @@ COV = os.path.join(CAT, "gene_coverage_4asm_id95_T1-0003A.tsv")
 SAMPLES = {"0003A": "T1", "0012A": "T2", "0026A": "T3", "0031A": "T4"}
 TPS = ["T1", "T2", "T3", "T4"]
 EVALUE_CUTOFF = 1e-10
-CURATED = {}   # contig -> carrier; empty: contigs assigned by evidence are not counted for a MAG
+CURATED = {}   # contig -> MAG, for an assignment by hand; none is used
 OUT = os.path.join(os.environ.get("GENECOV_OUT", CAT), "mtaB_pool_4asm_id95_T1-0003A")
 os.makedirs(OUT, exist_ok=True)
 
 
-# representatives and their proteins
+# representative genes and their proteins
 reps = set()
 for l in open(os.path.join(CAT, "genes95_cluster.tsv")):
     reps.add(l.split("\t")[0])
@@ -46,14 +42,14 @@ if not os.path.exists(rep_faa):
         for k, s in prot.items():
             fh.write(f">{k}\n{s}\n")
 
-# (a) K04480 by KofamScan
+# K04480 assigned by KofamScan
 ko = set()
 for l in open(os.path.join(CAT, "kofam_assigned.tsv")):
     g, k = l.split("\t")[:2]
     if k.strip() == "K04480" and g in reps:
         ko.add(g)
 
-# (b) custom mtaB_bac profile
+# hits of the mtaB profile
 tbl = os.path.join(OUT, "mtaB_bac_vs_representatives.tbl")
 subprocess.run(["hmmsearch", "--cpu", "8", "--noali", "--tblout", tbl, "-o", os.devnull, HMM, rep_faa], check=True)
 hmm = {}
@@ -64,7 +60,7 @@ for l in open(tbl):
     if float(f[4]) <= EVALUE_CUTOFF:
         hmm[f[0]] = (float(f[4]), float(f[5]))
 
-# carrier reference proteins
+# mtaB proteins of the MAGs
 ev = pd.read_csv(EVID, sep="\t")
 ref = {}
 for _, r in ev.iterrows():

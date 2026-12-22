@@ -1,9 +1,10 @@
-"""Rule (b) decision. A contig carrying a 16S or 23S rRNA gene (barrnap) is removed when
- (i) its 16S rRNA gene is classified (SILVA 138.2, DADA2 minBoot 80) to an order other than the GTDB order of its MAG, or
- (ii) the GC content of its sequence outside the rRNA genes (at least 500 bp) is outside the 2.5th-97.5th percentile
-      of the GC content of the contigs of its MAG.
-Order, because SILVA and GTDB family names differ within orders (e.g. Synergistaceae against Thermosynergistaceae).
-Run from the curation working folder; writes rrna/rule_b_decisions.tsv."""
+"""Rule (b) of the curation. A contig with a 16S or 23S rRNA gene is removed when
+  (i)  its 16S rRNA gene is classified in SILVA to another order than the GTDB order of its MAG, or
+  (ii) the GC content outside its rRNA genes (at least 500 bp) is outside the 2.5th to 97.5th percentiles of the
+       contigs of its MAG.
+The order is compared because SILVA and GTDB name families differently (Synergistaceae and Thermosynergistaceae).
+Run from the curation working folder. Output: rrna/rule_b_decisions.tsv
+"""
 import csv, collections, os, statistics
 import numpy as np
 O = os.getcwd()

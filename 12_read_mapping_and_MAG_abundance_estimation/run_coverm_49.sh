@@ -1,7 +1,7 @@
 #!/bin/bash
-# CoverM genome against the 49 curated MAGs (../06_cohort_curation_and_the_analytical_subset/curation/genomes_49):
-# minimap2-sr, >= 95 % read identity, trimmed mean 10-90. Libraries 0003A (T1), 0012A (T2), 0026A (T3), 0031A (T4),
-# and 0009A, the duplicate T1 library, for the coverage check of Supplementary Methods section 3.
+# Maps the reads to the 49 final MAGs with CoverM (minimap2-sr, read identity of at least 95 %, trimmed mean 10-90).
+# Libraries: 0003A (T1), 0012A (T2), 0026A (T3), 0031A (T4), and 0009A, the duplicate T1 library, for the coverage
+# check in Supplementary Methods 3.
 set -euo pipefail
 GENOMES=${GENOMES:?set GENOMES to the folder of the 49 MAG FASTA files}
 READS=${READS:?set READS to the folder of the read libraries}

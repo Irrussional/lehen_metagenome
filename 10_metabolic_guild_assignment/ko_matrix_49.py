@@ -1,11 +1,11 @@
-"""KO count matrix of the 49 MAGs from the genes on their curated contigs, the input of metabolic_guild_assignment.py.
+"""KO counts of the 49 MAGs, the input of metabolic_guild_assignment.py.
 
-Counts the KofamScan hits above the KO's adaptive threshold (rows marked *) in the full KofamScan output of the 76
-representatives and in added_contigs_kofam.tsv, keeping only genes whose contig is in the final FASTA file of its MAG.
-The 27 representatives outside the 49 keep the counts of the full matrix. Run from the root of the repository.
-  KOFAM_FULL   full KofamScan output of the 76 representatives (all hits)
-  KOFAM_MATRIX KO count matrix of the 76 representatives, used for its row and column order
-  GENOMES      folder of the 49 final MAG FASTA files
+Counts the KofamScan hits above the threshold of each KO (rows marked *) for genes on the contigs of the final MAGs.
+The 27 other representatives keep the counts of the full matrix.
+Run from the root of the repository.
+  KOFAM_FULL    KofamScan output of the 76 representatives, all hits
+  KOFAM_MATRIX  KO counts of the 76 representatives, which also set the order of rows and columns
+  GENOMES       folder of the 49 final MAG FASTA files
 Output: 10_metabolic_guild_assignment/out/ko_matrix_49.tsv
 """
 import collections

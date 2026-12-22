@@ -202,9 +202,9 @@ present_cats <- genes %>% filter(category != "other") %>% pull(category) %>% uni
 brks <- c(intersect(names(pal), present_cats), "other")
 
 GUT <- 5000
-LEG_TOP <- 0; A_TOP <- 10.3; A_BOT <- 18.3; B_TOP <- 11.4; B_BOT <- 10   # pt: legend and panel-tag spacing
+LEG_TOP <- 0; A_TOP <- 10.3; A_BOT <- 18.3; B_TOP <- 11.4; B_BOT <- 10   # spacing of legend and panel tags, pt
 L_INSET_BP <- 490
-TITLE_DY <- 0.80; EXP_TOP <- 0.555; EXP_BOT <- 0.515   # 4 mm clear of the dotted box on every side
+TITLE_DY <- 0.80; EXP_TOP <- 0.555; EXP_BOT <- 0.515   # 4 mm around the dotted box
 
 col_plot <- function(orgs, with_scale_bar, tag = NULL) {
   g  <- genes    %>% filter(organism %in% orgs) %>% droplevels()

@@ -1,15 +1,13 @@
 LEHEN_PT <- 9
 LEHEN_GEOM_TEXT <- LEHEN_PT / 2.845276
 LEHEN_SIZES <- list(title = LEHEN_PT, axis = LEHEN_PT, tick = LEHEN_PT, legend = LEHEN_PT)
-LEHEN_MM <- 25.4   # mm per inch: dimensions are specified in mm, converted at the save call
+LEHEN_MM <- 25.4   # mm per inch
 
-# A text layer marked with lehen_keep_size() keeps its own size in lehen_9pt().
+# lehen_9pt() leaves the size of a layer marked with lehen_keep_size() unchanged.
 lehen_keep_size <- function(layer) { layer$lehen_keep_size <- TRUE; layer }
 
-# Every text element of a ggplot (theme elements and text/label layers) set to
-# LEHEN_PT; blank elements stay blank, markdown elements keep their class.
-# Recurses into patchwork composites. Applied by lehen_save(); a script that
-# saves with ggsave() or draws with grid calls it, or sets its grid text, itself.
+# Sets all text of a ggplot or patchwork to LEHEN_PT. Blank elements stay blank, and markdown elements keep their class.
+# lehen_save() calls it. Scripts that save with ggsave() call it themselves.
 lehen_9pt <- function(p, pt = LEHEN_PT) {
   if (inherits(p, "patchwork") && length(p$patches$plots))
     p$patches$plots <- lapply(p$patches$plots, lehen_9pt, pt = pt)
@@ -115,7 +113,7 @@ lehen_frame <- function(linewidth = 0.351, colour = "black", margin = c(4, 8, 6,
   )
 }
 
-# Output folder of every renderer: figures/out below the repository root, or FIG_OUT.
+# output folder of the figures
 FIG_OUT <- Sys.getenv("FIG_OUT", "figures/out")
 
 lehen_save <- function(plot, name, width, height, dir = FIG_OUT,

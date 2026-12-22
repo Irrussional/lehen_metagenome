@@ -1,9 +1,7 @@
 #!/usr/bin/env Rscript
-# ---------------------------------------------------------------------------
-# 02: genus series of LESP-001A, the input of Figure S8. Run from the root of the repository.
-# Input : <AMPLICON_WORK>/results/asv_table_and_taxonomy.rds (01_dada2_pipeline.R), sample_metadata.csv
+# Genus shares of LESP-001A for Figure S8. Run from the root of the repository.
+# Input: <AMPLICON_WORK>/results/asv_table_and_taxonomy.rds (01_dada2_pipeline.R), sample_metadata.csv
 # Output: 18_16S_amplicon_series/genus_series_LESP.tsv
-# ---------------------------------------------------------------------------
 
 suppressPackageStartupMessages({
   library(Biostrings)
@@ -20,7 +18,7 @@ meta <- read.csv(file.path(PROJ, "sample_metadata.csv"), stringsAsFactors = FALS
 stopifnot(all(colnames(cnt) %in% meta$library))
 meta <- meta[match(colnames(cnt), meta$library), ]
 
-# --- genus label with a rank fallback --------------------------------------
+# genus name, or the lowest classified rank where the genus is missing
 rank_fallback <- function(tx) {
   g <- tx[, "Genus"]
   for (r in c("Family", "Order", "Class", "Phylum", "Kingdom")) {
@@ -35,7 +33,7 @@ rank_fallback <- function(tx) {
 }
 genus <- rank_fallback(taxa)
 
-# --- genus share per library, then mean over libraries of one sampling ------
+# genus share per library, then the mean over the libraries of a sampling
 share <- sweep(cnt, 2, colSums(cnt), "/") * 100
 gshare <- rowsum(share, group = genus)
 

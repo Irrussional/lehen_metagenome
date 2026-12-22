@@ -1,13 +1,12 @@
-"""Table S9, step 3: depth, composition, gene order and protein identity for the pta-ackA contig
-0012A NODE_1726 (10,226 bp) assigned to Methanosarcina mazei (0012A__spades_metabat2__bin.25).
+"""Table S9, step 3: depth, composition, gene order and protein identity of 0012A NODE_1726, the contig with pta and
+ackA (10,226 bp) that was assigned to Methanosarcina mazei (0012A__spades_metabat2__bin.25).
 
-Depth: gene catalogue of the four SPAdes assemblies (3_AZA_Final/07_gene_centric_diffabund/catalogue_4asm; genes
-clustered at 95 % nt identity; CoverM mean depth of each representative in 0003A (T1), 0012A, 0026A, 0031A). A
-sequence's profile is the median over its genes' representatives. MAG profiles here use only the MAG's own 0012A
-contigs (both bins come from the 0012A SPAdes assembly), unlike
-06_cohort_curation_and_the_analytical_subset/contig_assignment/02_depth_tracking.py, which pools the four assemblies.
-Composition: canonical tetranucleotide frequencies (136), Euclidean distance to the mean vector of the MAG's contigs
->= 2 kb; GC fraction.
+Depth is the median over the genes of a sequence of the CoverM mean depth of their representatives in the gene
+catalogue (four assemblies, 95 % nucleotide identity) in 0003A (T1), 0012A (T2), 0026A (T3) and 0031A (T4). For a MAG,
+only its contigs in the 0012A assembly are used, while 02_depth_tracking.py uses all four assemblies.
+Composition is the Euclidean distance between the canonical tetranucleotide frequencies (136) of a sequence and the
+mean of the contigs of the MAG of at least 2 kb, and the GC content.
+Output: table_s8_evidence.txt
 """
 import collections, itertools, math, pathlib, re, statistics
 import os
@@ -49,7 +48,7 @@ L = [f"NODE_1726: {len(nseq)} bp, GC {gc(nseq):.3f}; TNF distance to M. mazei ce
      f" M. mazei GC p2.5-p97.5 {pct(gmm, 2.5):.3f}-{pct(gmm, 97.5):.3f}, median {statistics.median(gmm):.3f};"
      f" TNF distance to bin.013 centroid {dist(tnf(nseq), cent13):.4f} (bin.013 GC median {statistics.median([gc(s) for s in b13c.values()]):.3f})"]
 
-# ---- depth ------------------------------------------------------------------
+# depth
 genes_on = collections.defaultdict(list)
 with open(CAT / "genes.tsv") as fh:
     fh.readline()
@@ -91,7 +90,7 @@ for t in ("0026A_NODE_186", "mazei_rest"):
 for h in hits:
     L.append(f"  bin.013 fragment {h}: GC {gc(b13[h]):.3f}, TNF distance to M. mazei centroid {dist(tnf(b13[h]), cent):.4f}, to bin.013 centroid {dist(tnf(b13[h]), cent13):.4f}")
 
-# ---- gene order and identity ---------------------------------------------------
+# gene order and protein identity
 ko = {}
 for line in open(W / "locus_kofam.tsv"):
     if line.startswith("#"): continue

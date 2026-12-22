@@ -1,9 +1,10 @@
-"""Final step of the curation: condition ii of the contig assignment counts alignments only to the 49 MAGs and their
-dereplicated sister bins, not to bins outside the cohort. A candidate rejected for relatedness alone, from the
-assembly of its MAG, whose related bins all lie outside the 49 is added to its MAG. This admits one contig, NODE_1726
-of the T2 metaSPAdes assembly, to Methanosarcina mazei (asserted); rules (a) to (d) do not touch it.
-Run from the curation working folder after 07_build_curated_set.py; writes genomes_49/, genomes_49.md5 and appends
-to CURATION_LOG.tsv."""
+"""Adds the candidates that were rejected only because they are related to bins outside the 49 MAGs.
+
+Condition 3 of ../contig_assignment/03_judge_candidates.py counts alignments to every bin. Here it is applied to the
+49 MAGs only. One contig is added, NODE_1726 of the T2 metaSPAdes assembly, to Methanosarcina mazei.
+Run from the curation working folder after 07_build_curated_set.py. Output: genomes_49/, genomes_49.md5 and a line in
+CURATION_LOG.tsv
+"""
 import csv, glob, hashlib, os, shutil, collections
 O = os.getcwd()
 REF = os.environ.get("ASSIGN_DIR", os.environ.get("LEHEN_ROOT", ".") + "/3_AZA_Final/01_ensemble_binning/_refined_clean49_2026-12-03")

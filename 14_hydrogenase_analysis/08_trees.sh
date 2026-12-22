@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# MAFFT 7.525 L-INS-i alignment, gap-rich columns (>50 % gaps) removed, IQ-TREE 2.3.6 ModelFinder + 1000 UFBoot + 1000 SH-aLRT.
+# Trees of the group 3d and 4d large subunits: MAFFT 7.525 (L-INS-i), columns with more than 50 % gaps removed,
+# IQ-TREE 2.3.6 with ModelFinder, 1000 ultrafast bootstraps and 1000 SH-aLRT replicates.
 set -euo pipefail
 cd "$(dirname "$0")/trees"
 MAFFT=${MAFFT:-mafft}; IQ=${IQTREE:-iqtree2}

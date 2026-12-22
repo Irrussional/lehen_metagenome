@@ -1,18 +1,10 @@
 #!/usr/bin/env Rscript
-# ---------------------------------------------------------------------------
-# LESP-001A / LEH-002 16S V4 amplicon series, 2019-2023
-# Raw primer-trimmed Microsynth reads -> ASVs -> SILVA 138.2 taxonomy
-#
-# Four Microsynth runs, all 515F (GTGYCAGCMGCCGCGGTAA) / 806R
-# (GGACTACNVGGGTWTCTAAT). The V3-V4 run of the same 2021-22 extracts is
-# excluded: genus magnitudes move with the primer pair.
-#
-# Error models are learned per run, as DADA2 requires, then the per-run
-# sequence tables are merged on ASV sequence. Truncation is identical across
-# runs so the inferred ASVs are the same sequence space.
-#
-# Checkpointed: delete a file under checkpoints/ to force that step again.
-# ---------------------------------------------------------------------------
+# ASVs of the 16S rRNA gene V4 amplicon series of LESP-001A and LEH-002, 2019 to 2023, with SILVA 138.2 taxonomy.
+# The primer-trimmed reads were sequenced by Microsynth with the primers 515F (GTGYCAGCMGCCGCGGTAA) and 806R
+# (GGACTACNVGGGTWTCTAAT). The V3-V4 run of the 2021-22 extracts is left out because genus shares differ between primer
+# pairs. Error models are learned per run, and the runs are merged on the ASV sequence. For this, the truncation is
+# the same in all runs.
+# Finished steps are read from checkpoints/. Delete a file there to repeat its step.
 
 suppressPackageStartupMessages({
   library(dada2)
@@ -37,9 +29,8 @@ only <- Sys.getenv("ONLY_RUNS")
 if (nzchar(only)) RUNS <- strsplit(only, ",")[[1]]
 PER_RUN_ONLY <- nzchar(Sys.getenv("PER_RUN_ONLY"))
 
-# Shortest trimmed read across the runs is ~225 nt (R2 of NGS03210).
-# V4 amplicon after primer removal is ~253 nt, so 220 + 200 leaves ~167 nt
-# overlap, far above the 12 nt mergePairs minimum.
+# The shortest reads are about 225 nt (R2 of NGS03210) and the amplicon is about 253 nt without primers. Truncation at
+# 220 and 200 nt leaves an overlap of about 167 nt. mergePairs needs 12 nt.
 TRUNC_F <- 220
 TRUNC_R <- 200
 
@@ -48,7 +39,7 @@ chk_dir  <- file.path(WORK, "checkpoints")
 res_dir  <- file.path(WORK, "results")
 for (d in c(filt_dir, chk_dir, res_dir)) dir.create(d, recursive = TRUE, showWarnings = FALSE)
 
-# --- library name from a file name, for both naming schemes in these runs ---
+# library name from the file name, for both naming schemes of the runs
 lib_name <- function(x) {
   b <- basename(x)
   b <- sub("[.]fastq([.]gz)?$", "", b)
@@ -128,7 +119,7 @@ for (run in RUNS) {
 
 if (PER_RUN_ONLY) { message("per-run steps done for: ", paste(RUNS, collapse=", ")); quit(save="no") }
 
-# --- merge runs, then remove chimeras on the pooled table -------------------
+# merge the runs and remove chimeras from the pooled table
 seqtab <- mergeSequenceTables(tables = seqtabs, repeats = "error")
 message("merged table: ", nrow(seqtab), " libraries, ", ncol(seqtab), " ASVs")
 if (!file.exists(file.path(chk_dir, "10_seqtab_nochim.rds"))) {
@@ -140,7 +131,7 @@ nochim <- readRDS(file.path(chk_dir, "10_seqtab_nochim.rds"))
 message(sprintf("after chimera removal: %d libraries, %d ASVs, %.1f%% of reads kept",
                 nrow(nochim), ncol(nochim), 100 * sum(nochim) / sum(seqtab)))
 
-# --- length filter: keep the V4 window ------------------------------------
+# keep ASVs of the length of the V4 region
 w <- nchar(colnames(nochim))
 print(table(w))
 nochim <- nochim[, w >= 245 & w <= 260, drop = FALSE]
@@ -154,7 +145,7 @@ taxa <- readRDS(file.path(chk_dir, "11_taxa.rds"))
 
 saveRDS(list(seqtab = nochim, taxa = taxa), file.path(res_dir, "asv_table_and_taxonomy.rds"))
 
-# --- plain-text outputs ----------------------------------------------------
+# text outputs
 cnt <- t(nochim)                                  # ASVs as rows
 asv_ids <- sprintf("ASV%04d", seq_len(nrow(cnt)))
 writeXStringSet(setNames(DNAStringSet(rownames(cnt)), asv_ids),

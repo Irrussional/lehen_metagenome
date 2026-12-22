@@ -1,7 +1,7 @@
 #!/bin/bash
-# Contig-to-MAG alignments of the four assemblies (minimap2 -c -x asm10 --secondary=no), for the binned status of
-# every assembly contig. MAGS: the cleaned MAGs in one FASTA, contig names <MAG>|<contig>.
-# Run from the working folder of the assignment.
+# Aligns the contigs of the four assemblies to the cleaned MAGs with minimap2. 02_depth_tracking.py reads the
+# alignments to separate binned from unbinned contigs.
+# MAGS: one FASTA file of the cleaned MAGs, contig names <MAG>|<contig>. Run from the working folder of the assignment.
 set -e -o pipefail
 R=${LEHEN_ROOT:-.}
 MAGS=${MAGS:?set MAGS to the FASTA of the cleaned MAGs}

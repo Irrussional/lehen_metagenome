@@ -1,10 +1,10 @@
-"""Union reference for per-contig coverage (input to rule (a); no abundance is computed from it):
-every contig of the 49 cleaned MAGs (build_genome_set_49.py) except the contigs suffixed _added, the two
-Thermacetogenium CODH/ACS contigs of its sister bin 0031A__megahit_concoct__17, and the unbinned contigs accepted
-by the contig assignment (../contig_assignment). Names: <MAG>|<contig> for MAG contigs, cand|<asm>|<contig> for
-the accepted candidates. Competitive mapping depends only on the reference sequences, so per-contig coverage from
-this union serves the final MAG membership.
-Run from the curation working folder; writes union_ref/union_ref.fa and union_ref/accepted.tsv."""
+"""Reference for the coverage per contig that rule (a) uses.
+
+It contains the contigs of the 49 cleaned MAGs (build_genome_set_49.py) without those suffixed _added, two CODH/ACS
+contigs of Thermacetogenium from its sister bin 0031A__megahit_concoct__17, and the unbinned contigs accepted in
+../contig_assignment. MAG contigs are named <MAG>|<contig>, accepted contigs cand|<assembly>|<contig>.
+Run from the curation working folder. Output: union_ref/union_ref.fa, union_ref/accepted.tsv
+"""
 import csv, os
 ROOT = os.environ.get("LEHEN_ROOT", ".")
 B = f"{ROOT}/3_AZA_Final/01_ensemble_binning"

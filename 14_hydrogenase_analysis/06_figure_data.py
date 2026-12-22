@@ -1,6 +1,6 @@
-"""Gene coordinates for the figure: each Synergistota [NiFe] 4d and 3d locus, oriented so the large subunit
-points right, clipped to the span of hydrogenase-module and antiporter genes plus one flanking gene,
-with contig ends marked. Input: data/loci_3d_4d_synergistota.tsv. Output: data/fig_loci.tsv, data/fig_contig_ends.tsv."""
+"""Gene coordinates of the hydrogenase loci in Figure S6. Each locus is oriented so that the large subunit points right,
+and is cut one gene beyond the outermost hydrogenase or antiporter gene.
+Input: data/loci_3d_4d_synergistota.tsv. Output: data/fig_loci.tsv, data/fig_contig_ends.tsv"""
 import csv
 CAT = {
  "4d": {"K18016": "large", "K18017": "hmod", "K18023": "hmod", "K12138": "hmod", "K15831": "hmod", "K00338": "hmod", "K14091": "hmod",
@@ -16,7 +16,7 @@ for (g, name, contig, fidx), gl in loci.items():
     focal = [r for r in gl if r["offset"] == "0"][0]
     fwd = focal["strand"] == "1"
     for r in gl: r["cat"] = CAT[g].get(r["best_ko"], "other") if r["ko_score"] else "other"
-    lim = 8 if g == "3d" else 12   # cluster genes counted only this close to the large subunit
+    lim = 8 if g == "3d" else 12   # largest distance from the large subunit, in genes
     keep = sorted(int(r["offset"]) for r in gl if r["cat"] != "other" and abs(int(r["offset"])) <= lim)
     lo, hi = keep[0] - 1, keep[-1] + 1
     sel = [r for r in gl if lo <= int(r["offset"]) <= hi]
@@ -27,7 +27,7 @@ for (g, name, contig, fidx), gl in loci.items():
         s, e = int(r["start"]), int(r["end"])
         x, xe = (s - s0, e - s0) if fwd else (e0 - e, e0 - s)
         out.append([g, name, copy, contig, r["gene_idx"], r["offset"], x, xe, (r["strand"] == "1") == fwd, r["cat"], r["best_ko"], r["aa"]])
-    # contig ends falling inside the drawn window: first or last gene of the contig is drawn
+    # A contig end is marked when the first or last gene of the contig is drawn.
     span = e0 - s0
     if 1 in idxs: ends.append([g, name, copy, 0 if fwd else span])
     if n in idxs: ends.append([g, name, copy, span if fwd else 0])

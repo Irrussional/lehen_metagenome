@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
-# Ensemble binning of one library: MEGAHIT and metaSPAdes assemblies, each binned with MetaBAT2, CONCOCT and MaxBin2
-# against its own reads, the six bin sets merged with DAS_Tool. Libraries: T1 0003A, 0009A and the pooled 0039A; T2 0012A;
-# T3 0026A; T4 0031A. Usage: binning_per_sample.sh <library>
+# Ensemble binning of one library. The MEGAHIT and metaSPAdes assemblies are each binned with MetaBAT2, CONCOCT and
+# MaxBin2 on the reads of the library, and the six bin sets are merged with DAS_Tool.
+# Libraries: 0003A, 0009A and the pooled 0039A (T1), 0012A (T2), 0026A (T3), 0031A (T4).
+# Usage: binning_per_sample.sh <library>
 
 SAMPLE="${1:?usage: $0 <SAMPLE>}"
 THREADS=8

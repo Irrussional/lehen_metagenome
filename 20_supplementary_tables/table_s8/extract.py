@@ -1,6 +1,7 @@
-"""Table S9, step 1: extract the pta-ackA contig NODE_1726 of the M. mazei MAG, the rest of that MAG, the excluded bin
-0012A__spades_maxbin2__bin.013 and the unbinned NODE_186 of the T3 assembly into the work folder.
-  GENOMES  folder of the 49 final MAG FASTA files;  S8_WORK  work folder (also read by align.sh and evidence.py)"""
+"""Table S9, step 1: writes NODE_1726 of the M. mazei MAG, the rest of this MAG, the excluded bin
+0012A__spades_maxbin2__bin.013 and the unbinned NODE_186 of the T3 assembly to the work folder.
+  GENOMES  folder of the 49 final MAG FASTA files
+  S8_WORK  work folder, also read by align.sh and evidence.py"""
 import os, pathlib, re
 P = pathlib.Path(os.environ.get("LEHEN_ROOT", ".")) / "3_AZA_Final"
 W = pathlib.Path(os.environ.get("S8_WORK", "s8_work")); W.mkdir(parents=True, exist_ok=True)

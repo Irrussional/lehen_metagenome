@@ -1,7 +1,7 @@
-"""From the full KofamScan output (all hits, passing or not) keep, for the 49 MAGs, the best KO per gene
-(flagged * if above the KO's adaptive threshold) and every passing hit to the [NiFe] maturation KOs."""
+"""Best KO of every gene of the 49 MAGs, marked when it is above the threshold of the KO.
+Run from this folder. Output: work/kofam_best_per_gene_49.tsv"""
 import csv, os
-K = os.environ["KOFAM_FULL"]   # full KofamScan output, all hits
+K = os.environ["KOFAM_FULL"]   # KofamScan output with all hits
 mags = set(l.split("\t")[0] for l in open("data/mags_49.tsv"))
 best = {}
 for l in open(K):

@@ -1,6 +1,6 @@
-# Figure S6. [NiFe] group 4d (A) and 3d (B) hydrogenase loci of the seven Synergistota MAGs, oriented so that
-# the large subunit points right.
-# Inputs: 14_hydrogenase_analysis/data/fig_loci.tsv, fig_contig_ends.tsv. Run from the repository root.
+# Figure S6. Loci of the [NiFe] group 4d (A) and group 3d (B) hydrogenases of the seven Synergistota MAGs, oriented so
+# that the large subunit points right.
+# Input: 14_hydrogenase_analysis/data/fig_loci.tsv, fig_contig_ends.tsv. Run from the root of the repository.
 
 suppressPackageStartupMessages({
   library(readr); library(dplyr); library(tidyr); library(stringr)

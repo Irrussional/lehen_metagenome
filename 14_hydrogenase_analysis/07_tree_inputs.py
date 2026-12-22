@@ -1,8 +1,11 @@
-"""Tree inputs. 3d: all 174 HydDB group 3d references + the 8 Synergistota 3d large subunits; outgroup = the
-group 3c large subunits of the cohort (methanogens, Petrotoga). 4d: all 33 HydDB group 4d references + the 7
-Synergistota 4d large subunits (Aminithiophilus trimmed to residues 145-548, the part homologous to the other
-large subunits; residues 1-144 are the fused K18017-type subunit); outgroup = the cohort's group 4e large
-subunits that carry both ligand motifs. Tip names: Q_<label> for cohort proteins, R_<genus_species>_<acc> for references."""
+"""Sequences for the trees of the group 3d and 4d large subunits.
+
+  3d  174 HydDB references and 8 Synergistota subunits; outgroup: group 3c subunits of the 49 MAGs
+  4d  33 HydDB references and 7 Synergistota subunits; outgroup: group 4e subunits of the 49 MAGs with both motifs
+The Aminithiophilus 4d protein is a fusion. Its residues 1-144 are homologous to K18017 and are cut, and residues
+145-548 are kept. Names: Q_ Synergistota, O_ outgroup, R_ HydDB reference.
+Run from this folder. Output: trees/nife3d.faa, trees/nife4d.faa
+"""
 import csv, os, re
 names = dict(l.rstrip("\n").split("\t") for l in open("data/mags_49.tsv"))
 seq, cur = {}, None

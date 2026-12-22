@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Read share of every vOTU that holds more than 2 % of the viral reads at any timepoint, with its class, host and the
-evidence of the host assignment (provirus in a host contig, CRISPR spacer or co-binning; Supplementary Methods 8).
-Input: the vOTU CoverM matrix of 03_map_votus.sh (VOTU_MATRIX). Output: element_table.tsv in VIROME_SWEEP."""
+"""Read share, class and host of the vOTUs that accounted for more than 2 % of the viral reads at any timepoint, with
+the evidence for each host (provirus, CRISPR spacer or co-binning; Supplementary Methods 8).
+Input: CoverM matrix of 03_map_votus.sh (VOTU_MATRIX). Output: element_table.tsv in VIROME_SWEEP"""
 import csv, os
 ROOT = os.environ.get("LEHEN_ROOT", ".")
 VIR = os.path.join(ROOT, "3_AZA_Final", "20_virome", "coverm")
-TP = ["T1","T2","T3","T4"]; LIB = {"T1":"0003A","T2":"0012A","T3":"0026A","T4":"0031A"}  # T1 reads = 0003A
-EL = [  # key, label, class, host , evidence
+TP = ["T1","T2","T3","T4"]; LIB = {"T1":"0003A","T2":"0012A","T3":"0026A","T4":"0031A"}
+EL = [  # vOTU, label, class, host, evidence
  ("T1c__NODE_553", "baseline phage, 38.2 kb",           "baseline cohort (collapses with T1 dominants)", "M. formicicum (concoct__65)", "co-binned member; no spacer (257 formicicum spacers screened)"),
  ("T1c__NODE_416", "T1 phage, 46.6 kb DTR (complete)",  "baseline cohort", "undetermined", "full-length copy in concoct__17 (Clostridia) and concoct__16 (JANQEZ01); no spacer"),
  ("T1c__NODE_182", "T1 provirus, 56.7 kb (P2-like)",    "baseline cohort", "bin.006 organism (0039A spades maxbin2 bin.006, unclassified bacterium)", "provirus in a 74 kb bin.006 contig; no spacer"),
@@ -53,7 +53,7 @@ with open(os.path.join(SW, "element_table.tsv"), "w", newline="", encoding="utf-
         pv = [100.0*v[i]/viral[t] for i, t in enumerate(TP)]; pa = [100.0*v[i]/total[LIB[t]] for i, t in enumerate(TP)]
         w.writerow([k, lab, cls, host, ev] + v + [round(x, 2) for x in pv] + [round(x, 4) for x in pa])
         print("%-16s %-52s %5.1f %5.1f %5.1f %5.1f" % (k, cls[:52], *pv))
-# class sums
+# sums per class
 import collections
 cs = collections.OrderedDict()
 for k, lab, cls, host, ev in EL:

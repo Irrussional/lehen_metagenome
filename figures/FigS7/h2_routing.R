@@ -1,6 +1,6 @@
-# Figure S7. Routes from H2 to the two intracellular electron carriers of the seven Synergistota MAGs:
-# [NiFe] group 3d (H2 to NAD(P)H and ferredoxin) and group 4d (Mbh) on one cell envelope.
-# Drawn in millimetres (160 x 90 mm, 1 unit = 1 mm). Run from the repository root.
+# Figure S7. Transfer of electrons from H2 to NAD(P)+ and ferredoxin in the seven Synergistota MAGs by the [NiFe]
+# group 3d and group 4d hydrogenases, drawn on one cell envelope.
+# Drawn in millimetres (160 x 90 mm). Run from the root of the repository.
 
 library(ggplot2)
 library(ragg)

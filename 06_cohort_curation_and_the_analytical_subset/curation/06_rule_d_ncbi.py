@@ -1,8 +1,10 @@
-"""Rule (d): contigs of the T1 (0039A) assemblies that the NCBI foreign contamination screen excluded or trimmed
-(all "anml:primates"), mapped back to assembly names with the deposit contig maps, then to the contigs of the union
-reference (01_union_reference.py). A trimmed contig in a MAG is removed whole. NCBI_DIR holds assemblies/ (contig maps)
-and contamination/ (FixedForeignContaminations reports). Run from the curation working folder; writes
-ncbi/ncbi_flagged_all.tsv and ncbi/ncbi_primate_contigs.tsv."""
+"""Rule (d) of the curation: contigs flagged as primate by the NCBI foreign contamination screen.
+
+The screen flagged contigs of the T1 assemblies (0039A). Their names in the deposit are translated to assembly names
+with the contig maps and matched to the union reference. A contig that the screen trimmed is removed whole.
+NCBI_DIR: folder with assemblies/ (contig maps) and contamination/ (FixedForeignContaminations reports).
+Run from the curation working folder. Output: ncbi/ncbi_flagged_all.tsv, ncbi/ncbi_primate_contigs.tsv
+"""
 import csv, os, re, collections
 O = os.getcwd()
 N = os.environ["NCBI_DIR"]
@@ -27,7 +29,7 @@ union = set()
 for l in open(f"{O}/union_ref/union_ref.fa"):
     if l.startswith(">"): union.add(l[1:].strip())
 cand = {r["ref_name"]: r["best_mag"] for r in csv.DictReader(open(f"{O}/union_ref/accepted.tsv"), delimiter="\t")}
-# 0039A MAGs: megahit MAGs carry k141_ names, spades MAGs NODE_ names; candidates are cand|0039A|NODE_...
+# In the 0039A MAGs, contig names start with k141_ (MEGAHIT) or NODE_ (metaSPAdes).
 by_name = collections.defaultdict(list)
 for k in union:
     if k.startswith("cand|"):

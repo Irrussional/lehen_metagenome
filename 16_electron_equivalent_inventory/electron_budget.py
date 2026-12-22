@@ -27,7 +27,7 @@ def products(date, ethanol_gL=None):
 
 M2 = meq("Jul-20", "methanol")
 P2, P4 = products("Jul-20"), products("Mar-24")
-D = 1.29   # 1 + 10/35: rise of the water level by 10 m on the fluid column of 35 m, complete mixing
+D = 1.29   # 1 + 10/35: the water level increased by 10 m on a column of 35 m, complete mixing assumed
 p(f"Methanol at T2: {lc.at['Jul-20','methanol']/MW['methanol']*1000:.1f} mM = {M2:.0f} meq/L")
 p(f"Products at T2 {P2:.1f} meq/L; at T4 {P4:.1f} meq/L (" + ", ".join(f"{a} {meq('Mar-24', a):.1f}" for a in PRODUCTS) + ")")
 p(f"Dilution bound D = {D:.3f}")

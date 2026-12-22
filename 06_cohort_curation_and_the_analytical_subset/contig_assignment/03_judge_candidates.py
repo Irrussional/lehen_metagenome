@@ -1,16 +1,14 @@
-"""Composition and relatedness of unbinned contigs that track one MAG by depth (unbinned_tracking.tsv).
+"""Selects the unbinned contigs of unbinned_tracking.tsv that are added to a MAG.
 
-Step 'extract': write the candidate contig sequences (candidates.fna).
-Step 'judge'  : read minimap2 -x asm20 alignments of the candidates against the MAG reference
-                (04_map_candidates.sh) and decide; writes candidates_judged.tsv.
-A candidate is accepted as missing sequence of its MAG when
-  (1) its depth tracks exactly one MAG, whose calibrated precision is >= 0.9;
-  (2) its tetranucleotide distance to the MAG centroid is within the 95th percentile of the MAG's own
-      contigs >= 2 kb, and its GC is within the MAG's own 2.5th-97.5th percentile range;
-  (3) no more than 10 % of it aligns to any bin at 80-95 % identity (which would mark a related
-      genome, not the same population); a candidate rejected on this ground alone whose related bins all
-      lie outside the 49 MAGs is admitted in ../curation/08_condition_ii_cohort.py;
-  (4) it comes from the assembly the MAG was binned from (only such contigs can be added to it).
+  extract  writes the sequences of the candidates to candidates.fna
+  judge    reads the alignments of the candidates to the MAGs (04_map_candidates.sh) and writes candidates_judged.tsv
+A candidate is accepted when
+  (1) its depth matches one MAG only, and the precision for this MAG on binned contigs is at least 0.9;
+  (2) its tetranucleotide distance to the centroid of the MAG is within the 95th percentile of the contigs of the MAG
+      of at least 2 kb, and its GC content is within their 2.5th to 97.5th percentiles;
+  (3) at most 10 % of it aligns to any one bin at 80 to 95 % identity, the range expected of a related genome
+      (../curation/08_condition_ii_cohort.py admits candidates related only to bins outside the 49 MAGs);
+  (4) it is from the assembly in which the MAG was binned.
 Run from the working folder of the assignment: python 03_judge_candidates.py extract|judge
 """
 import collections, itertools, math, os, sys
@@ -53,7 +51,7 @@ if sys.argv[1] == "extract":
     print("candidates written:", len(cand))
     sys.exit()
 
-# ---- composition --------------------------------------------------------------------
+# tetranucleotide composition and GC content
 LUT = np.full(256, 4, dtype=np.int8)
 for i, b in enumerate("ACGT"):
     LUT[ord(b)] = i; LUT[ord(b.lower())] = i
@@ -98,8 +96,8 @@ for m, d in magseq.items():
 
 cseq = read_fasta(os.path.join(HERE, "candidates.fna"))
 
-# ---- relatedness from asm20 alignments --------------------------------------------------
-related = collections.defaultdict(lambda: collections.defaultdict(list))   # contig -> mag -> intervals
+# alignments at 80 to 95 % identity
+related = collections.defaultdict(lambda: collections.defaultdict(list))   # contig -> MAG -> aligned intervals
 for line in open(os.path.join(HERE, "candidates_vs_mags_asm20.paf")):
     f = line.split("\t")
     ident = int(f[9]) / int(f[10])

@@ -1,11 +1,9 @@
-"""Guild table of the 49 MAGs (guild_calls_49.tsv) from the output of the guild cascade and guild_corrections.tsv.
+"""Guild table of the 49 MAGs, from the output of metabolic_guild_assignment.py and guild_corrections.tsv.
 
-The table was first compiled in several steps without a single script. This script was written afterwards and
-replaces those steps. Run from the root of the repository, after ko_matrix_49.py and
-metabolic_guild_assignment.py.
-  GUILD_OUT  folder of the cascade output (default: 10_metabolic_guild_assignment/out)
-The three fermenter types of the cascade are merged into one guild. The MAGs in guild_corrections.tsv take the guild
-and the confidence given there, and all others take those of the cascade.
+The three fermenter types are merged into one guild. The MAGs listed in guild_corrections.tsv take the guild and the
+confidence given there.
+Run from the root of the repository, after ko_matrix_49.py and metabolic_guild_assignment.py.
+  GUILD_OUT  output folder of metabolic_guild_assignment.py (default: 10_metabolic_guild_assignment/out)
 Output: 10_metabolic_guild_assignment/guild_calls_49.tsv
 """
 import csv

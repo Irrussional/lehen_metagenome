@@ -1,13 +1,12 @@
-"""Unbinned contigs (>= 2 kb) whose read-depth profile tracks a MAG across T1-T4.
+"""Unbinned contigs of at least 2 kb whose read depth over T1 to T4 matches the depth of a MAG.
 
-Depth: gene catalogue (4 assemblies, genes clustered at 95 % nt identity), CoverM mean depth of each
-representative gene in libraries 0003A (T1), 0012A (T2), 0026A (T3), 0031A (T4). A contig's profile is
-the median over its genes; a MAG's profile is the median over genes on catalogue contigs assigned to it.
-Contig -> MAG assignment: minimap2 alignments (>= 95 % identity) of each assembly against the cleaned MAGs
-(01_map_assemblies.sh);
-a contig is assigned to the MAG covering most of it, and counts as unbinned if < 10 % is covered by any bin.
-Tracking criterion is calibrated on binned contigs of known MAG before it is applied to unbinned ones.
-Run from the working folder of the assignment; writes unbinned_tracking.tsv.
+Depth is the CoverM mean depth of the representative genes of the gene catalogue (four assemblies, genes clustered at
+95 % nucleotide identity) in the libraries 0003A (T1), 0012A (T2), 0026A (T3) and 0031A (T4). The depth profile of a
+contig is the median over its genes. The profile of a MAG is the median over the genes on the contigs assigned to it.
+A contig is assigned to the MAG that covers most of it in the alignments of 01_map_assemblies.sh (identity of at least
+95 %). It is unbinned if the bins cover less than 10 % of it. The tolerances are first tested on binned contigs, for
+which the MAG is known.
+Run from the working folder of the assignment. Output: unbinned_tracking.tsv
 """
 import collections, math, os, re, statistics, sys
 
@@ -18,7 +17,7 @@ HERE = os.getcwd()
 SAMPLES = ("0039A", "0012A", "0026A", "0031A")
 EXCLUDED = {"0039A__spades_maxbin2__bin.019", "0031A__megahit_concoct__33", "0039A__spades_concoct__68",
             "0039A__spades_concoct__1", "0039A__spades_concoct__6"}   # the five MAGs excluded as contaminants
-MERGE = {"0039A__spades_maxbin2__bin.013": None}   # Proteiniphilum bin.013 = same population as bin.006
+MERGE = {"0039A__spades_maxbin2__bin.013": None}   # Proteiniphilum, same population as bin.006
 MINLEN = 2000
 
 
@@ -27,8 +26,8 @@ def clen(c):
     return int(m.group(1))
 
 
-# ---- contig -> MAG from PAF ----------------------------------------------------
-cov = collections.defaultdict(lambda: collections.defaultdict(list))   # (s,contig) -> mag -> intervals
+# assignment of contigs to MAGs from the alignments
+cov = collections.defaultdict(lambda: collections.defaultdict(list))   # (assembly, contig) -> MAG -> aligned intervals
 for s in SAMPLES:
     for line in open(os.path.join(HERE, "paf", f"{s}.paf")):
         f = line.split("\t")
@@ -59,7 +58,7 @@ for key, d in cov.items():
     if merged_len(d[best]) / L >= 0.5:
         assign[key] = best
 
-# ---- gene -> rep -> depth -------------------------------------------------------
+# depth of each gene through its cluster representative
 rep_of = {}
 for line in open(os.path.join(CAT, "genes95_cluster.tsv")):
     r, m = line.rstrip("\n").split("\t")
@@ -88,7 +87,7 @@ def profile(genes):
     return [statistics.median(d[t] for d in ds) for t in range(4)], len(ds)
 
 
-# ---- MAG profiles ------------------------------------------------------------------
+# depth profiles of the MAGs
 mag_genes = collections.defaultdict(list)
 for key, mag in assign.items():
     if mag in EXCLUDED:
@@ -111,7 +110,7 @@ def lr(a, b):
 
 def tracks(cp, mp, shape_tol, level_tol):
     r = lr(cp, mp)
-    # ignore timepoints where both are below 2x depth (Poisson noise); they agree by being near zero
+    # Timepoints at which both depths are below 2x are left out, because counting noise dominates there.
     use = [i for i in range(4) if max(cp[i], mp[i]) >= 2]
     if len(use) < 3:
         return False, None
@@ -124,7 +123,7 @@ def dyn_range(p):
     return math.log2((max(p) + EPS) / (min(p) + EPS))
 
 
-# ---- calibration on binned contigs >= 2 kb ---------------------------------------
+# precision per MAG, from binned contigs of at least 2 kb
 params = [(0.4, 1.0), (0.6, 1.0), (0.8, 1.0)]
 calib = {}
 binned_keys = [k for k, m in assign.items() if m not in EXCLUDED and clen(k[1]) >= MINLEN
@@ -157,7 +156,7 @@ for st, lt in params:
 ST, LT = 0.6, 1.0
 per_mag, per_mag_ok = calib[(ST, LT)]
 
-# ---- unbinned contigs ---------------------------------------------------------------
+# unbinned contigs
 out = []
 all_keys = set(genes_of)
 for k in all_keys:

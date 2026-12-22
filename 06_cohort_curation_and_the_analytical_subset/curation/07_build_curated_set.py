@@ -1,16 +1,16 @@
-"""Build the curated set of 49 MAGs (genomes_curated/). Order of operations:
- 0. start: the 49 cleaned MAGs (build_genome_set_49.py) without the 21 contigs suffixed _added
- 1. assignment: the 78 unbinned contigs accepted by the contig assignment (../contig_assignment; same assembly)
- 2. rule (c): the three Thermacetogenium CODH/ACS contigs (k141_15370, k141_3434 from sister bin 0031A__megahit_concoct__17,
-    k141_18680 moved from Syntrophaceticus); an addition already present (>= 95 % of it aligned at >= 99 % identity) is skipped
- 3. rule (a): read-depth discordance (per-contig CoverM trimmed mean 10-90, libraries 0003A, 0012A, 0026A, 0031A):
-    among the libraries in which the MAG median is >= 5, a contig is removed when its ratio to the MAG median is
-    >= 0.3 in at least one and < 0.05 in at least one, and no library falls between 0.05 and 0.3
- 4. rule (b): rrna/rule_b_decisions.tsv (remove == True)
- 5. rule (d): NCBI foreign-contamination (primate) contigs, list in ncbi/ncbi_primate_contigs.tsv (mag, contig); skipped
-    with a warning when the list is absent
-Every action is logged in CURATION_LOG.tsv. Names: a contig keeps its MAG-local name; an added candidate is named
-<assembly>_<contig>_assigned. Run from the curation working folder, after 01 to 06; minimap2 on the PATH.
+"""Applies the curation rules to the 49 cleaned MAGs and writes genomes_curated/.
+
+  start     the 49 cleaned MAGs (build_genome_set_49.py) without the 21 contigs suffixed _added
+  1         the 78 unbinned contigs accepted in ../contig_assignment are added
+  rule (c)  three CODH/ACS contigs are added to Thermacetogenium: k141_15370 and k141_3434 from its sister bin
+            0031A__megahit_concoct__17, and k141_18680 from Syntrophaceticus. A contig already present in the MAG
+            (at least 95 % of it aligned at 99 % identity or more) is skipped.
+  rule (a)  a contig is removed when its depth relative to the median of its MAG is at least 0.3 in one library and
+            below 0.05 in another, with no library in between. Libraries in which the median is below 5 are left out.
+  rule (b)  the contigs marked in rrna/rule_b_decisions.tsv are removed
+  rule (d)  the contigs in ncbi/ncbi_primate_contigs.tsv are removed; a missing file gives a warning
+CURATION_LOG.tsv lists every change. Added contigs are named <assembly>_<contig>_assigned.
+Run from the curation working folder after 01 to 06, with minimap2 on the PATH.
 """
 import csv, os, statistics, collections, hashlib, subprocess, sys
 
@@ -40,11 +40,11 @@ for f in sorted(os.listdir(D)):
         del g[c]
     mags[m] = g
 assert len(mags) == 49 and sum(1 for r in log if r[1] == "remove") == 21
-ref_of = {}   # (mag, contig name in genome) -> name in union_ref (for coverage)
+ref_of = {}   # (MAG, contig) -> name in the union reference
 for m, g in mags.items():
     for c in g: ref_of[(m, c)] = f"{m}|{c}"
 
-# 1. assignment
+# contigs of the assignment
 union = read(f"{O}/union_ref/union_ref.fa")
 for r in csv.DictReader(open(f"{O}/union_ref/accepted.tsv"), delimiter="\t"):
     _, asm, c = r["ref_name"].split("|", 2); m = r["best_mag"]; n = f"{asm}_{c}_assigned"
@@ -52,7 +52,7 @@ for r in csv.DictReader(open(f"{O}/union_ref/accepted.tsv"), delimiter="\t"):
     mags[m][n] = union[r["ref_name"]]; ref_of[(m, n)] = r["ref_name"]
     log.append((m, "add", n, len(mags[m][n]), "1", "unbinned contig assigned (same assembly)"))
 
-# 2. rule (c), with a duplicate check against what step 1 may have added
+# rule (c): a contig may already have been added by the assignment
 cur_c = read(SISTER)
 adds = {"k141_15370": cur_c["k141_15370"], "k141_3434": cur_c["k141_3434"], "k141_18680": mags[SY]["k141_18680"]}
 tmp = f"{O}/rule_c_dupcheck"; os.makedirs(tmp, exist_ok=True)
@@ -75,7 +75,7 @@ for k, s in adds.items():
 del mags[SY]["k141_18680"]
 log.append((SY, "remove", "k141_18680", len(adds["k141_18680"]), "c", "moved to Thermacetogenium"))
 
-# 3. rule (a)
+# rule (a)
 cov = {}
 for i, L in enumerate(LIBS):
     with open(f"{O}/contig_cov/{L}.tsv") as fh:
@@ -97,7 +97,7 @@ with open(f"{O}/rule_a_removed.tsv", "w", newline="\n") as o:
     o.write("mag\tcontig\tlength\tratio_T1\tratio_T2\tratio_T3\tratio_T4\n")
     for r in rows_a: o.write("\t".join(map(str, r)) + "\n")
 
-# 4. rule (b)
+# rule (b)
 for r in csv.DictReader(open(f"{O}/rrna/rule_b_decisions.tsv"), delimiter="\t"):
     if r["remove"] == "True":
         m, c = r["contig"].split("|", 1) if not r["contig"].startswith("cand|") else (r["mag"], None)
@@ -107,7 +107,7 @@ for r in csv.DictReader(open(f"{O}/rrna/rule_b_decisions.tsv"), delimiter="\t"):
         else:
             log.append((m, "skip-remove", c, 0, "b", "already removed by an earlier rule"))
 
-# 5. rule (d)
+# rule (d)
 dl = f"{O}/ncbi/ncbi_primate_contigs.tsv"
 if os.path.exists(dl):
     for r in csv.DictReader(open(dl), delimiter="\t"):
