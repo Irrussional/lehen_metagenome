@@ -2,7 +2,7 @@
 
 Analysis code for *Methanol ingress into an H2 storage and geo-methanation reservoir well: microbial succession and fermenters as potential H2 consumers*.
 
-The analyses rest on 49 metagenome-assembled genomes (MAGs), selected from 76 dereplicated representatives. Folders are numbered by the headings of the Materials and Methods and the Supplementary Methods, and `figures/` contains the renderers of the figures. Raw reads and assemblies are in NCBI BioProject PRJNA1566281. The 49 MAGs with a table of their classification, quality and relative abundance, the seven custom profile HMMs with their seed accessions and seed alignments, the lists of contigs removed and added in MAG curation, the identifiers of the genes drawn in Figure 4A, the alignment and trees of the iron-containing alcohol dehydrogenases, and the dissolved metabolite concentrations are on Figshare (https://doi.org/10.6084/m9.figshare.35239765.v1).
+The analyses rest on 49 metagenome-assembled genomes (MAGs), selected from 76 dereplicated representatives. Folders are numbered by the headings of the Materials and Methods and the Supplementary Methods, and `figures/` contains the renderers of the figures. Raw reads and assemblies are in NCBI BioProject PRJNA1566281. The 49 MAGs with a table of their classification, quality and relative abundance, the seven custom profile HMMs with their seed accessions and seed alignments, the lists of contigs removed and added in MAG curation, the identifiers of the genes drawn in Figure 4A, the alignment and trees of the iron-containing alcohol dehydrogenases, and the dissolved metabolite concentrations are on Figshare (https://doi.org/10.6084/m9.figshare.35239765).
 
 ## Paths
 

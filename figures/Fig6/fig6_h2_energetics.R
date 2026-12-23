@@ -48,10 +48,11 @@ pA <- ggplot(d, aes(pH, log10_pH2)) +
                        labels = c("-40", "-20", "0", "+20", "+40")) +
   scale_x_continuous(breaks = c(6, 7, 8), expand = c(0, 0)) +
   scale_y_continuous(breaks = c(-4, -2, 0), expand = c(0, 0)) +
-  labs(x = "cytoplasmic pH", y = expression(log[10] ~ (pH[2] / bar))) +
+  labs(x = "cytoplasmic pH", y = expression(log[10] ~ "(" * H[2] ~ "partial pressure / bar)")) +
   theme(legend.position = "right", legend.key.width = unit(0.30, "cm"),
         legend.key.height = unit(0.62, "cm"), strip.text = element_text(size = 8.5),
-        panel.spacing = unit(0.2, "lines"))
+        panel.spacing = unit(0.2, "lines"),
+        axis.title.y = element_text(margin = margin(r = 3.994)))
 
 E_H2 <- function(p, ph) -2.303 * R * TK * ph / F * 1000 - R * TK * log(p) / (2 * F) * 1000
 routes <- list(
