@@ -182,6 +182,8 @@ build <- function(gtbl, gcol, gorder, stem){
 
   tipy <- tipdat %>% select(label, y)
   bd   <- dd %>% left_join(tipy, by=c("bin"="label"))
+  # MAGs with zero coverage at T1 and T2 have no bar but are below the detection limit, so they carry an asterisk
+  ast  <- bind_rows(bd %>% filter(bound) %>% select(y), tipy %>% filter(!label %in% dd$bin) %>% select(y))
   bar_theme <- function(g) g + scale_y_continuous(limits=c(0.5, N+0.5), expand=c(0,0)) +
     scale_colour_manual(values=gcol, guide="none") +
     theme_classic(base_family=fam, base_size=9, base_line_size=0.351) +
@@ -204,7 +206,7 @@ build <- function(gtbl, gcol, gorder, stem){
   pS <- ggplot() +
     annotate("rect", xmin=0, xmax=COL_AST_MM + COL_RHO_MM, ymin=min(sy) - 0.5, ymax=max(sy) + 0.5,
              fill=strip_band, colour=NA) +
-    geom_text(data=bd %>% filter(bound), aes(x=xa, y=y, label="*"), inherit.aes=FALSE, colour="grey20",
+    geom_text(data=ast, aes(x=xa, y=y, label="*"), inherit.aes=FALSE, colour="grey20",
               fontface="bold", family=fam, size=9/ggplot2::.pt, hjust=0.5, vjust=0.75) +
     lapply(seq_len(nrow(rr)), function(i) annotation_custom(
       rhombus_grob(if (rr$bin[i] == SYN_DIVERGENT) 0.5 else 1),
